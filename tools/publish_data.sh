@@ -27,7 +27,7 @@ docs/feed_health.json docs/run_summary.json docs/source_health.json
 data/ptt_latest.json data/dcard_latest.json"
 if [ "$#" -gt 0 ]; then
   for f in "$@"; do
-    case " $(echo $FILES) " in
+    case " $(tr '\n' ' ' <<<"$FILES") " in
       *" $f "*) ;;
       *) echo "publish_data: $f is not a generated file" >&2; exit 2 ;;
     esac
