@@ -2,10 +2,10 @@
 #
 # Publish the generated site files to a branch (T-288 design §2).
 #
-#   tools/publish_data.sh <data|main> <label>
+#   tools/publish_data.sh <data|main> <label> [file ...]
 #
-# Run from a checkout that has just produced the files. Only the files in
-# FILES that exist are copied; everything else on the branch is kept. `data`
+# Run from a checkout that has just produced the files. The given files (all
+# of FILES when none are given; each must be in FILES) that exist are copied; everything else on the branch is kept. `data`
 # is created as an orphan branch the first time; `main` is only written while
 # dual-writing (§2.4). One commit per run: "data: <label> <time>".
 #
@@ -18,12 +18,22 @@ BRANCH="${1:-}"
 LABEL="${2:-manual}"
 case "$BRANCH" in
   data|main) ;;
-  *) echo "usage: publish_data.sh <data|main> <label>" >&2; exit 2 ;;
+  *) echo "usage: publish_data.sh <data|main> <label> [file ...]" >&2; exit 2 ;;
 esac
+shift $(( $# < 2 ? $# : 2 ))
 
 FILES="index.html docs/index.html docs/articles_data.json docs/feed_raw.json
 docs/feed_health.json docs/run_summary.json docs/source_health.json
 data/ptt_latest.json data/dcard_latest.json"
+if [ "$#" -gt 0 ]; then
+  for f in "$@"; do
+    case " $(echo $FILES) " in
+      *" $f "*) ;;
+      *) echo "publish_data: $f is not a generated file" >&2; exit 2 ;;
+    esac
+  done
+  FILES="$*"
+fi
 REMOTE="${PUBLISH_REMOTE:-https://github.com/yopitek/news_feed.git}"
 RETRIES=3
 SRC="$PWD"

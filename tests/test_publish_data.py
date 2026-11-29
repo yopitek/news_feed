@@ -119,3 +119,29 @@ def test_token_never_printed(env):
 def test_rejects_unknown_branch(env):
     r = publish(env, "gh-pages")
     assert r.returncode == 2
+
+
+def test_explicit_file_list_publishes_only_those(env):
+    assert publish(env, "data").returncode == 0
+    # Another writer (fetch_raw) updates feed_raw.json on data meanwhile.
+    (env["work"] / "docs" / "feed_raw.json").write_text('{"stale-local": true}\n')
+    (env["work"] / "docs" / "run_summary.json").write_text('{"run_date": "2026-12-01"}\n')
+    e = dict(env["env"])
+    r = subprocess.run(["bash", str(SCRIPT), "data", "gx10", "docs/run_summary.json"],
+                       cwd=env["work"], env=e, capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr
+    assert git(env["remote"], "show", "data:docs/feed_raw.json") == '{"new": true}'
+    assert git(env["remote"], "show", "data:docs/run_summary.json") == '{"run_date": "2026-12-01"}'
+
+
+def test_explicit_file_must_be_in_allowed_list(env):
+    r = subprocess.run(["bash", str(SCRIPT), "data", "gx10", "src/main.py"],
+                       cwd=env["work"], env=env["env"], capture_output=True, text=True)
+    assert r.returncode == 2
+
+
+def test_missing_label_still_publishes_everything(env):
+    r = subprocess.run(["bash", str(SCRIPT), "data"], cwd=env["work"], env=env["env"],
+                       capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr
+    assert git(env["remote"], "log", "-1", "--format=%s", "data").startswith("data: manual ")
