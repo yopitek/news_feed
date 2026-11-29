@@ -1,6 +1,6 @@
 # Daily Multilingual News Digest
 
-A fully automated daily news digest system that aggregates RSS feeds from Chinese, English, and Japanese sources, generates AI-powered summaries, and delivers them via email and web.
+A fully automated daily news digest system that aggregates RSS feeds from Chinese, English, and Japanese sources, generates AI-powered summaries, and publishes them to the web (GitHub Pages). The email step is currently disabled (`if: ${{ false }}` in `daily_digest.yml`).
 
 ## ✨ Features
 
@@ -9,13 +9,13 @@ A fully automated daily news digest system that aggregates RSS feeds from Chines
 - **Engagement-Ranked Community Tabs**: PTT ranked by 推文數, Dcard ranked by 愛心數
 - **AI Summarization**: NVIDIA NIM first, with Zeabur/Gemini/SiliconFlow/DeepSeek fallback
 - **FT-Inspired Design**: Clean, editorial, professional layout
-- **Dual Output**: Web (JS tabs) + Email (anchor-based navigation)
-- **Automatic Scheduling**: Daily at 08:00 Asia/Taipei via GitHub Actions
+- **Output**: Web (JS tabs). An email renderer exists (anchor-based navigation) but sending is disabled
+- **Automatic Scheduling**: daily via GitHub Actions (`daily_digest.yml`); raw feeds via `fetch_raw.yml`
 
 ## 📦 Project Structure
 
 ```
-RssNews2/
+news_feed/
 ├── .github/workflows/     # GitHub Actions workflow
 ├── config/                # RSS feeds & classification rules
 ├── data/                  # Committed snapshots (Dcard, PTT)
@@ -33,14 +33,14 @@ RssNews2/
 
 - Python 3.11+
 - NVIDIA API key from https://build.nvidia.com
-- SMTP credentials (for email delivery)
+- SMTP credentials (only if you re-enable email delivery)
 
 ### Local Development
 
 ```bash
 # 1. Clone repository
 git clone <your-repo-url>
-cd RssNews2
+cd news_feed
 
 # 2. Create virtual environment
 python -m venv venv
@@ -286,3 +286,7 @@ python -m src.export_raw --check      # exit 1 if any source is failed/stale or 
   the error, and the age of its newest item. `stale` = still answers, newest item older than 7 days.
 - `settings.backfill_window_hours` (config/feeds.yaml, default 72): a category with fewer fresh
   articles than its quota is topped up with older ones; fresh articles always come first.
+
+## Recent changes
+
+- 2026-11-29 (T-288 batch 1): PTT/Dcard tabs judged by the snapshot's `collected_at` (over 36 h: title shows "資料日期 MM/DD，暫停更新"; over 7 days: tab hidden); tech blogs idle over 90 days are reported as `dormant`; `run_summary.json` `source_health` covers every source; the unused root `feeds.yaml` was renamed to `feeds_prev_*.yaml` (the pipeline reads `config/feeds.yaml`).

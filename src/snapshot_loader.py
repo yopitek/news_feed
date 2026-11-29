@@ -72,6 +72,22 @@ def _load_json(path: Path, label: str) -> Optional[dict]:
         return None
 
 
+# T-288 P0-2: a snapshot older than 36 hours is shown as paused; older than 7 days is hidden.
+SNAPSHOT_STALE_HOURS = 36
+SNAPSHOT_EXPIRED_HOURS = 24 * 7
+
+
+def snapshot_freshness(age_hours: Optional[float]) -> str:
+    """'fresh' / 'stale' / 'expired' for a snapshot age, or 'unknown' when there is no age."""
+    if not isinstance(age_hours, (int, float)):
+        return "unknown"
+    if age_hours > SNAPSHOT_EXPIRED_HOURS:
+        return "expired"
+    if age_hours > SNAPSHOT_STALE_HOURS:
+        return "stale"
+    return "fresh"
+
+
 def snapshot_age_hours(snapshot: dict) -> Optional[float]:
     """Hours since the snapshot was collected, for staleness labelling."""
     stamp = snapshot.get("collected_at")
