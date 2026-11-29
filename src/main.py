@@ -40,6 +40,15 @@ DEBUG_MODE = os.environ.get('DEBUG_MODE', 'false').lower() == 'true'
 ITEMS_PER_CATEGORY = 8
 
 
+def tech_blogs_loaded_message(tab) -> str:
+    return f"Loaded tech_blogs config ({len(tab.sources)} sources)"
+
+
+def run_summary_source_health(source_health: dict) -> dict:
+    """run_summary.json reports every source (summarize_all_sources), not only tech_blogs."""
+    return source_health.get('all', source_health)
+
+
 def main():
     """Main pipeline execution."""
     OUTPUT_DIR.mkdir(exist_ok=True)
@@ -68,7 +77,7 @@ def main():
             from src.config_loader import load_tech_blogs_config
             tech_blogs_result = load_tech_blogs_config(tech_blogs_config_path)
             feeds_config.tabs['tech_blogs'] = tech_blogs_result['tabs'].get('tech_blogs')
-            logger.info("Loaded tech_blogs config (18 sources)")
+            logger.info(tech_blogs_loaded_message(feeds_config.tabs['tech_blogs']))
         
         classification_rules = load_classification_rules(CONFIG_DIR / 'classification_rules.yaml')
         
@@ -233,7 +242,7 @@ def main():
                 'ptt_hot': list(TAB_CATEGORIES['ptt_hot']),
                 'dcard_hot': list(TAB_CATEGORIES['dcard_hot'])
             },
-            'source_health': source_health,
+            'source_health': run_summary_source_health(source_health),
             'dcard_snapshot': snapshot_meta,
             'ptt_snapshot': ptt_snapshot_meta,
             'status': 'success'

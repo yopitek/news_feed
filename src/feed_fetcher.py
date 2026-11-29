@@ -73,8 +73,17 @@ def summarize_source_health(stats: list[dict], selected: dict | None = None) -> 
         'selected_articles': selected_articles,
         'sources': tech_stats,
         # Every tab, not just tech_blogs. New key: older readers ignore it.
-        'all': summarize_all_sources(stats),
+        'all': summarize_all_sources(stats, snapshot_ages=_last_snapshot_ages()),
     }
+
+
+def _last_snapshot_ages() -> dict:
+    """Snapshot age per snapshot tab from the last fetch (absent = fetched live)."""
+    ages = {}
+    for tab, meta in (('dcard_hot', LAST_SNAPSHOT_META), ('ptt_hot', LAST_PTT_SNAPSHOT_META)):
+        if isinstance(meta.get('age_hours'), (int, float)):
+            ages[tab] = meta['age_hours']
+    return ages
 
 
 def _fetch_non_rss(source: dict, timeout: int, retries: int, user_agent: str,
@@ -315,12 +324,33 @@ def _newest_entry(entries: list[dict]) -> tuple[str | None, float | None]:
 
 # A news feed whose newest item is older than this is reported as stale.
 STALE_AFTER_HOURS = 24 * 7
-# Tabs where "no post for a week" is normal (personal blogs) or where the data
-# is an engagement-ranked snapshot rather than a dated feed.
-STALE_EXEMPT_TABS = {'tech_blogs', 'ptt_hot', 'dcard_hot'}
+# Personal blogs: "no post for a week" is normal, so they are never stale; a blog with
+# nothing new for DORMANT_AFTER_DAYS is listed as dormant (not an error) for review.
+STALE_EXEMPT_TABS = {'tech_blogs'}
+DORMANT_AFTER_DAYS = 90
+# Engagement-ranked snapshots: judged by the snapshot's collected_at, not by post dates.
+SNAPSHOT_TABS = {'ptt_hot', 'dcard_hot'}
 
 
-def summarize_all_sources(stats: list[dict], stale_after_hours: float = STALE_AFTER_HOURS) -> dict:
+def _ok_health(row: dict, stale_after_hours: float, snapshot_ages: dict) -> str:
+    """Health of a source whose fetch succeeded: ok / stale / expired / dormant."""
+    from .snapshot_loader import snapshot_freshness
+
+    tab, age = row.get('tab'), row.get('newest_age_hours')
+    if tab in SNAPSHOT_TABS:
+        level = snapshot_freshness(snapshot_ages.get(tab))
+        return level if level in ('stale', 'expired') else 'ok'
+    if tab in STALE_EXEMPT_TABS:
+        return 'dormant' if age is not None and age > DORMANT_AFTER_DAYS * 24 else 'ok'
+    return 'stale' if age is not None and age > stale_after_hours else 'ok'
+
+
+# Fine-grained health -> one of the four buckets that sum to total_sources.
+_BUCKET = {'ok': 'ok', 'dormant': 'ok', 'stale': 'stale', 'expired': 'stale', 'empty': 'empty', 'failed': 'failed'}
+
+
+def summarize_all_sources(stats: list[dict], stale_after_hours: float = STALE_AFTER_HOURS,
+                          snapshot_ages: dict | None = None) -> dict:
     """
     Health of every configured source, across all tabs.
 
@@ -331,22 +361,19 @@ def summarize_all_sources(stats: list[dict], stale_after_hours: float = STALE_AF
 
     Buckets are mutually exclusive and sum to ``total_sources``:
     ok / stale / empty / failed. Any status starting with ``ok`` (``ok``,
-    ``ok_snapshot``, ``ok_atom_fallback``) counts as ok.
+    ``ok_snapshot``, ``ok_atom_fallback``) counts as ok. Each row's ``health`` is finer:
+    ``expired`` (snapshot > 7 days) is counted as stale, ``dormant`` (blog idle > 90 days)
+    as ok; both also have their own counts. ``snapshot_ages`` maps a snapshot tab to the
+    age in hours of the snapshot it was rendered from (missing = fetched live).
     """
+    snapshot_ages = snapshot_ages or {}
     rows = []
     by_tab: dict[str, dict] = {}
     for row in stats:
         raw_status = str(row.get('status') or '')
         age = row.get('newest_age_hours')
         if raw_status.startswith('ok'):
-            if (
-                row.get('tab') not in STALE_EXEMPT_TABS
-                and age is not None
-                and age > stale_after_hours
-            ):
-                health = 'stale'
-            else:
-                health = 'ok'
+            health = _ok_health(row, stale_after_hours, snapshot_ages)
         elif raw_status == 'empty':
             health = 'empty'
         else:
@@ -359,10 +386,13 @@ def summarize_all_sources(stats: list[dict], stale_after_hours: float = STALE_AF
             {'total': 0, 'ok': 0, 'stale': 0, 'empty': 0, 'failed': 0, 'fetched_items': 0},
         )
         tab['total'] += 1
-        tab[health] += 1
+        tab[_BUCKET[health]] += 1
         tab['fetched_items'] += int(row.get('fetched_count') or 0)
 
     def _count(name: str) -> int:
+        return sum(1 for r in rows if _BUCKET[r['health']] == name)
+
+    def _exact(name: str) -> int:
         return sum(1 for r in rows if r['health'] == name)
 
     problems = [
@@ -377,7 +407,7 @@ def summarize_all_sources(stats: list[dict], stale_after_hours: float = STALE_AF
             'newest_published': r.get('newest_published'),
             'newest_age_hours': r.get('newest_age_hours'),
         }
-        for r in rows if r['health'] != 'ok'
+        for r in rows if r['health'] not in ('ok', 'dormant')
     ]
     return {
         'total_sources': len(rows),
@@ -385,7 +415,15 @@ def summarize_all_sources(stats: list[dict], stale_after_hours: float = STALE_AF
         'stale_sources': _count('stale'),
         'empty_sources': _count('empty'),
         'failed_sources': _count('failed'),
+        'expired_sources': _exact('expired'),
+        'dormant_sources': _exact('dormant'),
         'stale_after_hours': stale_after_hours,
+        'dormant_after_days': DORMANT_AFTER_DAYS,
+        'dormant': [
+            {'source_name': r.get('source_name'), 'url': r.get('url'),
+             'newest_published': r.get('newest_published'), 'newest_age_hours': r.get('newest_age_hours')}
+            for r in rows if r['health'] == 'dormant'
+        ],
         'by_tab': by_tab,
         'problem_sources': problems,
         'sources': rows,

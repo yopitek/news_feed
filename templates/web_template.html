@@ -241,6 +241,12 @@
             padding: 10px 12px;
         }
 
+        .tab-stale-note {
+            font-size: 0.75em;
+            color: #8b1e3f;
+            margin-left: 4px;
+        }
+
         .snapshot-notice--stale {
             border-left-color: #8b1e3f;
             background-color: #fbeef1;
@@ -413,8 +419,8 @@
                 <button id="tab-en-news" class="tab-btn" role="tab" aria-selected="false" aria-controls="en-news" data-tab="en-news">English News</button>
                 <button id="tab-ja-news" class="tab-btn" role="tab" aria-selected="false" aria-controls="ja-news" data-tab="ja-news">日本語ニュース</button>
                 <button id="tab-tech-blogs" class="tab-btn" role="tab" aria-selected="false" aria-controls="tech-blogs" data-tab="tech-blogs">Tech Blogs</button>
-                <button id="tab-ptt-hot" class="tab-btn" role="tab" aria-selected="false" aria-controls="ptt-hot" data-tab="ptt-hot">PTT 熱門</button>
-                <button id="tab-dcard-hot" class="tab-btn" role="tab" aria-selected="false" aria-controls="dcard-hot" data-tab="dcard-hot">Dcard 熱門</button>
+                {{PTT_TAB_BUTTON}}
+                {{DCARD_TAB_BUTTON}}
             </nav>
 
             <section class="tab-content active" id="zh-news" role="tabpanel" aria-labelledby="tab-zh-news">

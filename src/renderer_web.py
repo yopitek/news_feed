@@ -258,9 +258,9 @@ def render_snapshot_notice(
     if board_count:
         bits.append(f'{board_count} 個看板')
 
-    freshness = 'fresh'
-    if isinstance(age, (int, float)) and age > 48:
-        freshness = 'stale'
+    from .snapshot_loader import snapshot_freshness
+
+    freshness = 'stale' if snapshot_freshness(age) in ('stale', 'expired') else 'fresh'
 
     return (
         f'<p class="snapshot-notice snapshot-notice--{freshness}">'
@@ -268,6 +268,32 @@ def render_snapshot_notice(
         '<span class="snapshot-hint">本區資料由本機收集後隨網站更新，非即時抓取。</span>'
         '</p>'
     )
+
+
+def render_snapshot_tab_button(tab: str, title: str, snapshot_meta: dict | None) -> str:
+    """
+    Tab button for a snapshot tab (T-288 P0-2).
+
+    stale (> 36 h): title gets "資料日期 MM/DD，暫停更新"; expired (> 7 days): no button,
+    so the tab cannot be opened; fresh, live (no snapshot) or unknown age: plain title.
+    """
+    from .snapshot_loader import snapshot_freshness
+
+    meta = snapshot_meta or {}
+    level = snapshot_freshness(meta.get('age_hours'))
+    if level == 'expired':
+        return ''
+    label = escape_html(title)
+    if level == 'stale':
+        mmdd = ''
+        try:
+            mmdd = datetime.fromisoformat(str(meta.get('collected_at'))).astimezone(TAIPEI_TZ).strftime('%m/%d')
+        except (TypeError, ValueError):
+            pass
+        note = f'資料日期 {mmdd}，暫停更新' if mmdd else '暫停更新'
+        label += f' <span class="tab-stale-note">{note}</span>'
+    return (f'<button id="tab-{tab}" class="tab-btn" role="tab" aria-selected="false" '
+            f'aria-controls="{tab}" data-tab="{tab}">{label}</button>')
 
 
 def render_pipeline_status(run_stats: dict | None, source_health: dict | None) -> str:
@@ -378,6 +404,8 @@ def render_web(
     html = html.replace('{{DCARD_HOT_ITEMS}}', dcard_content)
     html = html.replace('{{DCARD_HOT_SOURCES}}', dcard_sources_content)
     html = html.replace('{{DCARD_SNAPSHOT_NOTICE}}', dcard_notice)
+    html = html.replace('{{PTT_TAB_BUTTON}}', render_snapshot_tab_button('ptt-hot', 'PTT 熱門', ptt_snapshot_meta))
+    html = html.replace('{{DCARD_TAB_BUTTON}}', render_snapshot_tab_button('dcard-hot', 'Dcard 熱門', snapshot_meta))
     html = html.replace('{{PIPELINE_STATUS}}', escape_html(pipeline_status))
     
     return html
