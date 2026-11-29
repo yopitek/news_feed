@@ -1,0 +1,10 @@
+# T-288 §1.7: alert when today's digest is not on the data branch by 08:00.
+[Unit]
+Description=news_feed published-today check (T-288)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/srv/news_feed/tools/gx10/check_published.sh
+TimeoutStartSec=5min

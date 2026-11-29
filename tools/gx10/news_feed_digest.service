@@ -1,0 +1,12 @@
+# T-288 §1.1: GX10 daily digest. Installed by tools/gx10/install.sh (user unit, no sudo).
+[Unit]
+Description=news_feed daily digest on GX10 (T-288)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+# LOCAL_LLM_API_KEY for the local vLLM; see runner.env.template.
+EnvironmentFile=-%h/.config/news_feed_bot/runner.env
+ExecStart=%h/srv/news_feed/tools/gx10/run_digest.sh
+TimeoutStartSec=90min

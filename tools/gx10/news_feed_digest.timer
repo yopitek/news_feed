@@ -1,0 +1,10 @@
+# T-288 decision 4: start at 06:00 Taipei; the GitHub fallback runs at 07:37.
+[Unit]
+Description=news_feed daily digest at 06:00 Asia/Taipei (T-288)
+
+[Timer]
+OnCalendar=*-*-* 06:00:00 Asia/Taipei
+Persistent=true
+
+[Install]
+WantedBy=timers.target

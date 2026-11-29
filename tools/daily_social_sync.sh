@@ -58,7 +58,10 @@ else
     failed=1
 fi
 
-if "$PYTHON" "$REPO_ROOT/tools/collect_dcard.py" >> "$LOG_FILE" 2>&1; then
+# Dcard is disabled (T-288 §1.9); the LaunchAgent sets this to skip Brave.
+if [ "${SOCIAL_SYNC_SKIP_DCARD:-}" = "1" ]; then
+    log "collect_dcard.py skipped (SOCIAL_SYNC_SKIP_DCARD=1)"
+elif "$PYTHON" "$REPO_ROOT/tools/collect_dcard.py" >> "$LOG_FILE" 2>&1; then
     log "collect_dcard.py ok"
 else
     log "collect_dcard.py failed; leaving the existing Dcard snapshot untouched"
