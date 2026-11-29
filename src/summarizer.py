@@ -11,8 +11,10 @@ Priority:
 6. Fallback to RSS description (no API)
 """
 import os
+import threading
 import time
 import logging
+from concurrent.futures import ThreadPoolExecutor
 from typing import Optional
 
 import requests
@@ -81,6 +83,9 @@ SUMMARY_LENGTH_JA = 200
 
 class BaseSummarizer:
     """Base summarizer class with shared methods."""
+
+    # Provider-specific request fields merged into every payload.
+    extra_payload: dict = {}
     
     def __init__(self, api_key: str, api_base: str, model: str):
         self.api_key = api_key
@@ -107,7 +112,8 @@ class BaseSummarizer:
             ],
             "temperature": 0.3,
             "max_tokens": 800,
-            "stream": False
+            "stream": False,
+            **self.extra_payload,
         }
         
         for attempt, backoff in enumerate(RETRY_BACKOFF):
@@ -730,7 +736,12 @@ def get_summarizer_chain() -> list:
         (SiliconFlowSummarizer, os.environ.get('SILICONFLOW_API_KEY')),
         (DeepSeekSummarizer, os.environ.get('DEEPSEEK_API_KEY')),
     ]
-    return [cls(key) for cls, key in candidates if key] or [FallbackSummarizer()]
+    chain = [cls(key) for cls, key in candidates if key]
+    if os.environ.get('LOCAL_LLM_BASE_URL'):
+        # GX10 only (T-288 §1.2); imported here to avoid a circular import.
+        from .local_vllm_summarizer import LocalVLLMSummarizer
+        chain.insert(0, LocalVLLMSummarizer())
+    return chain or [FallbackSummarizer()]
 
 
 def summarize_by_category(
@@ -783,43 +794,54 @@ def summarize_by_category(
     
     result = {}
     total_summarized = 0
-    
-    for tab, categories in articles.items():
-        result[tab] = {}
-        for category, cat_articles in categories.items():
-            # Use RSS description directly for skip_ai_tabs (tech_blogs)
-            use_direct = tab in skip_ai_tabs
-            
-            summarized = []
-            for article in cat_articles:
-                if use_direct:
-                    summary = article.description or article.title
+    chain_lock = threading.Lock()
+
+    def summarize_one(article):
+        nonlocal chain_index
+        with chain_lock:
+            # Fail over to the next configured provider when this one has
+            # been disabled by a permanent error (bad key, unknown model).
+            while getattr(chain[chain_index], 'disabled', False) and \
+                    chain_index + 1 < len(chain):
+                logger.warning(
+                    "%s is disabled; falling through to %s",
+                    type(chain[chain_index]).__name__,
+                    type(chain[chain_index + 1]).__name__,
+                )
+                chain_index += 1
+            summarizer = chain[chain_index]
+        return summarizer.summarize(article)
+
+    # Only the local vLLM summarizer sets `concurrency`; cloud providers stay
+    # sequential because of their rate limits.
+    workers = getattr(chain[0], 'concurrency', 1)
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        for tab, categories in articles.items():
+            result[tab] = {}
+            for category, cat_articles in categories.items():
+                # Use RSS description directly for skip_ai_tabs (tech_blogs)
+                if tab in skip_ai_tabs:
+                    summaries = [a.description or a.title for a in cat_articles]
                 else:
-                    # Fail over to the next configured provider when this one has
-                    # been disabled by a permanent error (bad key, unknown model).
-                    while getattr(chain[chain_index], 'disabled', False) and \
-                            chain_index + 1 < len(chain):
-                        logger.warning(
-                            "%s is disabled; falling through to %s",
-                            type(chain[chain_index]).__name__,
-                            type(chain[chain_index + 1]).__name__,
-                        )
-                        chain_index += 1
-                    summary = chain[chain_index].summarize(article)
-                
-                summarized.append(ArticleWithSummary(
-                    title=article.title,
-                    link=article.link,
-                    published=article.published,
-                    source_name=article.source_name,
-                    summary=summary,
-                    tab=article.tab,
-                    final_category=category,
-                    metrics=article.metrics
-                ))
-                total_summarized += 1
-            
-            result[tab][category] = summarized
-    
+                    summaries = list(pool.map(summarize_one, cat_articles))
+                result[tab][category] = [
+                    _with_summary(article, category, summary)
+                    for article, summary in zip(cat_articles, summaries)
+                ]
+                total_summarized += len(cat_articles)
+
     logger.info(f"Summarized {total_summarized} articles")
     return result
+
+
+def _with_summary(article: NormalizedArticle, category: str, summary: str) -> ArticleWithSummary:
+    return ArticleWithSummary(
+        title=article.title,
+        link=article.link,
+        published=article.published,
+        source_name=article.source_name,
+        summary=summary,
+        tab=article.tab,
+        final_category=category,
+        metrics=article.metrics
+    )
