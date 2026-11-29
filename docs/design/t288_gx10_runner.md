@@ -52,7 +52,7 @@
 
 ### 1.5 PTT／Dcard 改在 GX10 收集
 - PTT：GX10 是辦公室網路（台灣 IP），`tools/collect_ptt.py` 直接跑；在日報前 05:40 跑一次。
-- Dcard：**已正式停用**（決定 5）。2026-11-29 在 GX10 實測 4 種做法全部 403：M1 requests（`service/api/v2` 與 `_api`）、M2 curl_cffi chrome、M3 Patchright + 本機 Brave（xvfb 非 headless，頁面停在 Cloudflare「Just a moment...」）。不在 GX10 收集；PR A 的「過期隱藏」讓 Dcard 分頁不出現。之後要恢復時另開票。
+- Dcard：**已正式停用**，見 §1.9。GX10 只收集 PTT。
 - Mac 的 launchd（`com.benny.social-sync.plist`）等 GX10 收集穩定一週後，由 Benny 在 Mac 上停用；本設計不動 Mac。
 
 ### 1.6 GitHub Actions 保留為備援
@@ -88,6 +88,38 @@
 8. 把 App ID、Installation ID 告訴 GX10 Claude Code（不是機密），寫進 `~/.config/news_feed_bot/app.env`（600）。
 9. `yopitek/news_feed` 的 Watch 設成 **All Activity**（才收得到 bot 開的 issue email）。
 - token 取得沿用 oracle_bot 的 `lib_ghapp.sh` 做法（openssl 簽 JWT → installation token，只放在變數，不寫檔、不寫 log）。
+
+### 1.9 Dcard 已停用（決定 5，2026-11-29）
+在 GX10（辦公室網路）只測看板 `tech_job`，每次請求間隔至少 5 秒，共 4 次請求；不登入、不帶 cookie、不用付費代理或驗證碼服務。實測檔只留在 GX10 本機，不進 repo。
+
+| 方法 | 做法 | 結果 | 耗時 | 記憶體峰值 |
+|---|---|---|---|---|
+| M1 | `requests` GET `https://www.dcard.tw/service/api/v2/forums/tech_job/posts?popular=true&limit=30`（Accept: application/json，Referer: dcard.tw） | 403，Cloudflare 驗證頁 | 0.03 秒 | 32 MB |
+| M1 | 同上，改 `/_api/` 路徑 | 403 | 0.02 秒 | 32 MB |
+| M2 | `curl_cffi`（`impersonate="chrome"`）打 M1 網址 | 403，Cloudflare 驗證頁 | 0.02 秒 | 34 MB |
+| M3 | Patchright 1.64 + 本機 Brave，xvfb 非 headless，開 `https://www.dcard.tw/f/tech_job`，攔截 `_api` 回應並檢查 `__NEXT_DATA__` | 403，頁面停在「Just a moment...」；沒有 `_api` 回應、沒有 `__NEXT_DATA__` | 13.7 秒 | 約 390 MB（最大單一行程） |
+
+- 結論：Cloudflare 對 GX10 的程式請求和自動化瀏覽器都擋，換方法也一樣（參考 `linhinet7451/dcard-analysis-tool` 的結論：主因是 IP 信譽與 Cloudflare 驗證，不是請求寫法）。費用要維持 $0，所以不用付費代理。
+- 影響：`data/dcard_latest.json` 停在 2026-10-30；PR A 的新鮮度判斷讓 Dcard 分頁在網頁上隱藏（超過 7 天），健康報表把它列為 expired。程式裡的 Dcard 收集器和分頁程式碼先保留不刪，之後要恢復時另開票。
+
+#### Mac 上只停用 Dcard 的步驟（Benny 在 Mac 上操作；GX10 不動 Mac）
+`tools/daily_social_sync.sh` 目前會依序跑 PTT 和 Dcard，沒有單獨關掉 Dcard 的開關。做法分兩段：
+
+1. **實作 PR 會加的開關**：`daily_social_sync.sh` 支援環境變數 `SOCIAL_SYNC_SKIP_DCARD=1`，設定時不呼叫 `collect_dcard.py`（不開 Brave），log 寫 `collect_dcard.py skipped (SOCIAL_SYNC_SKIP_DCARD=1)`，也不算失敗；PTT 照常收集、推送。
+2. **該 PR 合併後，Benny 在 Mac 上：**
+   1. `cd ~/Project/news_feed && git pull`
+   2. 編輯 `~/Library/LaunchAgents/com.benny.social-sync.plist`，在 `<dict>` 裡加：
+      ```xml
+      <key>EnvironmentVariables</key>
+      <dict>
+          <key>SOCIAL_SYNC_SKIP_DCARD</key>
+          <string>1</string>
+      </dict>
+      ```
+   3. 重新載入：`launchctl bootout gui/$(id -u) ~/Library/LaunchAgents/com.benny.social-sync.plist`，再 `launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.benny.social-sync.plist`
+   4. 立刻跑一次確認：`launchctl kickstart -k gui/$(id -u)/com.benny.social-sync`，然後 `tail -n 5 ~/Project/news_feed/logs/social_sync.log`，應看到 `collect_ptt.py ok` 和 `collect_dcard.py skipped`。
+- 在那之前不需要做任何事：`collect_dcard.py` 失敗時會保留舊檔、PTT 照常推送，只是每天 07:30 會開一次 Brave、job 以 exit 1 結束。
+- 之後 PTT 搬到 GX10 收集（§1.5）並穩定一週後，Mac 的 job 整個停用：`launchctl bootout gui/$(id -u) ~/Library/LaunchAgents/com.benny.social-sync.plist`（plist 檔留著不刪）。
 
 ## 2. D4：data 分支
 
@@ -142,8 +174,8 @@
 | 2 | Pages 改成 data 分支，網址不變；sync-to-blog 的觸發改成 data 分支；切換由 Benny 做 | §2.2、§2.3 |
 | 3 | 另建只裝在 news_feed 的 App（Contents、Issues 讀寫）；建 App 和放私鑰由 Benny 做 | §1.8 |
 | 4 | GX10 06:00 開始；GitHub 備援 07:37（`37 23 * * *`） | §1.1、§1.6 |
-| 5 | Dcard：M3 也 403 就正式停用（PR A 的過期隱藏照常）→ **M3 實測 403，已停用** | §1.5 |
+| 5 | Dcard：M3 也 403 就正式停用（PR A 的過期隱藏照常）→ **M3 實測 403，已停用** | §1.5、§1.9 |
 | 6 | 雙寫一週 | §2.4 |
 
-### 仍待確認
-- **Pages 資料夾**：決定 2 寫的是「data 分支的 /docs，網址不變」，但選 `/docs` 網址會變（§2.2）。本文件照「網址不變」寫成 `/ (root)`；如果要用 `/docs`，請告知，實作時一併改 Muse 和 news_feed_kick 的網址。
+### 已確認
+- Pages 資料夾用 data 分支的 `/ (root)`，網址維持 `.../news_feed/docs/feed_raw.json`（Benny 2026-11-29 確認）；Muse T-271 與 `news_feed_kick.sh` 不用改。
