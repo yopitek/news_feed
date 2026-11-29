@@ -52,7 +52,7 @@
 
 ### 1.5 PTT／Dcard 改在 GX10 收集
 - PTT：GX10 是辦公室網路（台灣 IP），`tools/collect_ptt.py` 直接跑；在日報前 05:40 跑一次。
-- Dcard：2026-11-29 在 GX10 實測 M1（requests，`service/api/v2` 與 `_api`）、M2（curl_cffi chrome）都是 403。決定 5：M3（Patchright + xvfb）也 403 的話就**正式停用 Dcard**，PR A 的「過期隱藏」照常生效；M3 可用才在 GX10 收集（另開 PR C）。
+- Dcard：**已正式停用**（決定 5）。2026-11-29 在 GX10 實測 4 種做法全部 403：M1 requests（`service/api/v2` 與 `_api`）、M2 curl_cffi chrome、M3 Patchright + 本機 Brave（xvfb 非 headless，頁面停在 Cloudflare「Just a moment...」）。不在 GX10 收集；PR A 的「過期隱藏」讓 Dcard 分頁不出現。之後要恢復時另開票。
 - Mac 的 launchd（`com.benny.social-sync.plist`）等 GX10 收集穩定一週後，由 Benny 在 Mac 上停用；本設計不動 Mac。
 
 ### 1.6 GitHub Actions 保留為備援
@@ -142,7 +142,7 @@
 | 2 | Pages 改成 data 分支，網址不變；sync-to-blog 的觸發改成 data 分支；切換由 Benny 做 | §2.2、§2.3 |
 | 3 | 另建只裝在 news_feed 的 App（Contents、Issues 讀寫）；建 App 和放私鑰由 Benny 做 | §1.8 |
 | 4 | GX10 06:00 開始；GitHub 備援 07:37（`37 23 * * *`） | §1.1、§1.6 |
-| 5 | Dcard：M3 也 403 就正式停用（PR A 的過期隱藏照常） | §1.5 |
+| 5 | Dcard：M3 也 403 就正式停用（PR A 的過期隱藏照常）→ **M3 實測 403，已停用** | §1.5 |
 | 6 | 雙寫一週 | §2.4 |
 
 ### 仍待確認
