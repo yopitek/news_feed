@@ -1,0 +1,10 @@
+# Template (T-288 P0-1). Not installed. Install as a user unit only after Benny's OK:
+#   cp tools/systemd/news_feed_digest_guard.* ~/.config/systemd/user/
+#   systemctl --user daemon-reload && systemctl --user enable --now news_feed_digest_guard.timer
+[Unit]
+Description=news_feed: trigger daily_digest.yml if today's digest is missing at 07:15
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/home/yopitek/projects/news_feed/tools/gx10_digest_guard.sh

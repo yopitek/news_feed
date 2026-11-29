@@ -1,9 +1,12 @@
 name: Daily Multilingual News Digest
 
 on:
-  # Scheduled run at 08:00 Asia/Taipei = 00:00 UTC
+  # 05:37 Asia/Taipei = 21:37 UTC (T-288 P0-1). The old '0 0 * * *' (08:00 Taipei, on the hour)
+  # was the busiest slot for GitHub: over the 20 days to 2026-11-28 the digest went live only at
+  # 12:01-15:57 Taipei. An off-the-hour, earlier slot plus the GX10 guard
+  # (tools/gx10_digest_guard.sh, 07:15 Taipei, workflow_dispatch) gets it out before 08:00.
   schedule:
-    - cron: '0 0 * * *'
+    - cron: '37 21 * * *'
   
   # Manual trigger for testing
   workflow_dispatch:

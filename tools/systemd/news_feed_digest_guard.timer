@@ -1,0 +1,10 @@
+# Template (T-288 P0-1). See news_feed_digest_guard.service for install steps.
+[Unit]
+Description=news_feed: daily digest guard at 07:15 Asia/Taipei
+
+[Timer]
+OnCalendar=*-*-* 07:15:00 Asia/Taipei
+Persistent=true
+
+[Install]
+WantedBy=timers.target
