@@ -86,3 +86,13 @@ jobs:
           done
           echo "::error::push failed after 1 attempt and 3 retries"
           exit 1
+
+      # Dual write (T-288 §2.3, §2.4): main above stays the Pages source until
+      # Benny switches Pages to data. Off until the repository variable
+      # DATA_BRANCH_WRITE is 'true'. publish_data.sh skips the push when the
+      # files are unchanged and retries when the branch moves.
+      - name: Publish to data branch
+        if: ${{ vars.DATA_BRANCH_WRITE == 'true' }}
+        env:
+          GH_PUSH_TOKEN: ${{ github.token }}
+        run: tools/publish_data.sh data github-fetch-raw docs/feed_raw.json docs/feed_health.json

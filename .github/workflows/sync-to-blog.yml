@@ -1,23 +1,44 @@
 name: 🔄 Sync to Personal Blog
 on:
-  # 在 update-news workflow 完成後自動執行
+  # T-288 §2.3：GX10 用 news_feed App 推 data 分支時同步
+  push:
+    branches: [data]
+
+  # GitHub 07:37 備援日報完成後同步。GITHUB_TOKEN 推 data 不會觸發 push 事件，
+  # 所以停寫 main（§2.4 第 4 步）之前保留這個觸發。
   workflow_run:
     workflows: ["Daily Multilingual News Digest"]
     types:
       - completed
-  
+
   # 也可以手動觸發
   workflow_dispatch:
+
+concurrency:
+  group: sync-to-blog
+  cancel-in-progress: false
+
 jobs:
   sync-to-blog:
     runs-on: ubuntu-latest
-    # 只在 update-news workflow 成功時執行
-    if: ${{ github.event.workflow_run.conclusion == 'success' || github.event_name == 'workflow_dispatch' }}
-    
+    # data 分支被推、update-news workflow 成功、或手動時執行
+    if: ${{ github.event_name == 'push' || github.event.workflow_run.conclusion == 'success' || github.event_name == 'workflow_dispatch' }}
+
     steps:
+      # data 分支存在就從 data 複製；還沒建立（DATA_BRANCH_WRITE 未開）時沿用 main
+      - name: 🔀 Pick source branch
+        id: src
+        run: |
+          if git ls-remote --exit-code "https://github.com/${{ github.repository }}.git" refs/heads/data >/dev/null; then
+            echo "ref=data" >> "$GITHUB_OUTPUT"
+          else
+            echo "ref=main" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: 📥 Checkout news_feed repo
         uses: actions/checkout@v4
         with:
+          ref: ${{ steps.src.outputs.ref }}
           path: news_feed
       
       - name: 📥 Checkout personal_blogv1 repo

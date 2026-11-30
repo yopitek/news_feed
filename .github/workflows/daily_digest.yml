@@ -1,13 +1,19 @@
 name: Daily Multilingual News Digest
 
 on:
-  # Scheduled run at 08:00 Asia/Taipei = 00:00 UTC
+  # Fallback for the GX10 06:00 run (T-288 design §1.6): 07:37 Asia/Taipei =
+  # 23:37 UTC. The guard job ends the run when GX10 already published today.
   schedule:
-    - cron: '0 0 * * *'
-  
+    - cron: '37 23 * * *'
+
   # Manual trigger for testing
   workflow_dispatch:
     inputs:
+      force:
+        description: 'Run even if the data branch already has today''s digest'
+        required: false
+        default: false
+        type: boolean
       skip_email:
         description: 'Skip sending email (for testing)'
         required: false
@@ -25,8 +31,24 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  guard:
+    name: Check data branch for today's digest
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      published: ${{ steps.check.outputs.published }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Data branch has today's run_summary?
+        id: check
+        run: tools/data_published_today.sh >> "$GITHUB_OUTPUT"
+
   generate-digest:
     name: Generate and Send Digest
+    needs: guard
+    if: ${{ needs.guard.outputs.published != 'true' || inputs.force }}
     runs-on: ubuntu-latest
     # Fetching is ~45s, but summarization is one sequential API call per article.
     # With a working provider at ~6s/call, 230 articles need ~25 min; the
@@ -115,7 +137,7 @@ jobs:
           TZ: Asia/Taipei
         run: |
           python -m src.main
-          echo "digest_generated=true" >> $GITHUB_OUTPUT
+          echo "digest_generated=true" >> "$GITHUB_OUTPUT"
       
       # ============================================
       # Send Email
@@ -159,7 +181,16 @@ jobs:
           git commit -m "Update news digest - $(date +'%Y-%m-%d %H:%M:%S')" || echo "No changes to commit"
           git pull --rebase --autostash
           git push
-      
+
+      # Dual write (T-288 §2.4): only the files this run produced, so
+      # feed_raw.json from fetch_raw is never overwritten. Off until the
+      # repository variable DATA_BRANCH_WRITE is 'true'.
+      - name: Publish to data branch
+        if: ${{ always() && steps.generate.outputs.digest_generated == 'true' && vars.DATA_BRANCH_WRITE == 'true' }}
+        env:
+          GH_PUSH_TOKEN: ${{ github.token }}
+        run: tools/publish_data.sh data github-digest docs/index.html docs/articles_data.json docs/run_summary.json docs/source_health.json
+
       # ============================================
       # Upload Artifacts
       # ============================================
