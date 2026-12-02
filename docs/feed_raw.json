@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T23:11:13.621986+08:00",
- "duration_seconds": 21.8,
+ "generated_at": "2026-12-03T00:25:49.272150+08:00",
+ "duration_seconds": 19.4,
  "window_hours": 24,
  "backfill_window_hours": 72,
  "totals": {
-  "fetched_entries": 1262,
-  "after_time_filter": 905,
-  "after_dedupe": 793,
-  "exported": 793
+  "fetched_entries": 1271,
+  "after_time_filter": 918,
+  "after_dedupe": 808,
+  "exported": 808
  },
  "tab_names": {
   "zh_news": "中文新聞",
@@ -34,9 +34,9 @@
    "Startup": 42,
    "Tech News": 48,
    "BBC Top Stories": 29,
-   "BBC World": 22,
-   "BBC Business": 23,
-   "BBC Education": 7,
+   "BBC World": 26,
+   "BBC Business": 24,
+   "BBC Education": 8,
    "BBC Technology": 4,
    "BBC Health": 8,
    "BBC Science & Environment": 13
@@ -51,11 +51,11 @@
    "娛樂": 6
   },
   "tech_blogs": {
-   "Tech Blogs": 24
+   "Tech Blogs": 25
   },
   "ptt_hot": {
-   "八卦板": 5,
-   "股票板": 10,
+   "八卦板": 11,
+   "股票板": 12,
    "科技業板": 2,
    "軟體工作板": 4,
    "電蝦板": 15
@@ -79,6 +79,18 @@
  "tabs": {
   "zh_news": {
    "頭條新聞": [
+    {
+     "title": "政院：依法落實廢除非核家園公投內容 外界勿片面解讀",
+     "link": "https://www.cna.com.tw/news/aipl/202612020341.aspx",
+     "published": "2026-12-02T23:00:52+08:00",
+     "source": "中央社",
+     "language": "zh",
+     "rss_category": "政治",
+     "category": "頭條新聞",
+     "description": "（中央社記者賴于榛台北2日電）國民黨今天批評行政院長卓榮泰藐視廢除非核家園公投結果，行政院晚間表示，卓榮泰是說明公投通過後，政府會依法落實，也將審慎規劃未來能源政策，同時也堅持核安無虞、核廢有解及社會有共識3大原則，請外界勿片面解讀或扭曲卓榮泰原意。",
+     "backfill": false,
+     "metrics": null
+    },
     {
      "title": "監院赴阿根廷出席伊比利美洲監察使年會 促跨國合作",
      "link": "https://www.cna.com.tw/news/aipl/202612020335.aspx",
@@ -304,18 +316,6 @@
      "rss_category": "政治",
      "category": "頭條新聞",
      "description": "（中央社記者劉冠廷台北2日電）國民黨在九合一選舉敗選收場，黨內檢討聲四起，黨主席鄭麗文今天也為選舉失利鞠躬道歉。鄭麗文表示，已開始展開全台請益、檢討之旅，必須要做徹底、通盤檢討；中央黨部、地方黨部的人事也都會全面檢討、全面調整。",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "8席立委補選 國民黨中常委擬提案徵召盧秀燕、韓國瑜參選",
-     "link": "https://www.cna.com.tw/news/aipl/202612020194.aspx",
-     "published": "2026-12-02T15:17:25+08:00",
-     "source": "中央社",
-     "language": "zh",
-     "rss_category": "政治",
-     "category": "頭條新聞",
-     "description": "（中央社記者王承中台北2日電）九合一選舉結束，有8席立委須改選。國民黨中常委羅明才今天表示，多位中常委將在中常會提案，建議徵召台中市長盧秀燕、高雄市長候選人柯志恩、嘉義市長黃敏惠、彰化縣長候選人魏平政，以及立法院長韓國瑜，參選台中市、高雄市、嘉義市、彰化縣及雲林縣的立委補選。",
      "backfill": false,
      "metrics": null
     }
@@ -1178,6 +1178,18 @@
    ],
    "全球國際新聞": [
     {
+     "title": "中國留學生東京推人落軌亡案新聞影片 中國社群平台下架",
+     "link": "https://www.cna.com.tw/news/acn/202612020342.aspx",
+     "published": "2026-12-02T23:07:54+08:00",
+     "source": "中央社",
+     "language": "zh",
+     "rss_category": "兩岸",
+     "category": "全球國際新聞",
+     "description": "（中央社台北2日電）日本東京JR馬喰町站日前發生女大學生遭中國籍男留學生推落月台身亡事件，據X平台帳號「李老師不是你老師」貼文指出，中國多家官媒報導的影片遭微信下架。",
+     "backfill": false,
+     "metrics": null
+    },
+    {
      "title": "中國10天5涉貪省級高官 重判死緩或無期徒刑",
      "link": "https://www.cna.com.tw/news/acn/202612020337.aspx",
      "published": "2026-12-02T22:30:40+08:00",
@@ -1618,18 +1630,6 @@
      "rss_category": "兩岸",
      "category": "全球國際新聞",
      "description": "（中央社記者張淑伶北京2日電）中國大陸國台辦發言人朱鳳蓮今天在例行記者會上表示，2026兩岸企業家峰會年會將於12月8日至9日在福建省廈門舉辦，主題是「共進產業數智化，塑造成長新動能」。",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "金正恩訪北京會習近平 首爾促兩人為朝鮮半島和平作貢獻",
-     "link": "https://www.cna.com.tw/news/acn/202612020069.aspx",
-     "published": "2026-12-02T11:05:53+08:00",
-     "source": "中央社",
-     "language": "zh",
-     "rss_category": "兩岸",
-     "category": "全球國際新聞",
-     "description": "（中央社台北2日電）北韓領導人金正恩與中國國家主席習近平在北京舉行會談之際，韓國外長助理鄭義慧昨天與中國駐韓國大使戴兵會面，傳達首爾對於北京平壤交流應為朝鮮半島和平與穩定作出貢獻的立場。",
      "backfill": false,
      "metrics": null
     }
@@ -3184,6 +3184,30 @@
   "en_news": {
    "Startup": [
     {
+     "title": "AI 'Prepping' for the Medium Term",
+     "link": "https://anil.recoil.org/notes/ai-prepping",
+     "published": "2026-12-03T00:04:33+08:00",
+     "source": "Hacker News",
+     "language": "en",
+     "rss_category": "Startup",
+     "category": "Startup",
+     "description": "Comments",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+     "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation",
+     "published": "2026-12-02T23:52:27+08:00",
+     "source": "Hacker News",
+     "language": "en",
+     "rss_category": "Startup",
+     "category": "Startup",
+     "description": "Comments",
+     "backfill": false,
+     "metrics": null
+    },
+    {
      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
      "link": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
      "published": "2026-12-02T22:48:05+08:00",
@@ -3364,18 +3388,6 @@
      "metrics": null
     },
     {
-     "title": "Writing a primitive Forth in JavaScript (2024)",
-     "link": "https://www.onirom.fr/wiki/blog/16-11-2024_writing_a_primitive_forth_in_javascript",
-     "published": "2026-12-02T05:47:38+08:00",
-     "source": "Hacker News",
-     "language": "en",
-     "rss_category": "Startup",
-     "category": "Startup",
-     "description": "Comments",
-     "backfill": false,
-     "metrics": null
-    },
-    {
      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
      "link": "https://caveman.so/news/introducing-caveling-2-mini",
      "published": "2026-12-02T05:20:01+08:00",
@@ -3492,7 +3504,7 @@
      "rss_category": "Startup",
      "category": "Startup",
      "description": "Comments",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -3674,21 +3686,93 @@
      "description": "Comments",
      "backfill": true,
      "metrics": null
-    },
-    {
-     "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-     "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
-     "published": "2026-11-29T23:36:00+08:00",
-     "source": "TechCrunch Startups",
-     "language": "en",
-     "rss_category": "Startup",
-     "category": "Startup",
-     "description": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-     "backfill": true,
-     "metrics": null
     }
    ],
    "Tech News": [
+    {
+     "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+     "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+     "published": "2026-12-03T00:00:00+08:00",
+     "source": "The Verge",
+     "language": "en",
+     "rss_category": "Tech News",
+     "category": "Tech News",
+     "description": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule […]",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+     "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content",
+     "published": "2026-12-03T00:00:00+08:00",
+     "source": "TechCrunch",
+     "language": "en",
+     "rss_category": "Tech News",
+     "category": "Tech News",
+     "description": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "The latest iPads deals have erased their price increases",
+     "link": "https://www.theverge.com/gadgets/1048676/ipad-pro-air-mini-deal-sale-apple",
+     "published": "2026-12-02T23:55:28+08:00",
+     "source": "The Verge",
+     "language": "en",
+     "rss_category": "Tech News",
+     "category": "Tech News",
+     "description": "Cyber Monday is a thing of the past, but some very good deals have stuck around. The latest 13-inch iPad Pro, the 11-inch iPad Air, and even the new eight-inch iPad Mini are selling at either their lowest prices yet, or the lowest we’ve seen them in months, following Apple’s late June price increases. Amazon […]",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "5 Hybrid Sedans With Better MPG Than The Honda CR-V",
+     "link": "https://www.slashgear.com/2328880/hybrid-sedans-better-mpg-than-honda-crv",
+     "published": "2026-12-02T23:45:00+08:00",
+     "source": "SlashGear",
+     "language": "en",
+     "rss_category": "Tech News",
+     "category": "Tech News",
+     "description": "The Honda CR-V Hybrid makes a strong case for choosing an SUV, but if fuel economy is your priority, you might want to take another look at the humble sedan.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "Algoriddim djay Pro’s TrackSense takes the guesswork out of DJing",
+     "link": "https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai",
+     "published": "2026-12-02T23:40:16+08:00",
+     "source": "The Verge",
+     "language": "en",
+     "rss_category": "Tech News",
+     "category": "Tech News",
+     "description": "Algoriddim's djay Pro 6 adds a host of new AI-powered features that can do everything, even basically DJ for you. TrackSense analyzes all your songs, whether they're stored locally or streamed from Apple Music or Spotify, and can identify individual musical phrases, verses, choruses, drops, and more. All of this analysis runs locally, not in […]",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "Epic Games brings Fortnite to Linux, but not SteamOS",
+     "link": "https://www.theverge.com/tech/1048679/epic-games-fortnite-linux-proton-anti-cheat",
+     "published": "2026-12-02T23:38:48+08:00",
+     "source": "The Verge",
+     "language": "en",
+     "rss_category": "Tech News",
+     "category": "Tech News",
+     "description": "After releasing a preview of its new Epic Games Launcher in October, the company announced today that the Windows version of Fortnite can now be installed and played on Linux using Valve's Proton compatibility later. Epic says that any Linux distro meeting the requirements it previously laid out will be compatible with Fortnite on Linux […]",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "The tech that defined 2026, according to Verge Staff",
+     "link": "https://www.theverge.com/video/1048541/the-tech-that-defined-2026-according-to-verge-staff",
+     "published": "2026-12-02T23:30:00+08:00",
+     "source": "The Verge",
+     "language": "en",
+     "rss_category": "Tech News",
+     "category": "Tech News",
+     "description": "The end of year has arrived, and when we look back at 2026, there's plenty to remember. As The Verge's Hayden Field says in our video, this was the year of \"actually doing something real.\" Between RAMageddon, agentic coding, self-driving cars, and possible AI chip espionage, the biggest news of the year has been hard […]",
+     "backfill": false,
+     "metrics": null
+    },
     {
      "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
      "link": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion",
@@ -3757,7 +3841,7 @@
      "language": "en",
      "rss_category": "Tech News",
      "category": "Tech News",
-     "description": "Amazon announced a major update for the 11-inch Kindle Scribe devices the company introduced last year that includes new ways to navigate features and documents, notetaking upgrades that will appeal to those with sloppy handwriting, and new annotation tools. The over the air update will start rolling out today. The Scribe's redesigned navigation experience adds […]",
+     "description": "Amazon announced a major update for the 11-inch Kindle Scribe devices the company introduced last year that includes new ways to navigate features and documents, note-taking upgrades that will appeal to those with sloppy handwriting, and new annotation tools. The over-the-air update will start rolling out today. The Scribe's redesigned navigation experience adds a new […]",
      "backfill": false,
      "metrics": null
     },
@@ -3878,30 +3962,6 @@
      "rss_category": "Tech News",
      "category": "Tech News",
      "description": "Dealers pitch the Toyota App as a must-have companion for road trips and daily driving, but convenience isn't the whole story. Here's what to know.",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "Will Congress hunt Jensen Huang for sport?",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
-     "published": "2026-12-02T20:00:00+08:00",
-     "source": "The Verge",
-     "language": "en",
-     "rss_category": "Tech News",
-     "category": "Tech News",
-     "description": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of […]",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
-     "link": "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
-     "published": "2026-12-02T18:00:00+08:00",
-     "source": "The Verge",
-     "language": "en",
-     "rss_category": "Tech News",
-     "category": "Tech News",
-     "description": "Four years after the debut of the photography-focused X-T5, Fujifilm announced the X-T6 today with a newly developed 40.2-megapixel sensor that uses a color filter featuring white pixels. Adding pixels that are simultaneously sensitive to green, red, and blue light isn't a new idea - high-end digital cinema cameras like the Blackmagic URSA Cine 12K […]",
      "backfill": false,
      "metrics": null
     },
@@ -4110,18 +4170,6 @@
      "metrics": null
     },
     {
-     "title": "Here's How Much A PS5 HDMI Port Repair Could Cost",
-     "link": "https://www.slashgear.com/2328341/how-much-ps5-hdmi-port-repair-cost-price",
-     "published": "2026-12-02T07:15:00+08:00",
-     "source": "SlashGear",
-     "language": "en",
-     "rss_category": "Tech News",
-     "category": "Tech News",
-     "description": "Dealing with a damaged PlayStation 5 HDMI port doesn't mean buying a new console, though repair bills vary wildly depending on the damage and where you go.",
-     "backfill": false,
-     "metrics": null
-    },
-    {
      "title": "Tariffs and taxes push battery prices up, but maybe not for long",
      "link": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long",
      "published": "2026-12-02T07:00:00+08:00",
@@ -4130,42 +4178,6 @@
      "rss_category": "Tech News",
      "category": "Tech News",
      "description": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "Congress passed a giant infrastructure bill",
-     "link": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
-     "published": "2026-12-02T06:59:01+08:00",
-     "source": "The Verge",
-     "language": "en",
-     "rss_category": "Tech News",
-     "category": "Tech News",
-     "description": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA) is designed to fast-track power projects - including those for energy-hungry AI data centers - and curb rising utility bills, but […]",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "Jensen Huang’s congressional gauntlet is just getting started",
-     "link": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
-     "published": "2026-12-02T06:53:54+08:00",
-     "source": "The Verge",
-     "language": "en",
-     "rss_category": "Tech News",
-     "category": "Tech News",
-     "description": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with AI chip export controls and national security concerns connected to his […]",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "Itch.io announces indie game festival after Steam cancellation",
-     "link": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
-     "published": "2026-12-02T06:30:58+08:00",
-     "source": "The Verge",
-     "language": "en",
-     "rss_category": "Tech News",
-     "category": "Tech News",
-     "description": "Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event. Steam Next Fest events are often a major marketing vehicle for publishers and indie developers and a way for players to get […]",
      "backfill": false,
      "metrics": null
     },
@@ -4252,21 +4264,45 @@
      "description": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
      "backfill": false,
      "metrics": null
-    },
-    {
-     "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-     "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court",
-     "published": "2026-12-02T01:15:52+08:00",
-     "source": "TechCrunch",
-     "language": "en",
-     "rss_category": "Tech News",
-     "category": "Tech News",
-     "description": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
-     "backfill": false,
-     "metrics": null
     }
    ],
    "BBC Top Stories": [
+    {
+     "title": "Two children and police officer killed by man in New Jersey",
+     "link": "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-03T00:11:27+08:00",
+     "source": "BBC News",
+     "language": "en",
+     "rss_category": "BBC Top Stories",
+     "category": "BBC Top Stories",
+     "description": "The suspect, Landy Acevedo-Rodriguez, was later killed after he fired at police, the authorities say.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "Ex-top civil servant to chair review of BBC coverage of Israeli-Palestinian conflict",
+     "link": "https://www.bbc.co.uk/news/articles/cj20qg3n0y72o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-02T23:46:46+08:00",
+     "source": "BBC News",
+     "language": "en",
+     "rss_category": "BBC Top Stories",
+     "category": "BBC Top Stories",
+     "description": "The review is part of a series of regular thematic reviews carried out to monitor editorial standards at the BBC.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "Rubio warns Ukraine war risks spreading into other countries",
+     "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-02T23:39:51+08:00",
+     "source": "BBC News",
+     "language": "en",
+     "rss_category": "BBC Top Stories",
+     "category": "BBC Top Stories",
+     "description": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+     "backfill": false,
+     "metrics": null
+    },
     {
      "title": "Badenoch brands school plans 'evil' in angry clash with PM",
      "link": "https://www.bbc.co.uk/news/articles/ckq6e0qpd28qo?at_medium=RSS&at_campaign=rss",
@@ -4316,7 +4352,7 @@
      "metrics": null
     },
     {
-     "title": "Suspicious package at RAF site posed no threat",
+     "title": "Suspicious package at RAF site posed no threat, says MoD",
      "link": "https://www.bbc.co.uk/news/articles/c6n908eyd4w9o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-02T22:25:16+08:00",
      "source": "BBC News",
@@ -4364,14 +4400,14 @@
      "metrics": null
     },
     {
-     "title": "Where will Warren Buffett's billions go?",
-     "link": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-02T21:11:25+08:00",
+     "title": "Phoebe Bridgers' fans criticise huge delays to enter London's O2 concert",
+     "link": "https://www.bbc.co.uk/news/articles/ck1ew4vl5n1yo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-02T21:32:46+08:00",
      "source": "BBC News",
      "language": "en",
      "rss_category": "BBC Top Stories",
      "category": "BBC Top Stories",
-     "description": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
+     "description": "The US singer kicked off the UK leg of her tour last week and is due to play a second show at the O2 later.",
      "backfill": false,
      "metrics": null
     },
@@ -4396,18 +4432,6 @@
      "rss_category": "BBC Top Stories",
      "category": "BBC Top Stories",
      "description": "Taylor Swift and Bad Bunny are among the year's top artists, but the stats throw up some surprises.",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "California officials vote to strip John Wayne's name from airport",
-     "link": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-02T20:26:33+08:00",
-     "source": "BBC News",
-     "language": "en",
-     "rss_category": "BBC Top Stories",
-     "category": "BBC Top Stories",
-     "description": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made.",
      "backfill": false,
      "metrics": null
     },
@@ -4460,14 +4484,14 @@
      "metrics": null
     },
     {
-     "title": "Judges to be legally required to dispel rape myths under government plans",
-     "link": "https://www.bbc.co.uk/news/articles/cj752v3zvdxpo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-02T17:39:54+08:00",
+     "title": "Geminid meteor shower to bring up to 120 multi-coloured meteors per hour to UK skies",
+     "link": "https://www.bbc.co.uk/weather/articles/c8r4gqvg72z3o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-02T17:43:55+08:00",
      "source": "BBC News",
      "language": "en",
      "rss_category": "BBC Top Stories",
      "category": "BBC Top Stories",
-     "description": "Ministers are bringing forward a proposal after a barrister was accused of using rape myths during Russell Brand's trial.",
+     "description": "The Geminids are one of the brightest and most abundant meteor showers of the year.",
      "backfill": false,
      "metrics": null
     },
@@ -4480,18 +4504,6 @@
      "rss_category": "BBC Top Stories",
      "category": "BBC Top Stories",
      "description": "BBC Sport explores why a rising number of British women are heading to the US to play tennis in the college system.",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
-     "link": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-02T15:19:41+08:00",
-     "source": "BBC News",
-     "language": "en",
-     "rss_category": "BBC Top Stories",
-     "category": "BBC Top Stories",
-     "description": "The man said he targeted the woman so that he would receive the death penalty.",
      "backfill": false,
      "metrics": null
     },
@@ -4540,18 +4552,6 @@
      "rss_category": "BBC Top Stories",
      "category": "BBC Top Stories",
      "description": "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "India wants a bigger parliament but who wins and who loses?",
-     "link": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-02T09:15:13+08:00",
-     "source": "BBC News",
-     "language": "en",
-     "rss_category": "BBC Top Stories",
-     "category": "BBC Top Stories",
-     "description": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
      "backfill": false,
      "metrics": null
     },
@@ -4618,7 +4618,19 @@
    ],
    "BBC World": [
     {
-     "title": "South Africa police investigate after 122 bodies found in Cape Town",
+     "title": "Paraguay's ex-first lady arrested in wake of bank collapse",
+     "link": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-02T23:24:09+08:00",
+     "source": "BBC World",
+     "language": "en",
+     "rss_category": "BBC World",
+     "category": "BBC World",
+     "description": "Leticia Ocampos, wife of jailed former President Santiago Peña, is suspected of money laundering, which she denies.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
      "link": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-02T22:53:53+08:00",
      "source": "BBC World",
@@ -4630,14 +4642,26 @@
      "metrics": null
     },
     {
-     "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-     "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-02T22:36:57+08:00",
+     "title": "Where will Warren Buffett's billions go?",
+     "link": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-02T21:11:25+08:00",
      "source": "BBC World",
      "language": "en",
      "rss_category": "BBC World",
      "category": "BBC World",
-     "description": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
+     "description": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "California officials vote to strip John Wayne's name from airport",
+     "link": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-02T20:26:33+08:00",
+     "source": "BBC World",
+     "language": "en",
+     "rss_category": "BBC World",
+     "category": "BBC World",
+     "description": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made.",
      "backfill": false,
      "metrics": null
     },
@@ -4750,6 +4774,18 @@
      "metrics": null
     },
     {
+     "title": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
+     "link": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-02T15:19:41+08:00",
+     "source": "BBC World",
+     "language": "en",
+     "rss_category": "BBC World",
+     "category": "BBC World",
+     "description": "The man said he targeted the woman so that he would receive the death penalty.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
      "title": "North Korea and China pledged closer ties in Kim's first state visit",
      "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-02T13:04:02+08:00",
@@ -4782,6 +4818,18 @@
      "rss_category": "BBC World",
      "category": "BBC World",
      "description": "At least five people have died and more than 50 were injured in Ukraine after a major Russian attack on Tuesday, local authorities have said.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "India wants a bigger parliament – but who wins, who loses?",
+     "link": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-02T09:15:13+08:00",
+     "source": "BBC World",
+     "language": "en",
+     "rss_category": "BBC World",
+     "category": "BBC World",
+     "description": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
      "backfill": false,
      "metrics": null
     },
@@ -4854,7 +4902,7 @@
      "rss_category": "BBC World",
      "category": "BBC World",
      "description": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -4884,9 +4932,21 @@
    ],
    "BBC Business": [
     {
-     "title": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
+     "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+     "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-03T00:12:07+08:00",
+     "source": "BBC Business",
+     "language": "en",
+     "rss_category": "BBC Business",
+     "category": "BBC Business",
+     "description": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars",
      "link": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-02T13:55:50+08:00",
+     "published": "2026-12-02T23:15:51+08:00",
      "source": "BBC Business",
      "language": "en",
      "rss_category": "BBC Business",
@@ -5162,6 +5222,18 @@
    ],
    "BBC Education": [
     {
+     "title": "Education Minister to consider capping and freezing childcare fees",
+     "link": "https://www.bbc.co.uk/news/articles/c6kgrmp09d9lo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-02T23:15:09+08:00",
+     "source": "BBC Education",
+     "language": "en",
+     "rss_category": "BBC Education",
+     "category": "BBC Education",
+     "description": "Paul Givan says the review will \"support the Executive's ambition to improve the affordability, accessibility and sustainability of childcare provision in Northern Ireland\".",
+     "backfill": false,
+     "metrics": null
+    },
+    {
      "title": "Private college attended by Wales' rugby greats closes after financial difficulties",
      "link": "https://www.bbc.co.uk/news/articles/cr5y1q8edgg4o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-02T02:21:42+08:00",
@@ -5298,6 +5370,18 @@
    ],
    "BBC Health": [
     {
+     "title": "Scotland's health boards to be cut from 14 to two by 2028",
+     "link": "https://www.bbc.co.uk/news/articles/cvrlg9p8xk99o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-03T00:19:52+08:00",
+     "source": "BBC Health",
+     "language": "en",
+     "rss_category": "BBC Health",
+     "category": "BBC Health",
+     "description": "The government has announced its timetable for the sweeping reforms to the country's health service.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
      "title": "I took a Snapchat of her - two minutes later Ebony was gone",
      "link": "https://www.bbc.co.uk/news/videos/ckge3xxyvl75o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-02T15:53:56+08:00",
@@ -5346,18 +5430,6 @@
      "metrics": null
     },
     {
-     "title": "New children's hospital now £130m over budget, says whistleblower",
-     "link": "https://www.bbc.co.uk/news/articles/cw62pl773346o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-02T02:02:08+08:00",
-     "source": "BBC Health",
-     "language": "en",
-     "rss_category": "BBC Health",
-     "category": "BBC Health",
-     "description": "The new Children's Hospital in Belfast is now up to £130m over budget and its opening date is set to be further delayed.",
-     "backfill": false,
-     "metrics": null
-    },
-    {
      "title": "Vital pancreatic cancer drug supplies improve after shortage",
      "link": "https://www.bbc.co.uk/news/articles/cm4gnp09x24lo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-01T08:04:19+08:00",
@@ -5395,6 +5467,18 @@
     }
    ],
    "BBC Science & Environment": [
+    {
+     "title": "Historic pond to be restored after protest",
+     "link": "https://www.bbc.co.uk/news/articles/cm9d79484y4go?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-03T00:19:14+08:00",
+     "source": "BBC Science",
+     "language": "en",
+     "rss_category": "BBC Science & Environment",
+     "category": "BBC Science & Environment",
+     "description": "The pond has relied on rainwater in recent years, causing it to dry out during hot summers.",
+     "backfill": false,
+     "metrics": null
+    },
     {
      "title": "'Gnarly' storm causes flash flooding and prompts rescues across southern California",
      "link": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
@@ -5440,7 +5524,7 @@
      "rss_category": "BBC Science & Environment",
      "category": "BBC Science & Environment",
      "description": "Ryan Nimmo was one of nearly 200 people who had to be rescued on Monday afternoon when water levels rose to about 6ft (1.8m) at Queen's Drive Retail Park in Kilmarnock.",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -5512,18 +5596,6 @@
      "rss_category": "BBC Science & Environment",
      "category": "BBC Science & Environment",
      "description": "Brent is the latest London council to increase fines for littering and fly-tipping.",
-     "backfill": true,
-     "metrics": null
-    },
-    {
-     "title": "The habitat haven that risks becoming a wildlife island",
-     "link": "https://www.bbc.co.uk/news/articles/crx204wg4zj8o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-01T14:09:59+08:00",
-     "source": "BBC Science",
-     "language": "en",
-     "rss_category": "BBC Science & Environment",
-     "category": "BBC Science & Environment",
-     "description": "A new report finds the New Forest national park is the most biodiverse place in the UK.",
      "backfill": true,
      "metrics": null
     },
@@ -7912,6 +7984,18 @@
   "tech_blogs": {
    "Tech Blogs": [
     {
+     "title": "Lawmakers Probe Data Security at ID Verification Firms",
+     "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms",
+     "published": "2026-12-02T23:17:48+08:00",
+     "source": "Krebs on Security",
+     "language": "en",
+     "rss_category": "Tech Blogs",
+     "category": "Tech Blogs",
+     "description": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions...",
+     "backfill": false,
+     "metrics": null
+    },
+    {
      "title": "Pluralistic: Every book I reviewed in 2026 (02 Dec 2026)",
      "link": "https://pluralistic.net/2026/12/02/too-busy-writing",
      "published": "2026-12-02T18:23:46+08:00",
@@ -8028,7 +8112,7 @@
      "rss_category": "Tech Blogs",
      "category": "Tech Blogs",
      "description": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville, responding to Cursor is now Grok Build Tags: grok, ai, cursor",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -8040,7 +8124,7 @@
      "rss_category": "Tech Blogs",
      "category": "Tech Blogs",
      "description": "If you liked this piece, you should subscribe to my premium newsletter, and you can subscribe on the following links: $70 a year, $18 a quarter, or $7 a month. In return, you get a weekly premium newsletter that dives deep into the finances of the AI",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -8204,8 +8288,46 @@
   "ptt_hot": {
    "八卦板": [
     {
-     "title": "[新聞]賈永婕淚追沈伯洋車隊適得其反？她酸：原",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796223436.A.FF9.html",
+     "title": "[爆卦] 鄭麗文下台連署出現！青年軍要清黨",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796227741.A.D6F.html",
+     "published": "2026-12-03T20:00:00+08:00",
+     "source": "PTT 八卦板",
+     "language": "zh",
+     "rss_category": "八卦板",
+     "category": "頭條新聞",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 12,
+      "push_label": "12",
+      "author": "BMWi3",
+      "board": "Gossiping",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
+     "title": "Re: [新聞] 喊話鄭麗文親征台中立委補選 陳學聖：選",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796227229.A.07F.html",
+     "published": "2026-12-03T20:00:00+08:00",
+     "source": "PTT 八卦板",
+     "language": "zh",
+     "rss_category": "八卦板",
+     "category": "頭條新聞",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 9,
+      "push_label": "9",
+      "author": "tzujan",
+      "board": "Gossiping",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
+     "title": "[新聞]洋流狂熱遭疑像北韓 陸網友揭文革本質：政",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796227174.A.B34.html",
      "published": "2026-12-02T20:00:00+08:00",
      "source": "PTT 八卦板",
      "language": "zh",
@@ -8214,36 +8336,74 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 13,
-      "push_label": "13",
-      "author": "ztopip",
+      "push": 9,
+      "push_label": "9",
+      "author": "XDGEE",
       "board": "Gossiping",
       "origin": "ptt_list",
       "date_precision": "day"
      }
     },
     {
-     "title": "[問卦] 現在認養貓還要付完獸醫院的錢= =?????",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796223539.A.9DA.html",
-     "published": "2026-12-02T20:00:00+08:00",
+     "title": "[問卦] 你各位買過beams的衣服嗎?",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796227721.A.82B.html",
+     "published": "2026-12-03T20:00:00+08:00",
      "source": "PTT 八卦板",
      "language": "zh",
      "rss_category": "八卦板",
-     "category": "生活",
+     "category": "頭條新聞",
      "description": "",
      "backfill": false,
      "metrics": {
       "push": 7,
       "push_label": "7",
-      "author": "ThorFukt",
+      "author": "myadam",
       "board": "Gossiping",
       "origin": "ptt_list",
       "date_precision": "day"
      }
     },
     {
-     "title": "Re: [新聞]跟風「長輩吃麻糬大賽」慘了！甜點店",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796223771.A.A77.html",
+     "title": "[問卦] 大家一起解救巴菲特嗎？",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796227209.A.D42.html",
+     "published": "2026-12-03T20:00:00+08:00",
+     "source": "PTT 八卦板",
+     "language": "zh",
+     "rss_category": "八卦板",
+     "category": "頭條新聞",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 4,
+      "push_label": "4",
+      "author": "Alisasa17",
+      "board": "Gossiping",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
+     "title": "[新聞] 經濟部幫沈伯洋澄清訪談 劉靜怡:問A答B",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796227180.A.AC6.html",
+     "published": "2026-12-02T20:00:00+08:00",
+     "source": "PTT 八卦板",
+     "language": "zh",
+     "rss_category": "八卦板",
+     "category": "產經",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 4,
+      "push_label": "4",
+      "author": "CNS3056",
+      "board": "Gossiping",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
+     "title": "[問卦] 所以美製車關稅呢？？",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796227091.A.B6E.html",
      "published": "2026-12-02T20:00:00+08:00",
      "source": "PTT 八卦板",
      "language": "zh",
@@ -8252,37 +8412,37 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 2,
-      "push_label": "2",
-      "author": "pttuser0280",
+      "push": 1,
+      "push_label": "1",
+      "author": "ZengMaktub",
       "board": "Gossiping",
       "origin": "ptt_list",
       "date_precision": "day"
      }
     },
     {
-     "title": "[新聞] 廣三SOGO傳財務危機台中高鐵開發案恐生",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796223597.A.63F.html",
-     "published": "2026-12-02T20:00:00+08:00",
+     "title": "Re: [新聞] 中國男推東京女大生落軌亡 與母通話內容",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796227665.A.2F8.html",
+     "published": "2026-12-03T20:00:00+08:00",
      "source": "PTT 八卦板",
      "language": "zh",
      "rss_category": "八卦板",
-     "category": "生活",
+     "category": "全球國際新聞",
      "description": "",
      "backfill": false,
      "metrics": {
       "push": 0,
       "push_label": "0",
-      "author": "vbnm7535",
+      "author": "asahi98",
       "board": "Gossiping",
       "origin": "ptt_list",
       "date_precision": "day"
      }
     },
     {
-     "title": "[問卦] 二週請一次病假會怎樣〓〓？",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796224253.A.2EE.html",
-     "published": "2026-12-02T20:00:00+08:00",
+     "title": "[問卦] 你也愛吃摩摩喳喳嗎?",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796228306.A.FC6.html",
+     "published": "2026-12-03T20:00:00+08:00",
      "source": "PTT 八卦板",
      "language": "zh",
      "rss_category": "八卦板",
@@ -8292,7 +8452,45 @@
      "metrics": {
       "push": 0,
       "push_label": "0",
-      "author": "Marle",
+      "author": "myadam",
+      "board": "Gossiping",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
+     "title": "[問卦] 美國國會是不是很不友善?川普能保黃仁勳?",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796228376.A.50B.html",
+     "published": "2026-12-03T20:00:00+08:00",
+     "source": "PTT 八卦板",
+     "language": "zh",
+     "rss_category": "八卦板",
+     "category": "全球國際新聞",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 0,
+      "push_label": "0",
+      "author": "toon885",
+      "board": "Gossiping",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
+     "title": "[問卦] 酷朋真的能賺錢玩下去嗎？",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796228642.A.146.html",
+     "published": "2026-12-03T20:00:00+08:00",
+     "source": "PTT 八卦板",
+     "language": "zh",
+     "rss_category": "八卦板",
+     "category": "頭條新聞",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 0,
+      "push_label": "0",
+      "author": "taot917",
       "board": "Gossiping",
       "origin": "ptt_list",
       "date_precision": "day"
@@ -8311,28 +8509,9 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 94,
-      "push_label": "94",
+      "push": 100,
+      "push_label": "爆",
       "author": "steward135",
-      "board": "Stock",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "[新聞] 美國11月小非農就業新增7.6萬人 略優預期",
-     "link": "https://www.ptt.cc/bbs/Stock/M.1796220134.A.C7D.html",
-     "published": "2026-12-02T20:00:00+08:00",
-     "source": "PTT 股票板",
-     "language": "zh",
-     "rss_category": "股票板",
-     "category": "全球國際新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 24,
-      "push_label": "24",
-      "author": "d8917936",
       "board": "Stock",
       "origin": "ptt_list",
       "date_precision": "day"
@@ -8349,8 +8528,8 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 21,
-      "push_label": "21",
+      "push": 53,
+      "push_label": "53",
       "author": "staxsrm",
       "board": "Stock",
       "origin": "ptt_list",
@@ -8358,19 +8537,19 @@
      }
     },
     {
-     "title": "[新聞] 黃仁勳赴聽證會投資人莫慌！多頭總司令發",
-     "link": "https://www.ptt.cc/bbs/Stock/M.1796215379.A.E5B.html",
+     "title": "[新聞] 美國11月小非農就業新增7.6萬人 略優預期",
+     "link": "https://www.ptt.cc/bbs/Stock/M.1796220134.A.C7D.html",
      "published": "2026-12-02T20:00:00+08:00",
      "source": "PTT 股票板",
      "language": "zh",
      "rss_category": "股票板",
-     "category": "產經",
+     "category": "全球國際新聞",
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 14,
-      "push_label": "14",
-      "author": "diabloqq",
+      "push": 27,
+      "push_label": "27",
+      "author": "d8917936",
       "board": "Stock",
       "origin": "ptt_list",
       "date_precision": "day"
@@ -8387,9 +8566,28 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 13,
-      "push_label": "13",
+      "push": 21,
+      "push_label": "21",
       "author": "direct",
+      "board": "Stock",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
+     "title": "[新聞] 黃仁勳赴聽證會投資人莫慌！多頭總司令發",
+     "link": "https://www.ptt.cc/bbs/Stock/M.1796215379.A.E5B.html",
+     "published": "2026-12-02T20:00:00+08:00",
+     "source": "PTT 股票板",
+     "language": "zh",
+     "rss_category": "股票板",
+     "category": "產經",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 15,
+      "push_label": "15",
+      "author": "diabloqq",
       "board": "Stock",
       "origin": "ptt_list",
       "date_precision": "day"
@@ -8406,9 +8604,28 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 6,
-      "push_label": "6",
+      "push": 13,
+      "push_label": "13",
       "author": "Su22",
+      "board": "Stock",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
+     "title": "[新聞] 股神巴菲特辭世 NBA球星詹姆士透露：昔親授投資心法",
+     "link": "https://www.ptt.cc/bbs/Stock/M.1796226627.A.C9C.html",
+     "published": "2026-12-02T20:00:00+08:00",
+     "source": "PTT 股票板",
+     "language": "zh",
+     "rss_category": "股票板",
+     "category": "產經",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 11,
+      "push_label": "11",
+      "author": "hvariables",
       "board": "Stock",
       "origin": "ptt_list",
       "date_precision": "day"
@@ -8489,6 +8706,25 @@
       "origin": "ptt_list",
       "date_precision": "day"
      }
+    },
+    {
+     "title": "[情報] 主動ETF/外資共同買賣超排行 (12/2)",
+     "link": "https://www.ptt.cc/bbs/Stock/M.1796226219.A.014.html",
+     "published": "2026-12-02T20:00:00+08:00",
+     "source": "PTT 股票板",
+     "language": "zh",
+     "rss_category": "股票板",
+     "category": "股市",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 0,
+      "push_label": "0",
+      "author": "terransis",
+      "board": "Stock",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
     }
    ],
    "科技業板": [
@@ -8503,8 +8739,8 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 8,
-      "push_label": "8",
+      "push": 9,
+      "push_label": "9",
       "author": "hstf",
       "board": "Tech_Job",
       "origin": "ptt_list",
@@ -8562,8 +8798,8 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 16,
-      "push_label": "16",
+      "push": 17,
+      "push_label": "17",
       "author": "mvp020713",
       "board": "Soft_Job",
       "origin": "ptt_list",
@@ -8621,8 +8857,8 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 57,
-      "push_label": "57",
+      "push": 60,
+      "push_label": "60",
       "author": "click2258",
       "board": "PC_Shopping",
       "origin": "ptt_list",
@@ -8687,6 +8923,25 @@
      }
     },
     {
+     "title": "[情報] 零件太貴換不起！PC 電腦爆發「送修潮」",
+     "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1796223673.A.2D5.html",
+     "published": "2026-12-02T20:00:00+08:00",
+     "source": "PTT 電蝦板",
+     "language": "zh",
+     "rss_category": "電蝦板",
+     "category": "頭條新聞",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 10,
+      "push_label": "10",
+      "author": "pl132",
+      "board": "PC_Shopping",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
      "title": "[情報] Intel Nova U400官宣 微星配合秀 Z990",
      "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1796188585.A.176.html",
      "published": "2026-12-02T20:00:00+08:00",
@@ -8697,8 +8952,8 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 8,
-      "push_label": "8",
+      "push": 9,
+      "push_label": "9",
       "author": "click2258",
       "board": "PC_Shopping",
       "origin": "ptt_list",
@@ -8795,25 +9050,6 @@
       "push": 4,
       "push_label": "4",
       "author": "jerry881214",
-      "board": "PC_Shopping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "[情報] 零件太貴換不起！PC 電腦爆發「送修潮」",
-     "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1796223673.A.2D5.html",
-     "published": "2026-12-02T20:00:00+08:00",
-     "source": "PTT 電蝦板",
-     "language": "zh",
-     "rss_category": "電蝦板",
-     "category": "頭條新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 4,
-      "push_label": "4",
-      "author": "pl132",
       "board": "PC_Shopping",
       "origin": "ptt_list",
       "date_precision": "day"
