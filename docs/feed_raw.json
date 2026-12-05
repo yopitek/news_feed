@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-05T09:02:29.157127+08:00",
- "duration_seconds": 23.2,
+ "generated_at": "2026-12-05T10:40:53.283998+08:00",
+ "duration_seconds": 22.2,
  "window_hours": 24,
  "backfill_window_hours": 72,
  "totals": {
-  "fetched_entries": 1254,
-  "after_time_filter": 908,
-  "after_dedupe": 775,
-  "exported": 775
+  "fetched_entries": 1245,
+  "after_time_filter": 897,
+  "after_dedupe": 767,
+  "exported": 767
  },
  "tab_names": {
   "zh_news": "中文新聞",
@@ -21,11 +21,11 @@
  "counts": {
   "zh_news": {
    "頭條新聞": 20,
-   "產經": 31,
-   "股市": 35,
+   "產經": 27,
+   "股市": 36,
    "全球國際新聞": 37,
-   "社會": 37,
-   "生活": 33,
+   "社會": 38,
+   "生活": 34,
    "娛樂": 16,
    "運動": 20,
    "房市": 21
@@ -35,28 +35,28 @@
    "Tech News": 44,
    "BBC Top Stories": 28,
    "BBC World": 22,
-   "BBC Business": 21,
+   "BBC Business": 22,
    "BBC Education": 9,
-   "BBC Technology": 3,
+   "BBC Technology": 4,
    "BBC Health": 9,
    "BBC Science & Environment": 19
   },
   "ja_news": {
    "頭條": 65,
-   "國際": 31,
+   "國際": 30,
    "政治": 15,
    "運動": 10,
    "商業": 43,
-   "文化": 13,
-   "娛樂": 8
+   "文化": 15,
+   "娛樂": 7
   },
   "tech_blogs": {
    "Tech Blogs": 20
   },
   "ptt_hot": {
-   "八卦板": 19,
-   "股票板": 3,
-   "科技業板": 5,
+   "八卦板": 7,
+   "股票板": 5,
+   "科技業板": 6,
    "軟體工作板": 4,
    "電蝦板": 8
   },
@@ -79,6 +79,18 @@
  "tabs": {
   "zh_news": {
    "頭條新聞": [
+    {
+     "title": "美智庫指出台歐外交新路徑 拉丁美洲展開「隱形合作」布局",
+     "link": "https://www.cna.com.tw/news/aipl/202612050027.aspx",
+     "published": "2026-12-05T09:18:48+08:00",
+     "source": "中央社",
+     "language": "zh",
+     "rss_category": "政治",
+     "category": "頭條新聞",
+     "description": "（中央社記者林尚縈柏林5日專電）美國智庫德國馬歇爾基金會最新研究指出，台灣與歐盟雖無正式外交關係，卻已在拉丁美洲及加勒比海地區展開「隱形合作」。報告建議歐盟突破現有政治障礙，建立在第三國與台灣合作的機制，共同抗衡中國影響力。",
+     "backfill": false,
+     "metrics": null
+    },
     {
      "title": "刑事局長邱紹洲投書英媒 INTERPOL排除台灣是助長犯罪",
      "link": "https://www.cna.com.tw/news/aipl/202612050020.aspx",
@@ -306,18 +318,6 @@
      "description": "（中央社記者林敬殷台北4日電）民進黨立委沈伯洋與民眾黨主席黃國昌在選後針對國防預算議題，在社群媒體上演激烈交鋒。沈伯洋今天表示，去年民眾黨立法院黨團刪凍預算時說，「因為刪凍的不多，他們是在保護國防」，今年刪凍不多就變成「審了一個寂寞」，這真的有點雙標了。",
      "backfill": false,
      "metrics": null
-    },
-    {
-     "title": "賴瑞隆盼黨提出具願景格局人選 守住高雄立委補選",
-     "link": "https://www.cna.com.tw/news/aipl/202612040157.aspx",
-     "published": "2026-12-04T15:22:32+08:00",
-     "source": "中央社",
-     "language": "zh",
-     "rss_category": "政治",
-     "category": "頭條新聞",
-     "description": "（中央社記者陳俊華台北4日電）民進黨立委賴瑞隆當選高雄市長，面對未來立委補選，賴瑞隆今天說，作為該選區立委，他有責任讓最強人選順利當選，期待民進黨能提出具願景、格局的人選，務必要把這一席守住。",
-     "backfill": false,
-     "metrics": null
     }
    ],
    "產經": [
@@ -342,6 +342,18 @@
      "rss_category": "產經",
      "category": "產經",
      "description": "（中央社倫敦4日綜合外電報導）歐洲股市今天漲跌互見，英國股市在藥廠阿斯特捷利康（AstraZeneca）上漲帶動下，連4天收紅。",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "路透：美晶片出口新規上路後 亞洲AI基建融資遭延宕",
+     "link": "https://www.cna.com.tw/news/aopl/202612040322.aspx",
+     "published": "2026-12-04T23:19:35+08:00",
+     "source": "中央社",
+     "language": "zh",
+     "rss_category": "產經",
+     "category": "產經",
+     "description": "（中央社香港4日綜合外電報導）知情人士透露，美國11月實施新的晶片出口管制後，銀行業擔心亞洲一些人工智慧（AI）基礎設施業者可能無法取得所需許可，因此正在加強檢視申貸企業，並造成聯貸計畫延後。",
      "backfill": false,
      "metrics": null
     },
@@ -382,74 +394,14 @@
      "metrics": null
     },
     {
-     "title": "美國11月非農就業人數意外減少6千人 失業率降至4%",
-     "link": "https://www.cna.com.tw/news/aopl/202612040305.aspx",
-     "published": "2026-12-04T21:56:55+08:00",
+     "title": "歐盟對中國輪胎及感熱紙課反補貼稅 稅率最高70.5%",
+     "link": "https://www.cna.com.tw/news/aopl/202612040309.aspx",
+     "published": "2026-12-04T22:05:04+08:00",
      "source": "中央社",
      "language": "zh",
      "rss_category": "產經",
      "category": "產經",
-     "description": "（中央社華盛頓4日綜合外電報導）美國政府今天公布的數據顯示，美國11月非農就業人數減少6000人，不如分析師預期，失業率則小幅下降至4%。",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "因應長期資金規劃 華新董事會通過處分華邦電3萬張",
-     "link": "https://www.cna.com.tw/news/afe/202612040290.aspx",
-     "published": "2026-12-04T21:16:19+08:00",
-     "source": "中央社",
-     "language": "zh",
-     "rss_category": "產經",
-     "category": "產經",
-     "description": "（中央社記者潘智義台北4日電）電纜及不銹鋼廠華新麗華今天發布重大訊息，董事會通過處分華邦電子3萬張；截至目前為止，華新累積持有華邦電96萬5000張540股，對經營權並無影響。",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "台糖橋頭住宅暫緩租給外籍員工 空屋優先供在地青年",
-     "link": "https://www.cna.com.tw/news/afe/202612040289.aspx",
-     "published": "2026-12-04T21:13:16+08:00",
-     "source": "中央社",
-     "language": "zh",
-     "rss_category": "產經",
-     "category": "產經",
-     "description": "（中央社記者梁家柔台北4日電）針對媒體報導高雄橋頭出租住宅因外籍人員進住，引發周邊居民對社區安寧、生活品質的關切，台糖今天表示，在尚未取得地方共識之前，將不再增加外籍人員進住，日前也已配合地方民代進行現場會勘，後續將提出替代方式，以消弭地方疑義。",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "大樂透第115111期開獎",
-     "link": "https://www.cna.com.tw/news/ahel/202612040286.aspx",
-     "published": "2026-12-04T20:52:10+08:00",
-     "source": "中央社",
-     "language": "zh",
-     "rss_category": "產經",
-     "category": "產經",
-     "description": "（中央社台北4日電）大樂透第115111期今晚開獎。中獎號碼為13、42、27、18、35、28，特別號44。",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "今彩539第115293期開獎",
-     "link": "https://www.cna.com.tw/news/ahel/202612040283.aspx",
-     "published": "2026-12-04T20:45:03+08:00",
-     "source": "中央社",
-     "language": "zh",
-     "rss_category": "產經",
-     "category": "產經",
-     "description": "（中央社台北4日電）今彩539第115293期開獎，中獎號碼38、32、26、09、08。3星彩中獎號碼132，4星彩中獎號碼2396。",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "倫敦FTSE 100指數盤中創新高 少受科技股波動拖累",
-     "link": "https://www.cna.com.tw/news/afe/202612040275.aspx",
-     "published": "2026-12-04T20:05:48+08:00",
-     "source": "中央社",
-     "language": "zh",
-     "rss_category": "產經",
-     "category": "產經",
-     "description": "（中央社倫敦4日綜合外電報導）英國倫敦股市FTSE 100指數今天盤中創新高。相較於若干其他主要股市，FTSE 100指數科技股比重低許多，較少受到科技業劇烈波動牽動。",
+     "description": "（中央社布魯塞爾4日綜合外電報導）歐洲聯盟執行委員會（European Commission）今天表示，歐盟對部分從中國進口的輪胎與輕量感熱紙產品課徵反補貼稅，以保護歐洲生產商免受其所稱不公平補貼的衝擊。",
      "backfill": false,
      "metrics": null
     },
@@ -696,6 +648,258 @@
    ],
    "股市": [
     {
+     "title": "川普首訪台積電美國廠 讚美國史上規模最大工業投資案",
+     "link": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E9%A6%96%E8%A8%AA%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%BE%8E%E5%9C%8B%E5%BB%A0-%E8%AE%9A%E7%BE%8E%E5%9C%8B%E5%8F%B2%E4%B8%8A%E8%A6%8F%E6%A8%A1%E6%9C%80%E5%A4%A7%E5%B7%A5%E6%A5%AD%E6%8A%95%E8%B3%87%E6%A1%88-021510595.html",
+     "published": "2026-12-05T10:15:10+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "（中央社記者林宏翰鳳凰城4日專電）美國總統川普今天首次到訪台積電美國廠，稱讚台積電2650億美元的投資是「美國史上規模最大的工業投資案」。蘋果、超微、博通、高通等科技高層到場支持，向台積電爭取更多晶片",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "台股一瀉千點退守40K！國家隊砸6.66億狂掃高股息「這兩檔」 轉身補貨00406A逾2.4萬張",
+     "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1-%E7%80%89%E5%8D%83%E9%BB%9E%E9%80%80%E5%AE%8840k-%E5%9C%8B%E5%AE%B6%E9%9A%8A%E7%A0%B86-66%E5%84%84%E7%8B%82%E6%8E%83%E9%AB%98%E8%82%A1%E6%81%AF-%E9%80%99%E5%85%A9%E6%AA%94-021500290.html",
+     "published": "2026-12-05T10:15:00+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "[FTNN新聞網]記者張書翰／綜合報導台股加權指數昨（4）日再度開高走低，開盤曾維持4萬2防線，但後續一瀉千點，摔回4萬點領域，以40963.46點作收，下跌1079.63...",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "川普超愛台積電「求子神器」！動土完直接帶上空軍一號：我想留著這把",
+     "link": "https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE%E8%B6%85%E6%84%9B%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E6%B1%82%E5%AD%90%E7%A5%9E%E5%99%A8-%E5%8B%95%E5%9C%9F%E5%AE%8C%E7%9B%B4%E6%8E%A5%E5%B8%B6%E4%B8%8A%E7%A9%BA%E8%BB%8D-%E8%99%9F-%E6%88%91%E6%83%B3%E7%95%99%E8%91%97%E9%80%99%E6%8A%8A-020000174.html",
+     "published": "2026-12-05T10:00:00+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "[FTNN新聞網]財經中心／綜合報導台積電（2330）亞利桑那州第5座晶圓廠於美國時間4日舉行動土典禮，美國總統川普（DonaldTrump）親自到場，與台積電董事長魏哲...",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "川普出席台積電新廠動土 對「金鏟」愛不釋手！直接帶上空軍一號",
+     "link": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E5%87%BA%E5%B8%AD%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%96%B0%E5%BB%A0%E5%8B%95%E5%9C%9F-%E5%B0%8D-%E9%87%91%E9%8F%9F-%E6%84%9B%E4%B8%8D%E9%87%8B%E6%89%8B-%E7%9B%B4%E6%8E%A5%E5%B8%B6%E4%B8%8A%E7%A9%BA%E8%BB%8D-015345136.html",
+     "published": "2026-12-05T09:53:45+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "台積電今日（當地時間4日）在亞利桑那鳳凰城舉辦第5座晶圓廠動土典禮，董事長魏哲家與美國總統川普（Donald Trump）一同主持動土儀式。",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "川普一開口就加碼3.2兆！喊台積電在美投資「增至3650億美元」 台積電急澄清",
+     "link": "https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE-%E9%96%8B%E5%8F%A3%E5%B0%B1%E5%8A%A0%E7%A2%BC3-2%E5%85%86-%E5%96%8A%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%9C%A8%E7%BE%8E%E6%8A%95%E8%B3%87-%E5%A2%9E%E8%87%B33650%E5%84%84%E7%BE%8E%E5%85%83-015300077.html",
+     "published": "2026-12-05T09:53:00+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "[FTNN新聞網]記者蕭廷芬／綜合報導美國總統川普（DonaldTrump）美國時間4日親自出席台積電（2330）於在亞利桑那州鳳凰城舉行第5座晶圓廠動土典禮。川普致詞時...",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "川普演說幫追加千億美元！台積電：對美投資維持2650億美元「未再加碼」",
+     "link": "https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE%E6%BC%94%E8%AA%AA%E5%B9%AB%E8%BF%BD%E5%8A%A0%E5%8D%83%E5%84%84%E7%BE%8E%E5%85%83-%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%B0%8D%E7%BE%8E%E6%8A%95%E8%B3%87%E7%B6%AD%E6%8C%812650%E5%84%84%E7%BE%8E%E5%85%83-%E6%9C%AA%E5%86%8D%E5%8A%A0%E7%A2%BC-014813545.html",
+     "published": "2026-12-05T09:48:13+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "即時中心／綜合報導台積電亞利桑那州廠今（5）日舉行擴建動土典禮，美國總統川普也親自到場，更在致詞稱台積電將對美投資總額提高至驚人的「3650億美元」；不過，台積電公關部門在川普演說後隨即向媒體澄清，「",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "川普跟魏哲家並肩挖土！黃仁勳缺席台積電美國廠動土典禮 輝達團隊代表出席",
+     "link": "https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE%E8%B7%9F%E9%AD%8F%E5%93%B2%E5%AE%B6%E4%B8%A6%E8%82%A9%E6%8C%96%E5%9C%9F-%E9%BB%83%E4%BB%81%E5%8B%B3%E7%BC%BA%E5%B8%AD%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%BE%8E%E5%9C%8B%E5%BB%A0%E5%8B%95%E5%9C%9F%E5%85%B8%E7%A6%AE-%E8%BC%9D%E9%81%94%E5%9C%98%E9%9A%8A%E4%BB%A3%E8%A1%A8%E5%87%BA%E5%B8%AD-014200076.html",
+     "published": "2026-12-05T09:42:00+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "[FTNN新聞網]實習記者王保伶／綜合報導台積電美國亞利桑那州擴廠計畫第五期工程於當地時間4日中午（台灣時間5日凌晨）舉行動土典禮，美國總統川普（DonaldTru...",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "盤中零股新制7日上路 提前上午8時30分委託、9時開盤",
+     "link": "https://www.cna.com.tw/news/afe/202612050029.aspx",
+     "published": "2026-12-05T09:34:52+08:00",
+     "source": "中央社",
+     "language": "zh",
+     "rss_category": "產經",
+     "category": "股市",
+     "description": "（中央社記者曾仁凱台北5日電）台灣證券交易所持續優化盤中零股交易制度，首波調整將於7日開始實施。新制上路後，盤中零股交易委託開始時間將由現行上午9時提前至上午8時30分；開盤時間也由現行上午9時10分，提前至上午9時，與整股交易時間同步。",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "台積電美擴廠動土！魏哲家笑喊「沒晶圓可分」蘇姿丰上台急搶貨",
+     "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%BE%8E%E6%93%B4%E5%BB%A0%E5%8B%95%E5%9C%9F-%E9%AD%8F%E5%93%B2%E5%AE%B6%E7%AC%91%E5%96%8A-%E6%B2%92%E6%99%B6%E5%9C%93%E5%8F%AF%E5%88%86-%E8%98%87%E5%A7%BF%E4%B8%B0%E4%B8%8A%E5%8F%B0%E6%80%A5%E6%90%B6%E8%B2%A8-013137092.html",
+     "published": "2026-12-05T09:31:37+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "台積電周五（4日）在美國亞利桑那州鳳凰城廠區舉行第五階段工程（Fab 21 P5）動土典禮，美國總統川普親自出席，蘋果、超微、博通與高通等美系大廠高層也到場站台。台積電董事長暨總裁魏哲家致詞時笑稱晶圓",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "川普盛讚台積電擴張計畫 聚焦AI熱潮帶來就業提振經濟",
+     "link": "https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE%E7%9B%9B%E8%AE%9A%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%93%B4%E5%BC%B5%E8%A8%88%E7%95%AB-%E8%81%9A%E7%84%A6ai%E7%86%B1%E6%BD%AE%E5%B8%B6%E4%BE%86%E5%B0%B1%E6%A5%AD%E6%8F%90%E6%8C%AF%E7%B6%93%E6%BF%9F-012527451.html",
+     "published": "2026-12-05T09:25:27+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "（中央社鳳凰城2026年12月4日綜合外電報導）美國總統川普正將經濟政策押注於人工智慧（AI）產業成長。他今天走訪亞利桑那州一座晶片廠，以行動凸顯全球晶圓代工龍頭台積電雄心勃勃的美國擴張計畫。台積電今",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "為台積電美廠動土站台！科技巨頭齊喊「要更多晶圓」 魏哲家笑回：已沒貨可分",
+     "link": "https://tw.stock.yahoo.com/news/%E7%82%BA%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%BE%8E%E5%BB%A0%E5%8B%95%E5%9C%9F%E7%AB%99%E5%8F%B0-%E7%A7%91%E6%8A%80%E5%B7%A8%E9%A0%AD%E9%BD%8A%E5%96%8A-%E8%A6%81%E6%9B%B4%E5%A4%9A%E6%99%B6%E5%9C%93-%E9%AD%8F%E5%93%B2%E5%AE%B6%E7%AC%91%E5%9B%9E-%E5%B7%B2%E6%B2%92%E8%B2%A8%E5%8F%AF%E5%88%86-003456396.html",
+     "published": "2026-12-05T09:25:22+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "即時中心／梁博超報導台積電亞利桑那州廠第5期工程在美國時間週五（4日）舉行動土典禮，相隔4年，美國科技巨頭再度齊聚現場，蘋果執行董事長庫克（Tim Cook）、AMD執行長蘇姿丰等橫跨不同應用領域的重",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "獨缺黃仁勳！川普親自站台台積電 庫克、蘇姿丰都到了",
+     "link": "https://tw.news.yahoo.com/%E7%8D%A8%E7%BC%BA%E9%BB%83%E4%BB%81%E5%8B%B3-%E5%B7%9D%E6%99%AE%E8%A6%AA%E8%87%AA%E7%AB%99%E5%8F%B0%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%BA%AB%E5%85%8B-%E8%98%87%E5%A7%BF%E4%B8%B0%E9%83%BD%E5%88%B0%E4%BA%86-011758271.html",
+     "published": "2026-12-05T09:24:31+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "台積電美國亞利桑那州擴廠計畫第五期工程動土典禮於當地時間4日舉行，美國總統川普親臨致詞，蘋果前執行長庫克、超微執行長蘇姿丰、博通執行長陳福陽及高通執行長艾蒙（Cristiano Amon）等科技業領袖",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "台積電美廠擴建動土典禮 科技巨頭同台向魏哲家爭取產能",
+     "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%BE%8E%E5%BB%A0%E6%93%B4%E5%BB%BA%E5%8B%95%E5%9C%9F%E5%85%B8%E7%A6%AE-%E7%A7%91%E6%8A%80%E5%B7%A8%E9%A0%AD%E5%90%8C%E5%8F%B0%E5%90%91%E9%AD%8F%E5%93%B2%E5%AE%B6%E7%88%AD%E5%8F%96%E7%94%A2%E8%83%BD-012223555.html",
+     "published": "2026-12-05T09:22:23+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "（中央社記者張欣瑜舊金山／林宏翰鳳凰城2026年12月4日專電）台積電今天舉行亞利桑那州廠擴建動土典禮，橫跨不同晶片應用領域的重量級客戶，包括蘋果前任執行長，以及超微、博通、高通現任執行長都一同站台。",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "川普出席台積電擴廠典禮 魏哲家承諾在美打造最先進生態系",
+     "link": "https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE%E5%87%BA%E5%B8%AD%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%93%B4%E5%BB%A0%E5%85%B8%E7%A6%AE-%E9%AD%8F%E5%93%B2%E5%AE%B6%E6%89%BF%E8%AB%BE%E5%9C%A8%E7%BE%8E%E6%89%93%E9%80%A0%E6%9C%80%E5%85%88%E9%80%B2%E7%94%9F%E6%85%8B%E7%B3%BB-011921844.html",
+     "published": "2026-12-05T09:19:21+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "（中央社記者侯姿瑩華盛頓／林宏翰鳳凰城2026年12月3日專電）美國總統川普今天前往亞利桑那州鳳凰城，出席台積電擴廠動土典禮。董事長魏哲家承諾在美打造「最先進的生態系」，對於川普宣稱，台積電在美總投資",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "川普稱追加1000億美元 台積電：對美投資仍為2650億美元",
+     "link": "https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE%E7%A8%B1%E8%BF%BD%E5%8A%A01000%E5%84%84%E7%BE%8E%E5%85%83-%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%B0%8D%E7%BE%8E%E6%8A%95%E8%B3%87%E4%BB%8D%E7%82%BA2650%E5%84%84%E7%BE%8E%E5%85%83-011817917.html",
+     "published": "2026-12-05T09:18:17+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "（中央社鳳凰城4日綜合外電報導）美國總統川普在台積電亞利桑那州廠第5期工程動土典禮中表示，台積電將對美投資承諾提高至3650億美元。台積電稍後澄清，「目前宣布在美投資總額是2650億美元」。台積電公關",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "川普出席台積電亞利桑那州擴廠動土 美晶片製造回流關鍵計畫",
+     "link": "https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE%E5%87%BA%E5%B8%AD%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%BA%9E%E5%88%A9%E6%A1%91%E9%82%A3%E5%B7%9E%E6%93%B4%E5%BB%A0%E5%8B%95%E5%9C%9F-%E7%BE%8E%E6%99%B6%E7%89%87%E8%A3%BD%E9%80%A0%E5%9B%9E%E6%B5%81%E9%97%9C%E9%8D%B5%E8%A8%88%E7%95%AB-011712992.html",
+     "published": "2026-12-05T09:17:12+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "（中央社鳳凰城2026年12月4日綜合外電報導）美國總統川普今天出席台積電亞利桑那州廠第5期工程動土典禮，這是承諾投資額達2650億美元計畫的一環。這項投資已經成為華府推動先進晶片製造回流美國的試金石",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "川普將赴台積電亞利桑那廠會魏哲家 稱沒看到黃仁勳違法跡象",
+     "link": "https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE%E5%B0%87%E8%B5%B4%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%BA%9E%E5%88%A9%E6%A1%91%E9%82%A3%E5%BB%A0%E6%9C%83%E9%AD%8F%E5%93%B2%E5%AE%B6-%E7%A8%B1%E6%B2%92%E7%9C%8B%E5%88%B0%E9%BB%83%E4%BB%81%E5%8B%B3%E9%81%95%E6%B3%95%E8%B7%A1%E8%B1%A1-011500564.html",
+     "published": "2026-12-05T09:15:00+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "（中央社記者侯姿瑩華盛頓2026年12月4日專電）美國總統川普今天將前往亞利桑那州鳳凰城，出席台積電擴廠動土典禮。他在出發前表示，將會晤台積電董事長暨總裁魏哲家，魏哲家被視為製造晶片的最頂尖人物；川普",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "未出席台積電美擴廠典禮 黃仁勳祝福：這才只是開始",
+     "link": "https://tw.news.yahoo.com/%E6%9C%AA%E5%87%BA%E5%B8%AD%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%BE%8E%E6%93%B4%E5%BB%A0%E5%85%B8%E7%A6%AE-%E9%BB%83%E4%BB%81%E5%8B%B3%E7%A5%9D%E7%A6%8F-%E9%80%99%E6%89%8D%E5%8F%AA%E6%98%AF%E9%96%8B%E5%A7%8B-011311576.html",
+     "published": "2026-12-05T09:13:11+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "台積電於美國時間4日在亞利桑那州舉行象徵性動土典禮，宣布啟動興建第五座先進半導體製造晶圓廠與南方擴建廠區，包括美國總統川普(Donald J. Trump)、美國商務部部長盧特尼克(Howard Lu",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "台積電亞利桑那第五廠動土 川普：美國晶片製造要重新拿回主導權",
+     "link": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%BA%9E%E5%88%A9%E6%A1%91%E9%82%A3%E7%AC%AC%E4%BA%94%E5%BB%A0%E5%8B%95%E5%9C%9F-%E5%B7%9D%E6%99%AE-%E7%BE%8E%E5%9C%8B%E6%99%B6%E7%89%87%E8%A3%BD%E9%80%A0%E8%A6%81%E9%87%8D%E6%96%B0%E6%8B%BF%E5%9B%9E%E4%B8%BB%E5%B0%8E%E6%AC%8A-010400798.html",
+     "published": "2026-12-05T09:04:00+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "台積電4日（台灣時間5日凌晨）為亞利桑那第五座先進晶圓廠與南方擴建廠區舉行動土典禮，美國總統川普親自出席、鏟土力挺，談話多次聚焦美國半導體製造市占率下滑、製造業工作流失，以及透過關稅鼓勵企業赴美設廠；",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "台積電再砸3兆元投資美國！ 總規模衝破8兆元",
+     "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%86%8D%E7%A0%B83%E5%85%86%E5%85%83%E6%8A%95%E8%B3%87%E7%BE%8E%E5%9C%8B%EF%BC%81-%E7%B8%BD%E8%A6%8F%E6%A8%A1%E8%A1%9D%E7%A0%B48%E5%85%86%E5%85%83-010322526.html",
+     "published": "2026-12-05T09:03:22+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "台積電今（4）日於亞利桑那州舉行象徵性動土典禮，宣布啟動興建第五座先進半導體製造晶圓廠與南方擴建廠區。 台積電為 TSMC Arizona 的擴廠慶祝活動揭開序幕，董事長魏哲家宣布，將再加碼投資美國1",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "AI疑慮引爆賣壓！ 美股全收黑、台積電ADR挫近5%",
+     "link": "https://tw.news.yahoo.com/ai%E7%96%91%E6%85%AE%E5%BC%95%E7%88%86%E8%B3%A3%E5%A3%93-%E7%BE%8E%E8%82%A1%E5%85%A8%E6%94%B6%E9%BB%91-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%8C%AB%E8%BF%915-010012173.html",
+     "published": "2026-12-05T09:00:12+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "美國勞工統計局公布，11月非農就業人數減少6000人，9月與10月非農就業增幅合計下修7.8萬人，失業率由4.1%降至4%。就業報告公布後，交易員下修後續升息押注，但仍普遍預期Fed將在下周三利率會議",
+     "backfill": false,
+     "metrics": null
+    },
+    {
      "title": "川普盛讚台積電擴張計畫稱追加1000億美元 台積電：對美投資仍為2650億美元",
      "link": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E7%9B%9B%E8%AE%9A%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%93%B4%E5%BC%B5%E8%A8%88%E7%95%AB%E7%A8%B1%E8%BF%BD%E5%8A%A01000%E5%84%84%E7%BE%8E%E5%85%83-%E5%8F%B0%E7%A9%8D%E9%9B%BB%EF%BC%9A%E5%B0%8D%E7%BE%8E%E6%8A%95%E8%B3%87%E4%BB%8D%E7%82%BA2650%E5%84%84%E7%BE%8E%E5%85%83-005526025.html",
      "published": "2026-12-05T08:55:26+08:00",
@@ -704,6 +908,18 @@
      "rss_category": "股市",
      "category": "股市",
      "description": "美國總統川普4日親自出席台積電亞利桑那州廠第5期工程動土典禮，並在演說中盛讚台積電擴張計畫，聲稱台積電將對美投資承諾提高至3650億美元。台積電稍後澄清，「目前宣布在美投資總額是2650億美元」。",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "台積電亞利桑那第五座晶圓廠動土 魏哲家：美國史上規模最大的外國直接投資案",
+     "link": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%BA%9E%E5%88%A9%E6%A1%91%E9%82%A3%E7%AC%AC%E4%BA%94%E5%BA%A7%E6%99%B6%E5%9C%93%E5%BB%A0%E5%8B%95%E5%9C%9F-%E9%AD%8F%E5%93%B2%E5%AE%B6-%E7%BE%8E%E5%9C%8B%E5%8F%B2%E4%B8%8A%E8%A6%8F%E6%A8%A1%E6%9C%80%E5%A4%A7%E7%9A%84%E5%A4%96%E5%9C%8B%E7%9B%B4%E6%8E%A5%E6%8A%95%E8%B3%87%E6%A1%88-005114837.html",
+     "published": "2026-12-05T08:51:14+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "晶圓代工龍頭台積電今日（美國當地時間4日）於亞利桑那州舉行象徵性動土典禮，宣布啟動興建第五座先進半導體製造晶圓廠與南方擴建廠區。台積電董事長暨總裁魏哲家為TSMC Arizona的擴廠慶祝活動揭開序幕",
      "backfill": false,
      "metrics": null
     },
@@ -728,6 +944,18 @@
      "rss_category": "國際",
      "category": "股市",
      "description": "（中央社舊金山4日綜合外電報導）美國晶片巨擘輝達今天表示，由於董事會持續調查執行長黃仁勳及公司可能違反出口管制規定情事，將延後向美國證券管理委員會（SEC）提交季度財務報告。消息傳出後，輝達股價收盤重挫近8%。",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "川普喊台積在美投資增至3650億美元！台積電急澄清：仍是2650億",
+     "link": "https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE%E5%96%8A%E5%8F%B0%E7%A9%8D%E5%9C%A8%E7%BE%8E%E6%8A%95%E8%B3%87%E5%A2%9E%E8%87%B33650%E5%84%84%E7%BE%8E%E5%85%83-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%80%A5%E6%BE%84%E6%B8%85-%E4%BB%8D%E6%98%AF2650%E5%84%84-004250592.html",
+     "published": "2026-12-05T08:42:50+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "川普稱台積電亞利桑那投資增至3650億美元；台積電事後確認總額仍為2650億美元 鳳凰城第五座晶圓廠Fab 5動土，川普稱將生產1.4奈米晶片 蘋果稱為首位客戶，料今年為產品生產逾1億顆晶片；川普估創",
      "backfill": false,
      "metrics": null
     },
@@ -780,6 +1008,18 @@
      "metrics": null
     },
     {
+     "title": "台積電美廠動土變「搶產能」現場！蘇姿丰、陳福陽齊喊「要更多晶圓」",
+     "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%BE%8E%E5%BB%A0%E5%8B%95%E5%9C%9F%E8%AE%8A-%E6%90%B6%E7%94%A2%E8%83%BD-%E7%8F%BE%E5%A0%B4-%E8%98%87%E5%A7%BF%E4%B8%B0-%E9%99%B3%E7%A6%8F%E9%99%BD%E9%BD%8A%E5%96%8A-001048650.html",
+     "published": "2026-12-05T08:10:48+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "台積電亞利桑那州第五座晶圓廠動土，蘋果、超微、博通、高通到場爭產能 魏哲家稱已無更多晶圓可分；蘇姿丰、陳福陽、庫克、艾蒙紛紛要求更多供應 台積電宣布再加碼美國投資1000億美元至2650億美元，涵蓋1",
+     "backfill": false,
+     "metrics": null
+    },
+    {
      "title": "台積電下一站德州？川普鬆口可能再設廠 馬斯克Terafab計畫同樣受矚",
      "link": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%B8%8B-%E7%AB%99%E5%BE%B7%E5%B7%9E-%E5%B7%9D%E6%99%AE%E9%AC%86%E5%8F%A3%E5%8F%AF%E8%83%BD%E5%86%8D%E8%A8%AD%E5%BB%A0-%E9%A6%AC%E6%96%AF%E5%85%8Bterafab%E8%A8%88%E7%95%AB%E5%90%8C%E6%A8%A3%E5%8F%97%E7%9F%9A-000400578.html",
      "published": "2026-12-05T08:04:00+08:00",
@@ -788,282 +1028,6 @@
      "rss_category": "股市",
      "category": "股市",
      "description": "台積電（2330）美國亞利桑那州第五座晶圓廠今日凌晨正式動土，美國總統川普親自出席典禮。除了亞利桑那州持續擴產，川普也透露台積電可能在德州設廠，引發外界關注台積電在美國的下一個生產據點。",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "台積電擴廠動土！魏哲家承諾打造最先進生態系 川普愛不釋手帶走「金鏟子」",
-     "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%93%B4%E5%BB%A0%E5%8B%95%E5%9C%9F-%E9%AD%8F%E5%93%B2%E5%AE%B6%E6%89%BF%E8%AB%BE%E6%89%93%E9%80%A0%E6%9C%80%E5%85%88%E9%80%B2%E7%94%9F%E6%85%8B%E7%B3%BB-%E5%B7%9D%E6%99%AE%E6%84%9B%E4%B8%8D%E9%87%8B%E6%89%8B%E5%B8%B6%E8%B5%B0-%E9%87%91%E9%8F%9F%E5%AD%90-235618514.html",
-     "published": "2026-12-05T07:56:18+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "即時中心／梁博超報導台積電亞利桑那州廠第5期工程在美國時間週五（4日）舉行動土典禮，這項高達2,650億美元的投資計畫，已成為華府推動先進晶片製造回流美國的關鍵指標。台積電董事長暨總裁魏哲家在會中宣布",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "台積電動土典禮變產能爭奪戰！蘇姿丰、陳福陽當面討晶圓 庫克喊蘋果是最大客戶",
-     "link": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%8B%95%E5%9C%9F%E5%85%B8%E7%A6%AE%E8%AE%8A%E7%94%A2%E8%83%BD%E7%88%AD%E5%A5%AA%E6%88%B0-%E8%98%87%E5%A7%BF%E4%B8%B0-%E9%99%B3%E7%A6%8F%E9%99%BD%E7%95%B6%E9%9D%A2%E8%A8%8E%E6%99%B6%E5%9C%93-%E5%BA%AB%E5%85%8B%E5%96%8A%E8%98%8B%E6%9E%9C%E6%98%AF%E6%9C%80%E5%A4%A7%E5%AE%A2%E6%88%B6-235100942.html",
-     "published": "2026-12-05T07:51:00+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "台積電（2330）美國亞利桑那州第五座晶圓廠動土典禮今（5）日凌晨登場，意外成為科技巨頭爭取晶圓產能的場合。台積電董事長暨總裁魏哲家一開場便直言，已經沒有多餘的晶圓可以分配給客戶，不過，超微（AMD）",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "憂美出口管制緊箍咒 台股週五重挫 1079 點失守 4.1 萬關卡",
-     "link": "https://tw.stock.yahoo.com/news/%E6%86%82%E7%BE%8E%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E7%B7%8A%E7%AE%8D%E5%92%92-%E5%8F%B0%E8%82%A1%E9%80%B1%E4%BA%94%E9%87%8D%E6%8C%AB-1079-%E9%BB%9E%E5%A4%B1%E5%AE%88-4-234641899.html",
-     "published": "2026-12-05T07:46:41+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "商傳媒｜何映辰／台北報導受到市場擔憂美國對中國的人工智慧（AI）晶片出口管制可能趨嚴影響，台股加權指數於 12 月 4 日週五遭遇強大賣壓，終場重挫 1,079.63 點或 2.57%，以 40,96",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "川普宣稱對美投資承諾「追加1千億美元」 台積電澄清目前總額仍為2650億",
-     "link": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E5%AE%A3%E7%A8%B1%E5%B0%8D%E7%BE%8E%E6%8A%95%E8%B3%87%E6%89%BF%E8%AB%BE-%E8%BF%BD%E5%8A%A01%E5%8D%83%E5%84%84%E7%BE%8E%E5%85%83-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%BE%84%E6%B8%85%E7%9B%AE%E5%89%8D%E7%B8%BD%E9%A1%8D%E4%BB%8D%E7%82%BA2650%E5%84%84-234202349.html",
-     "published": "2026-12-05T07:42:02+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "[Newtalk新聞] 美國總統川普（Donald Trump）重返白宮以來透過關稅政策力促製造業回流美國。台積電為因應客戶需求不斷加碼投資美國，在亞利桑那州打造獨立的超大晶圓廠聚落。川普今天前往亞利",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "輝達、蘋果仍大量仰賴台灣製晶片 紐時：台積電亞利桑那廠難改變局面",
-     "link": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94-%E8%98%8B%E6%9E%9C%E4%BB%8D%E5%A4%A7%E9%87%8F%E4%BB%B0%E8%B3%B4%E5%8F%B0%E7%81%A3%E8%A3%BD%E6%99%B6%E7%89%87-%E7%B4%90%E6%99%82-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%BA%9E%E5%88%A9%E6%A1%91%E9%82%A3%E5%BB%A0%E9%9B%A3%E6%94%B9%E8%AE%8A%E5%B1%80%E9%9D%A2-233719816.html",
-     "published": "2026-12-05T07:37:19+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "台積電在美國亞利桑那州鳳凰城的晶圓廠區週五（12/4）舉行擴廠動土儀式，執行長魏哲家承諾在美打造「最先進生態系」。《紐約時報》指出，儘管台積電在美不斷擴廠，並未明顯降低美國企業對台積電台灣工廠的依賴。",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "川普喊台積電在美投資增至3650億！台積電急澄清 魏哲家曝產能仍供不應求",
-     "link": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E5%96%8A%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%9C%A8%E7%BE%8E%E6%8A%95%E8%B3%87%E5%A2%9E%E8%87%B33650%E5%84%84-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%80%A5%E6%BE%84%E6%B8%85-%E9%AD%8F%E5%93%B2%E5%AE%B6%E6%9B%9D%E7%94%A2%E8%83%BD%E4%BB%8D%E4%BE%9B%E4%B8%8D%E6%87%89%E6%B1%82-233604735.html",
-     "published": "2026-12-05T07:36:04+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "川普在典禮上表示，台積電在鳳凰城啟動占地900英畝的南廠區（South Campus），使整體投資規模進一步擴大。他更將台積電的投資金額與美國多項重大工程相提並論，聲稱其規模相當於曼哈頓計畫、巴拿馬運",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "台股盤前／輝達挫近8%費半崩6.4%！台積電盤後下跌12元 台股週一拼止跌",
-     "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%89%8D-%E8%BC%9D%E9%81%94%E6%8C%AB%E8%BF%918-%E8%B2%BB%E5%8D%8A%E5%B4%A96-4-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%9B%A4%E5%BE%8C%E4%B8%8B%E8%B7%8C12%E5%85%83-232600867.html",
-     "published": "2026-12-05T07:26:00+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "美股四大指數全面收黑，輝達重挫7.81%、費半崩跌6.4%，台指期夜盤逆勢漲16點，台股週一開盤力拼止跌。",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "友達ADR4日下跌0.439美元跌幅5.50%折台股24.87元",
-     "link": "https://tw.stock.yahoo.com/news/%E5%8F%8B%E9%81%94adr4%E6%97%A5%E4%B8%8B%E8%B7%8C0-439%E7%BE%8E%E5%85%83%E8%B7%8C%E5%B9%855-50-%E6%8A%98%E5%8F%B0%E8%82%A124-87%E5%85%83-232141015.html",
-     "published": "2026-12-05T07:21:41+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "(中央社台北2026年12月 5日電)友達光電在OTC US掛牌ADR以7.541美元作收，下跌0.439美元，跌幅 5.50%。由於每單位友達 ADR相當於台股10股友達普通股，以12月 4日新台幣",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "中華電信ADR4日上漲0.52美元漲幅1.07%折台股162.30元",
-     "link": "https://tw.stock.yahoo.com/news/%E4%B8%AD%E8%8F%AF%E9%9B%BB%E4%BF%A1adr4%E6%97%A5%E4%B8%8A%E6%BC%B20-52%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%851-07-%E6%8A%98%E5%8F%B0%E8%82%A1162-30%E5%85%83-232137369.html",
-     "published": "2026-12-05T07:21:37+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "(中央社台北2026年12月 5日電)中華電信在NYSE掛牌ADR 以 49.21美元作收，上漲0.52美元，漲幅 1.07%。由於每單位中華電信 ADR相當於台股10股中華電信普通股，以12月 4日",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "聯電ADR4日下跌0.63美元跌幅4.35%折台股91.29元",
-     "link": "https://tw.stock.yahoo.com/news/%E8%81%AF%E9%9B%BBadr4%E6%97%A5%E4%B8%8B%E8%B7%8C0-63%E7%BE%8E%E5%85%83%E8%B7%8C%E5%B9%854-35-%E6%8A%98%E5%8F%B0%E8%82%A191-29%E5%85%83-232135479.html",
-     "published": "2026-12-05T07:21:35+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "(中央社台北2026年12月 5日電)聯電在NYSE掛牌 ADR以13.84美元作收，下跌0.63美元，跌幅 4.35%。由於每單位聯電 ADR相當於台股 5股聯電普通股，以12月 4日新台幣匯市收盤",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "台積電ADR4日下跌17.64美元跌幅4.69%折台股2364.14元",
-     "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr4%E6%97%A5%E4%B8%8B%E8%B7%8C17-64%E7%BE%8E%E5%85%83%E8%B7%8C%E5%B9%854-69-%E6%8A%98%E5%8F%B0%E8%82%A12364-14%E5%85%83-232133386.html",
-     "published": "2026-12-05T07:21:33+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "(中央社台北2026年12月 5日電)台積電在NYSE掛牌 ADR以358.41美元作收，下跌17.64美元，跌幅 4.69%。由於每單位台積電 ADR相當於台股 5股台積電普通股，以12月 4日新台",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "黃仁勳缺席台積電亞利桑那擴建典禮仍發聲 喊AI是美國再工業化良機：一切才剛開始",
-     "link": "https://tw.news.yahoo.com/%E9%BB%83%E4%BB%81%E5%8B%B3%E7%BC%BA%E5%B8%AD%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%BA%9E%E5%88%A9%E6%A1%91%E9%82%A3%E6%93%B4%E5%BB%BA%E5%85%B8%E7%A6%AE%E4%BB%8D%E7%99%BC%E8%81%B2-%E5%96%8Aai%E6%98%AF%E7%BE%8E%E5%9C%8B%E5%86%8D%E5%B7%A5%E6%A5%AD%E5%8C%96%E8%89%AF%E6%A9%9F-%E5%88%87%E6%89%8D%E5%89%9B%E9%96%8B%E5%A7%8B-230400480.html",
-     "published": "2026-12-05T07:04:00+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "台積電（2330）今（5）日凌晨舉行美國亞利桑那州第五座晶圓廠動土典禮，雖然輝達（NVIDIA）執行長黃仁勳未親自出席，但仍透過台積電官方新聞稿發聲，直言AI是讓美國實現「再工業化」的千載難逢良機，並",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "AI投資回報疑慮再起！美股主指全跌 輝達重挫7.81%、台積電ADR跌4.69％",
-     "link": "https://tw.news.yahoo.com/ai%E6%8A%95%E8%B3%87%E5%9B%9E%E5%A0%B1%E7%96%91%E6%85%AE%E5%86%8D%E8%B5%B7-%E7%BE%8E%E8%82%A1%E4%B8%BB%E6%8C%87%E5%85%A8%E8%B7%8C-%E8%BC%9D%E9%81%94%E9%87%8D%E6%8C%AB7-81-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E8%B7%8C4-230356809.html",
-     "published": "2026-12-05T07:03:56+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "[Newtalk新聞] 人工智慧（AI）大廠輝達（NVIDIA）傳出可能延後提交季度申報文件，加上OpenAI營收不如預期的消息，科技股歷經數週震盪交易後，不確定性進一步升高，美國股市四大指數4日均收",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "周末精選｜台股明年高點挑戰5萬3~5萬7 各大法人展望及選股策略一次看",
-     "link": "https://tw.stock.yahoo.com/news/%E5%91%A8%E6%9C%AB%E7%B2%BE%E9%81%B8-%E5%8F%B0%E8%82%A1%E6%98%8E%E5%B9%B4%E9%AB%98%E9%BB%9E%E6%8C%91%E6%88%B05%E8%90%AC3-5%E8%90%AC7-%E5%90%84%E5%A4%A7%E6%B3%95%E4%BA%BA%E5%B1%95%E6%9C%9B%E5%8F%8A%E9%81%B8%E8%82%A1%E7%AD%96%E7%95%A5-%E6%AC%A1%E7%9C%8B-230000970.html",
-     "published": "2026-12-05T07:00:00+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "【記者羅元駿／台北報導】台股近期震盪激烈，隨著時序即將邁向2027年，多家金融機構紛紛發表明年台股展望，法人普遍認為，2027年AI產業將由單一晶片算力等競爭，邁向AI系統整合與應用，市場焦點從題材轉",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "川普盛讚台積電擴張計畫 聚焦AI熱潮帶來就業提振經濟",
-     "link": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E7%9B%9B%E8%AE%9A%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%93%B4%E5%BC%B5%E8%A8%88%E7%95%AB-%E8%81%9A%E7%84%A6ai%E7%86%B1%E6%BD%AE%E5%B8%B6%E4%BE%86%E5%B0%B1%E6%A5%AD%E6%8F%90%E6%8C%AF%E7%B6%93%E6%BF%9F-225916716.html",
-     "published": "2026-12-05T06:59:16+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "（中央社鳳凰城4日綜合外電報導）美國總統川普正將經濟政策押注於人工智慧（AI）產業成長。他今天走訪亞利桑那州一座晶片廠，以行動凸顯全球晶圓代工龍頭台積電雄心勃勃的美國擴張計畫。",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "沒多餘晶圓了！魏哲家幽默點名三大設備商 喊話客戶：別再向台積電施壓",
-     "link": "https://tw.news.yahoo.com/%E6%B2%92%E5%A4%9A%E9%A4%98%E6%99%B6%E5%9C%93%E4%BA%86-%E9%AD%8F%E5%93%B2%E5%AE%B6%E5%B9%BD%E9%BB%98%E9%BB%9E%E5%90%8D%E4%B8%89%E5%A4%A7%E8%A8%AD%E5%82%99%E5%95%86-%E5%96%8A%E8%A9%B1%E5%AE%A2%E6%88%B6-%E5%88%A5%E5%86%8D%E5%90%91%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%96%BD%E5%A3%93-225500408.html",
-     "published": "2026-12-05T06:55:00+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "台積電（2330）今（5）日凌晨舉行美國亞利桑那州廠擴建慶祝典禮暨第五座晶圓廠動土典禮，董事長暨總裁魏哲家一開場便向在場客戶喊話，已經沒有多餘的晶圓可以分配，更當場點名艾司摩爾（ASML）、應用材料（",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "台積電擴廠典禮川普出席動土 魏哲家：在美總投資2650億美元",
-     "link": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%93%B4%E5%BB%A0%E5%85%B8%E7%A6%AE%E5%B7%9D%E6%99%AE%E5%87%BA%E5%B8%AD%E5%8B%95%E5%9C%9F-%E9%AD%8F%E5%93%B2%E5%AE%B6-%E5%9C%A8%E7%BE%8E%E7%B8%BD%E6%8A%95%E8%B3%872650%E5%84%84%E7%BE%8E%E5%85%83-225136712.html",
-     "published": "2026-12-05T06:51:36+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "台積電在美國亞利桑那州鳳凰城的晶圓廠區週五（12/4）舉行第五期動土典禮，執行長魏哲家在典禮上宣布，台積電將在美追加投資1000億美元。美國總統川普也出席了這場典禮，輝達執行長黃仁勳則未現身。",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "川普首訪台積電美國廠喊：再增1000億美元投資 第五廠生產1.4奈米",
-     "link": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E9%A6%96%E8%A8%AA%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%BE%8E%E5%9C%8B%E5%BB%A0%E5%96%8A-%E5%86%8D%E5%A2%9E1000%E5%84%84%E7%BE%8E%E5%85%83%E6%8A%95%E8%B3%87-%E7%AC%AC%E4%BA%94%E5%BB%A0%E7%94%9F%E7%94%A21-4%E5%A5%88%E7%B1%B3-224900779.html",
-     "published": "2026-12-05T06:49:00+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "晶圓代工龍頭台積電（2330）於台灣時間今日凌晨舉行美國亞利桑那州廠擴建慶祝典禮暨第五座晶圓廠動土典禮，美國總統川普首度親赴台積電美國廠區。台積電正式宣布啟動第五座晶圓廠及南方擴建廠區，未來南北廠區合",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "台積電美廠擴建動土典禮 科技巨頭同台向魏哲家爭取產能",
-     "link": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%BE%8E%E5%BB%A0%E6%93%B4%E5%BB%BA%E5%8B%95%E5%9C%9F%E5%85%B8%E7%A6%AE-%E7%A7%91%E6%8A%80%E5%B7%A8%E9%A0%AD%E5%90%8C%E5%8F%B0%E5%90%91%E9%AD%8F%E5%93%B2%E5%AE%B6%E7%88%AD%E5%8F%96%E7%94%A2%E8%83%BD-224512223.html",
-     "published": "2026-12-05T06:45:12+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "（中央社記者張欣瑜舊金山／林宏翰鳳凰城4日專電）台積電今天舉行亞利桑那州廠擴建動土典禮，橫跨不同晶片應用領域的重量級客戶，包括蘋果前任執行長，以及超微、博通、高通現任執行長都一同站台。他們不約而同向魏",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "財經時事／黃仁勳滿血回歸輝達 台灣供應鏈樂看台股挑戰5萬點",
-     "link": "https://tw.news.yahoo.com/%E8%B2%A1%E7%B6%93%E6%99%82%E4%BA%8B-%E9%BB%83%E4%BB%81%E5%8B%B3%E6%BB%BF%E8%A1%80%E5%9B%9E%E6%AD%B8%E8%BC%9D%E9%81%94-%E5%8F%B0%E7%81%A3%E4%BE%9B%E6%87%89%E9%8F%88%E6%A8%82%E7%9C%8B%E5%8F%B0%E8%82%A1%E6%8C%91%E6%88%B05%E8%90%AC%E9%BB%9E-222859222.html",
-     "published": "2026-12-05T06:28:59+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "AI教父、輝達創辦人黃仁勳12日辭去執行長一職，時隔11天滿血回歸，振奮全球AI股，不僅輝達股價大漲超過31%，台股也跟著上演史上最大漲幅行情。雖然一天後，股市激情就被川普新關稅打亂，同時間各界也開始",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "創業是門科學實驗2／清大化學高材生窮到僅剩兩萬元也不進台積電 靠兩品牌成上櫃公司董座",
-     "link": "https://tw.news.yahoo.com/%E5%89%B5%E6%A5%AD%E6%98%AF%E9%96%80%E7%A7%91%E5%AD%B8%E5%AF%A6%E9%A9%972-%E6%B8%85%E5%A4%A7%E5%8C%96%E5%AD%B8%E9%AB%98%E6%9D%90%E7%94%9F%E7%AA%AE%E5%88%B0%E5%83%85%E5%89%A9%E5%85%A9%E8%90%AC%E5%85%83%E4%B9%9F%E4%B8%8D%E9%80%B2%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E9%9D%A0%E5%85%A9%E5%93%81%E7%89%8C%E6%88%90%E4%B8%8A%E6%AB%83%E5%85%AC%E5%8F%B8%E8%91%A3%E5%BA%A7-222858841.html",
-     "published": "2026-12-05T06:28:58+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "在1,500億保健食品紅海中突圍的上櫃新兵騰勢，董事長張智翔是清大化學系畢業的理工男，25歲時與同學集資30萬元創業，不到一年，合夥人便提議乾脆去台積電上班，並相繼離開。他卻守著戶頭裡僅剩2萬多元的資",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "台股擁六利多需防四變數 短線震盪偏多",
-     "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%93%81%E5%85%AD%E5%88%A9%E5%A4%9A%E9%9C%80%E9%98%B2%E5%9B%9B%E8%AE%8A%E6%95%B8-%E7%9F%AD%E7%B7%9A%E9%9C%87%E7%9B%AA%E5%81%8F%E5%A4%9A-222849086.html",
-     "published": "2026-12-05T06:28:49+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "台股昨（4）日受OpenAI傳出營收未達標等干擾，引發高檔賣壓出籠，台積電等權值股走疲壓盤，終場跌1,079點收40,963點，失守5日線。法人指出，大盤挾國安基金護盤等六大利多，上有壓、下有撐，短線",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "英特爾先進封裝設計定案 傳聯發科操刀的Google第九代TPU率先採用",
-     "link": "https://tw.news.yahoo.com/%E8%8B%B1%E7%89%B9%E7%88%BE%E5%85%88%E9%80%B2%E5%B0%81%E8%A3%9D%E8%A8%AD%E8%A8%88%E5%AE%9A%E6%A1%88-%E5%82%B3%E8%81%AF%E7%99%BC%E7%A7%91%E6%93%8D%E5%88%80%E7%9A%84google%E7%AC%AC%E4%B9%9D%E4%BB%A3tpu%E7%8E%87%E5%85%88%E6%8E%A1%E7%94%A8-222849106.html",
-     "published": "2026-12-05T06:28:49+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "英特爾持續推進先進封裝布局，英特爾晶圓代工先進封裝業務開發副總裁暨總經理Mark P. Gardner昨（4）日表示，其EMIB-T技術已順利完成首家客戶的設計定案（tape-out），這是關鍵的里程",
      "backfill": false,
      "metrics": null
     },
@@ -1117,6 +1081,90 @@
     }
    ],
    "全球國際新聞": [
+    {
+     "title": "美軍F-16戰機墜毀荷莫茲海峽附近 川普稱飛行員已獲救",
+     "link": "https://www.cna.com.tw/news/aopl/202612050031.aspx",
+     "published": "2026-12-05T09:48:57+08:00",
+     "source": "中央社",
+     "language": "zh",
+     "rss_category": "國際",
+     "category": "全球國際新聞",
+     "description": "（中央社華盛頓4日綜合外電報導）華爾街日報等媒體報導，美軍1架F-16戰機今天在荷莫茲海峽（Strait of Hormuz）附近墜毀，飛行員已由美軍無人艇救起。美國總統川普表示，飛行員「狀況很好」。",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "中資駭客據稱利用AI入侵美國機構 中情局與FBI赫然在列",
+     "link": "https://www.cna.com.tw/news/aopl/202612050030.aspx",
+     "published": "2026-12-05T09:41:55+08:00",
+     "source": "中央社",
+     "language": "zh",
+     "rss_category": "國際",
+     "category": "全球國際新聞",
+     "description": "（中央社華盛頓4日綜合外電報導）紐約時報今天引述美國官員的話報導，中資相關駭客疑利用先進人工智慧（AI）工具，近期入侵中情局、聯邦調查局與農業部等美國機構；中國方面則維持一貫否認的態度。",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "黃仁勳稱曾攜個人裝置訪中 未考慮遭監控問題",
+     "link": "https://www.cna.com.tw/news/aopl/202612050028.aspx",
+     "published": "2026-12-05T09:33:50+08:00",
+     "source": "中央社",
+     "language": "zh",
+     "rss_category": "國際",
+     "category": "全球國際新聞",
+     "description": "（中央社華盛頓4日綜合外電報導）根據輝達（Nvidia）執行長黃仁勳本週稍早接受美國聯邦眾議院兩個委員會閉門訪談的逐字稿副本，黃仁勳向國會議員表示，他多次訪問中國期間都會攜帶個人裝置，且並未擔心遭到監控。",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "股神巴菲特低調下葬家鄉奧瑪哈 僅至親送別",
+     "link": "https://www.cna.com.tw/news/aopl/202612050025.aspx",
+     "published": "2026-12-05T08:52:43+08:00",
+     "source": "中央社",
+     "language": "zh",
+     "rss_category": "國際",
+     "category": "全球國際新聞",
+     "description": "（中央社奧瑪哈4日綜合外電報導）已故億萬富豪投資人巴菲特的兒子霍華德．巴菲特今天向美聯社透露，巴菲特昨天已在一場小型儀式中下葬，僅3名子女與仍在世的胞妹出席。",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "黃仁勳眾院作證逐字稿出爐 回答「我不記得」138次",
+     "link": "https://www.cna.com.tw/news/aopl/202612050024.aspx",
+     "published": "2026-12-05T08:45:41+08:00",
+     "source": "中央社",
+     "language": "zh",
+     "rss_category": "國際",
+     "category": "全球國際新聞",
+     "description": "（中央社華盛頓4日綜合外電報導）美國國會議員今天公布輝達（Nvidia）執行長黃仁勳本週稍早向聯邦眾議院兩個委員會作證的逐字稿，內容涉及他與黃樂的關係，以及輝達對先進AI晶片遭轉運至中國一事的知情程度。",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "德國選擇黨叩關邦級執政權 薩克森安哈特邦長選舉受矚",
+     "link": "https://www.cna.com.tw/news/aopl/202612050023.aspx",
+     "published": "2026-12-05T08:45:39+08:00",
+     "source": "中央社",
+     "language": "zh",
+     "rss_category": "國際",
+     "category": "全球國際新聞",
+     "description": "（中央社記者林尚縈柏林4日專電）德國東部薩克森－安哈特邦議會8日將選舉新任邦長。由於其他政黨未能就共同候選人達成共識，另類選擇黨（AfD）即使未獲他黨議員支持，仍可能首度取得邦級政權，考驗德國主流政黨長期拒絕與極右派合作的政治「防火牆」。",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "川普出席台積電亞利桑那州擴廠動土 金色鏟子帶上空軍一號[影]",
+     "link": "https://www.cna.com.tw/news/aopl/202612050022.aspx",
+     "published": "2026-12-05T08:45:37+08:00",
+     "source": "中央社",
+     "language": "zh",
+     "rss_category": "國際",
+     "category": "全球國際新聞",
+     "description": "（中央社記者侯姿瑩華盛頓4日專電）美國總統川普今天前往亞利桑那州鳳凰城，出席台積電擴廠動土典禮，與台積電董事長暨總裁魏哲家等人一同在指定位置挖土三下，代表正式動工。川普對現場的金色大鏟子愛不釋手，據外媒報導，他離場時還把鏟子帶走。",
+     "backfill": false,
+     "metrics": null
+    },
     {
      "title": "台積電美國投資仍為2650億美元 川普喊價3650億",
      "link": "https://www.cna.com.tw/news/aopl/202612050019.aspx",
@@ -1197,7 +1245,7 @@
      "language": "zh",
      "rss_category": "國際",
      "category": "全球國際新聞",
-     "description": "（中央社記者侯姿瑩華盛頓／林宏翰鳳凰城3日專電）美國總統川普今天前往亞利桑那州鳳凰城，出席台積電擴廠動土典禮。董事長魏哲家承諾在美打造「最先進的生態系」，對於川普宣稱，台積電在美總投資額將達「3650億美元」，台積電隨後表示，對美投資總金額仍是2650億美元。",
+     "description": "（中央社記者侯姿瑩華盛頓／林宏翰鳳凰城4日專電）美國總統川普今天前往亞利桑那州鳳凰城，出席台積電擴廠動土典禮。董事長魏哲家承諾在美打造「最先進的生態系」，對於川普宣稱，台積電在美總投資額將達「3650億美元」，台積電隨後表示，對美投資總金額仍是2650億美元。",
      "backfill": false,
      "metrics": null
     },
@@ -1250,54 +1298,6 @@
      "metrics": null
     },
     {
-     "title": "小飛機哈瓦那撒「獨立宣言」傳單 呼籲古巴人民爭取權利",
-     "link": "https://www.cna.com.tw/news/aopl/202612050003.aspx",
-     "published": "2026-12-05T01:50:48+08:00",
-     "source": "中央社",
-     "language": "zh",
-     "rss_category": "國際",
-     "category": "全球國際新聞",
-     "description": "（中央社哈瓦那4日綜合外電報導）兩架小型飛機今天從古巴首都哈瓦那上空撒下傳單，要求自由選舉、言論自由等權利。總統狄亞士-卡奈譴責此舉是反政府挑釁。",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "路透：美晶片出口新規上路後 亞洲AI基建融資遭延宕",
-     "link": "https://www.cna.com.tw/news/aopl/202612040322.aspx",
-     "published": "2026-12-04T23:19:35+08:00",
-     "source": "中央社",
-     "language": "zh",
-     "rss_category": "國際",
-     "category": "全球國際新聞",
-     "description": "（中央社香港4日綜合外電報導）知情人士透露，美國11月實施新的晶片出口管制後，銀行業擔心亞洲一些人工智慧（AI）基礎設施業者可能無法取得所需許可，因此正在加強檢視申貸企業，並造成聯貸計畫延後。",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "川普將赴台積電亞利桑那廠會魏哲家 稱沒看到黃仁勳違法跡象",
-     "link": "https://www.cna.com.tw/news/aopl/202612040321.aspx",
-     "published": "2026-12-04T23:16:32+08:00",
-     "source": "中央社",
-     "language": "zh",
-     "rss_category": "國際",
-     "category": "全球國際新聞",
-     "description": "（中央社記者侯姿瑩華盛頓4日專電）美國總統川普今天將前往亞利桑那州鳳凰城，出席台積電擴廠動土典禮。他在出發前表示，將會晤台積電董事長暨總裁魏哲家，魏哲家被視為製造晶片的最頂尖人物；川普也說，沒看到輝達執行長黃仁勳的違法跡象，盼國會聽證會早點結束，讓黃重返工作。",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "俄指歐洲密謀封鎖加里寧格勒 立陶宛：認知作戰、安全威脅未升",
-     "link": "https://www.cna.com.tw/news/aopl/202612040318.aspx",
-     "published": "2026-12-04T22:35:23+08:00",
-     "source": "中央社",
-     "language": "zh",
-     "rss_category": "國際",
-     "category": "全球國際新聞",
-     "description": "（中央社記者游堯茹維爾紐斯4日專電）俄羅斯近日引用一份疑似捏造的法英領袖談話紀錄，指控歐洲密謀封鎖甚至併吞加里寧格勒，並揚言可能爆發核戰。法、英駁斥文件為偽造；立陶宛則表示，俄方言論是資訊及心理施壓的一環，區域安全威脅評估並未改變。",
-     "backfill": false,
-     "metrics": null
-    },
-    {
      "title": "出售北京工廠後 資生堂再宣布12月底上海工廠停產",
      "link": "https://www.cna.com.tw/news/acn/202612040317.aspx",
      "published": "2026-12-04T22:33:21+08:00",
@@ -1306,42 +1306,6 @@
      "rss_category": "兩岸",
      "category": "全球國際新聞",
      "description": "（中央社台北4日電）日本化妝品公司資生堂今天宣布，將於本月底停止中國上海子公司工廠的生產，此舉是為優化生產和物流體制，提高全球工廠的整體產能利用率，並改善成本效益。資生堂於11月還出售旗下子公司與北京工廠，調整在中國的布局。",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "佛州G20峰會將登場 川普預計普丁不會親赴美國",
-     "link": "https://www.cna.com.tw/news/aopl/202612040316.aspx",
-     "published": "2026-12-04T22:31:19+08:00",
-     "source": "中央社",
-     "language": "zh",
-     "rss_category": "國際",
-     "category": "全球國際新聞",
-     "description": "（中央社華盛頓4日綜合外電報導）美國總統川普今天表示，他預計俄羅斯總統普丁（Vladimir Putin）不會出席本月在佛州舉行的20國集團（G20）峰會，俄方將改派高階代表與會。",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "台日攜手因應少子化 交流AI生殖醫學與高齡生育新技術",
-     "link": "https://www.cna.com.tw/news/aopl/202612040315.aspx",
-     "published": "2026-12-04T22:30:17+08:00",
-     "source": "中央社",
-     "language": "zh",
-     "rss_category": "國際",
-     "category": "全球國際新聞",
-     "description": "（中央社記者戴雅真東京4日專電）台日共同面臨的少子化及高齡生育挑戰，台灣茂盛醫院今天在駐日代表處台灣文化中心舉辦「台日生殖醫學新科技文化交流會」，邀集東京大學醫院及台灣生殖醫療專家，探討人工智慧（AI）在卵子品質評估、胚胎篩選等領域的最新應用，深化台日醫療合作。",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "歐盟對中國輪胎及感熱紙課反補貼稅 稅率最高70.5%",
-     "link": "https://www.cna.com.tw/news/aopl/202612040309.aspx",
-     "published": "2026-12-04T22:05:04+08:00",
-     "source": "中央社",
-     "language": "zh",
-     "rss_category": "國際",
-     "category": "全球國際新聞",
-     "description": "（中央社布魯塞爾4日綜合外電報導）歐洲聯盟執行委員會（European Commission）今天表示，歐盟對部分從中國進口的輪胎與輕量感熱紙產品課徵反補貼稅，以保護歐洲生產商免受其所稱不公平補貼的衝擊。",
      "backfill": false,
      "metrics": null
     },
@@ -1462,7 +1426,7 @@
      "rss_category": "兩岸",
      "category": "全球國際新聞",
      "description": "（中央社台北4日電）中國留學生在日本東京車站涉嫌把乘客推落軌道致死事件持續發酵。在大批日本民眾到中國駐日大使館外抗議後，中國官媒3日還稱日本國內「有人藉故生事」，而截至目前為止，中國外交部及中國駐日本大使館均未針對此刑事案件發布正式官方回應或致歉聲明。",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -1474,7 +1438,7 @@
      "rss_category": "兩岸",
      "category": "全球國際新聞",
      "description": "（中央社記者張謙香港4日電）香港保安局近日聲稱有潛逃海外的港人及組織「假借社會議題煽動情緒」，企圖「以災亂港」。",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -1852,6 +1816,18 @@
      "metrics": null
     },
     {
+     "title": "邀老兵重遊舊地 馬祖推主題遊程",
+     "link": "https://www.cna.com.tw/news/ahel/202612040200.aspx",
+     "published": "2026-12-04T17:07:06+08:00",
+     "source": "中央社",
+     "language": "zh",
+     "rss_category": "地方",
+     "category": "社會",
+     "description": "（中央社記者潘欣彤連江縣4日電）為推廣馬祖戰地觀光，連江縣交通旅遊局輔導在地業者推出老兵返馬主題遊程，邀請昔日曾在馬祖服役的官兵，與老戰友或家人重回當年駐守的地方，回味往事。",
+     "backfill": false,
+     "metrics": null
+    },
+    {
      "title": "鄭朝方展開全縣謝票 「縣政行前」聽取地方建設需求",
      "link": "https://www.cna.com.tw/news/aloc/202612040188.aspx",
      "published": "2026-12-04T16:30:38+08:00",
@@ -2010,6 +1986,54 @@
    ],
    "生活": [
     {
+     "title": "台鐵新市站電車線脫落 台南善化至永康間雙線暫時不通",
+     "link": "https://www.cna.com.tw/news/ahel/202612050034.aspx",
+     "published": "2026-12-05T10:03:03+08:00",
+     "source": "中央社",
+     "language": "zh",
+     "rss_category": "生活",
+     "category": "生活",
+     "description": "（中央社記者黃巧雯台北5日電）台鐵新市站今天上午發生東正線電車線脫落，並影響西正線，導致善化至永康間雙線暫時不通。台鐵表示，電力人員已前往事故現場搶修，上午8時30分起善化至台南間改以公路接駁。",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "毛孩商機從保健品延伸至新藥 業者：市場規模比想像大",
+     "link": "https://www.cna.com.tw/news/ahel/202612050026.aspx",
+     "published": "2026-12-05T09:06:46+08:00",
+     "source": "中央社",
+     "language": "zh",
+     "rss_category": "生活",
+     "category": "生活",
+     "description": "（中央社記者何秀玲台北5日電）繼寵物新藥業者寶泰生醫去年登錄興櫃後，布局寵物保健品的騰勢與寵物機能性食品的禾碩康-KY於12月接力。業者認為，寵物經濟才剛開始，消費需求朝專業保健及高階醫療發展，隨寵物數量增加、飼主支付意願提高，「市場規模可能比想像中更大」。",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "12/7前高溫上看32度以上 吳德榮：下週北台灣轉濕涼",
+     "link": "https://www.cna.com.tw/news/ahel/202612050018.aspx",
+     "published": "2026-12-05T08:14:28+08:00",
+     "source": "中央社",
+     "language": "zh",
+     "rss_category": "生活",
+     "category": "生活",
+     "description": "（中央社記者黃巧雯台北5日電）氣象專家吳德榮表示，12月7日前晴朗穩定，高溫上看32度以上，8日微弱鋒面掠過，9至12日鋒面及東北風挾「弱冷空氣」南下，北部及東半部轉有雨，而10至12日北台明顯轉涼。",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "台日攜手因應少子化 交流AI生殖醫學與高齡生育新技術",
+     "link": "https://www.cna.com.tw/news/aopl/202612040315.aspx",
+     "published": "2026-12-04T22:30:17+08:00",
+     "source": "中央社",
+     "language": "zh",
+     "rss_category": "生活",
+     "category": "生活",
+     "description": "（中央社記者戴雅真東京4日專電）台日共同面臨的少子化及高齡生育挑戰，台灣茂盛醫院今天在駐日代表處台灣文化中心舉辦「台日生殖醫學新科技文化交流會」，邀集東京大學醫院及台灣生殖醫療專家，探討人工智慧（AI）在卵子品質評估、胚胎篩選等領域的最新應用，深化台日醫療合作。",
+     "backfill": false,
+     "metrics": null
+    },
+    {
      "title": "幾米沉浸式展覽曼谷登場 台泰插畫家跨文化交流",
      "link": "https://www.cna.com.tw/news/ahel/202612040313.aspx",
      "published": "2026-12-04T22:13:12+08:00",
@@ -2042,6 +2066,30 @@
      "rss_category": "生活",
      "category": "生活",
      "description": "（中央社記者汪淑芬台北4日電）多名國際鯨豚保育專家今天拜會環境部長彭啓明，與會專家表示，這次拜訪台灣，能一次目睹8隻白海豚，幸運得像中樂透。",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "大樂透第115111期開獎",
+     "link": "https://www.cna.com.tw/news/ahel/202612040286.aspx",
+     "published": "2026-12-04T20:52:10+08:00",
+     "source": "中央社",
+     "language": "zh",
+     "rss_category": "生活",
+     "category": "生活",
+     "description": "（中央社台北4日電）大樂透第115111期今晚開獎。中獎號碼為13、42、27、18、35、28，特別號44。",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "今彩539第115293期開獎",
+     "link": "https://www.cna.com.tw/news/ahel/202612040283.aspx",
+     "published": "2026-12-04T20:45:03+08:00",
+     "source": "中央社",
+     "language": "zh",
+     "rss_category": "生活",
+     "category": "生活",
+     "description": "（中央社台北4日電）今彩539第115293期開獎，中獎號碼38、32、26、09、08。3星彩中獎號碼132，4星彩中獎號碼2396。",
      "backfill": false,
      "metrics": null
     },
@@ -2150,42 +2198,6 @@
      "rss_category": "生活",
      "category": "生活",
      "description": "（中央社記者黃巧雯台北4日電）氣象署今天表示，12月7日前大致晴到多雲，高溫上看33度，鋒面8日接近、9日通過，東北季風影響，北部、東半部轉局部短暫陣雨，北、東部高溫降到22至24度，低溫探18、19度。",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "邀老兵重遊舊地 馬祖推主題遊程",
-     "link": "https://www.cna.com.tw/news/ahel/202612040200.aspx",
-     "published": "2026-12-04T17:07:06+08:00",
-     "source": "中央社",
-     "language": "zh",
-     "rss_category": "生活",
-     "category": "生活",
-     "description": "（中央社記者潘欣彤連江縣4日電）為推廣馬祖戰地觀光，連江縣交通旅遊局輔導在地業者推出老兵返馬主題遊程，邀請昔日曾在馬祖服役的官兵，與老戰友或家人重回當年駐守的地方，回味往事。",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "日本高專年逾千人來台交流 半導體、AI成合作重點",
-     "link": "https://www.cna.com.tw/news/ahel/202612040189.aspx",
-     "published": "2026-12-04T16:32:41+08:00",
-     "source": "中央社",
-     "language": "zh",
-     "rss_category": "生活",
-     "category": "生活",
-     "description": "（中央社記者陳至中台北4日電）教育部今天表示，日本的高等專門學校（高專）去年派遣4737人到海外研修或實習，約1/4來到台灣。台日兩國技職近年都加強AI、半導體人才培育，夥伴關係相當堅實。",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "育兒新制子法預告 勞動部：產假滿8週後可提前銷假",
-     "link": "https://www.cna.com.tw/news/ahel/202612040183.aspx",
-     "published": "2026-12-04T16:26:28+08:00",
-     "source": "中央社",
-     "language": "zh",
-     "rss_category": "生活",
-     "category": "生活",
-     "description": "（中央社記者汪淑芬台北4日電）政府推動友善育兒，明年起產假最長可達14週。勞動部昨天預告相關子法，今天說明，8週的產假仍強制，之後若勞工有意願可提前銷假，但不得再申請未請畢產檢假及剩餘產假。",
      "backfill": false,
      "metrics": null
     },
@@ -2378,30 +2390,6 @@
      "rss_category": "文化",
      "category": "生活",
      "description": "（中央社台北2日電）國立臺灣文學館舉辦「臺灣文學獎金典本事系列講座」，本週末推出4場觀照母語及土地的講座，邀讀者與得獎作家相遇，看見不同的生命故事。",
-     "backfill": true,
-     "metrics": null
-    },
-    {
-     "title": "人權館手機導覽系統上線 9種語言打造友善參觀體驗",
-     "link": "https://www.cna.com.tw/news/acul/202612020054.aspx",
-     "published": "2026-12-02T10:27:20+08:00",
-     "source": "中央社",
-     "language": "zh",
-     "rss_category": "文化",
-     "category": "生活",
-     "description": "（中央社記者趙靜瑜台北2日電）國家人權博物館景美園區「手機語音導覽系統」正式上線，提供華語、英語、台語、客語、日語、韓語、印尼語、越南語及泰語9種語言版本，打造友善參觀體驗。",
-     "backfill": true,
-     "metrics": null
-    },
-    {
-     "title": "台北愛樂少年樂團成軍20週年音樂會 4指揮輪番上陣",
-     "link": "https://www.cna.com.tw/news/acul/202612020049.aspx",
-     "published": "2026-12-02T10:12:09+08:00",
-     "source": "中央社",
-     "language": "zh",
-     "rss_category": "文化",
-     "category": "生活",
-     "description": "（中央社記者趙靜瑜台北2日電）台北愛樂少年樂團成軍20年，陪伴無數音樂學子積累樂團經驗，將舉行「少年英雄會」音樂會，邀請指揮陳仕杰、黃任賢、游家輔與劉柏宏輪番上陣，展現深耕青少年音樂教育的努力。",
      "backfill": true,
      "metrics": null
     }
@@ -2682,7 +2670,7 @@
      "rss_category": "運動",
      "category": "運動",
      "description": "（中央社記者蘇志畬台北4日電）台灣投手曾峻岳與美國職棒紐約大都會隊達成小聯盟合約共識，外媒報導簽約金為10萬美元（約新台幣330萬元），母隊中華職棒富邦悍將隊可獲2.5萬美元（約新台幣82.5萬元）入札金。",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -3092,13 +3080,73 @@
      "rss_category": "房市",
      "category": "房市",
      "description": "台北市不動產仲介公會理事長蘇金城今天表示，今年已近尾聲，股市前景雖未明朗，房地產政策利空應已出盡，影響市場動能的關注焦點，將集中在利率及匯率變動。",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     }
    ]
   },
   "en_news": {
    "Startup": [
+    {
+     "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+     "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+     "published": "2026-12-05T09:56:13+08:00",
+     "source": "Hacker News",
+     "language": "en",
+     "rss_category": "Startup",
+     "category": "Startup",
+     "description": "Comments",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "Tinybrowser: A browser running directly in the browser",
+     "link": "https://tinybrowser.ericc.ch/",
+     "published": "2026-12-05T09:48:41+08:00",
+     "source": "Hacker News",
+     "language": "en",
+     "rss_category": "Startup",
+     "category": "Startup",
+     "description": "Comments",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "Millennium Prize Problems Update",
+     "link": "https://www.claymath.org/news/millennium-prize-problems-update",
+     "published": "2026-12-05T09:15:34+08:00",
+     "source": "Hacker News",
+     "language": "en",
+     "rss_category": "Startup",
+     "category": "Startup",
+     "description": "Comments",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+     "link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+     "published": "2026-12-05T09:08:51+08:00",
+     "source": "Hacker News",
+     "language": "en",
+     "rss_category": "Startup",
+     "category": "Startup",
+     "description": "Comments",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "My OpenAI Dot made a discovery without me asking",
+     "link": "https://echo.ls/dots-cwc",
+     "published": "2026-12-05T08:32:42+08:00",
+     "source": "Hacker News",
+     "language": "en",
+     "rss_category": "Startup",
+     "category": "Startup",
+     "description": "Comments",
+     "backfill": false,
+     "metrics": null
+    },
     {
      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
      "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
@@ -3136,33 +3184,9 @@
      "metrics": null
     },
     {
-     "title": "Post-Quantum GitHub SSH",
-     "link": "https://bauer.codes/post/2026/12/post-quantum-github-ssh",
-     "published": "2026-12-05T05:29:43+08:00",
-     "source": "Hacker News",
-     "language": "en",
-     "rss_category": "Startup",
-     "category": "Startup",
-     "description": "Comments",
-     "backfill": false,
-     "metrics": null
-    },
-    {
      "title": "I just heard from a reliable source that ECC P-256 was broken",
      "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
      "published": "2026-12-05T05:25:29+08:00",
-     "source": "Hacker News",
-     "language": "en",
-     "rss_category": "Startup",
-     "category": "Startup",
-     "description": "Comments",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-     "link": "https://offlaneai.com/",
-     "published": "2026-12-05T04:58:12+08:00",
      "source": "Hacker News",
      "language": "en",
      "rss_category": "Startup",
@@ -3304,18 +3328,6 @@
      "metrics": null
     },
     {
-     "title": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
-     "link": "https://psycnet.apa.org/fulltext/2026-76741-001.html",
-     "published": "2026-12-05T01:31:39+08:00",
-     "source": "Hacker News",
-     "language": "en",
-     "rss_category": "Startup",
-     "category": "Startup",
-     "description": "Comments",
-     "backfill": false,
-     "metrics": null
-    },
-    {
      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
      "link": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
      "published": "2026-12-05T00:47:29+08:00",
@@ -3364,18 +3376,6 @@
      "metrics": null
     },
     {
-     "title": "HN Jobs Trends",
-     "link": "https://hnjobs.mathieularose.com/",
-     "published": "2026-12-04T23:57:57+08:00",
-     "source": "Hacker News",
-     "language": "en",
-     "rss_category": "Startup",
-     "category": "Startup",
-     "description": "Comments",
-     "backfill": false,
-     "metrics": null
-    },
-    {
      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
      "link": "https://cleanyour.tv/",
      "published": "2026-12-04T23:44:29+08:00",
@@ -3391,18 +3391,6 @@
      "title": "Wax: A User-Friendly Syntax for WebAssembly",
      "link": "https://tarides.com/blog/2026-11-26-wax",
      "published": "2026-12-04T23:12:21+08:00",
-     "source": "Hacker News",
-     "language": "en",
-     "rss_category": "Startup",
-     "category": "Startup",
-     "description": "Comments",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
-     "link": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit",
-     "published": "2026-12-04T20:37:52+08:00",
      "source": "Hacker News",
      "language": "en",
      "rss_category": "Startup",
@@ -3456,18 +3444,6 @@
      "rss_category": "Startup",
      "category": "Startup",
      "description": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "Avoiding embarrassment is getting expensive",
-     "link": "https://tornikeo.com/avoiding-embarrassment",
-     "published": "2026-12-04T15:29:18+08:00",
-     "source": "Hacker News",
-     "language": "en",
-     "rss_category": "Startup",
-     "category": "Startup",
-     "description": "Comments",
      "backfill": false,
      "metrics": null
     },
@@ -3568,6 +3544,18 @@
      "metrics": null
     },
     {
+     "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
+     "link": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
+     "published": "2026-12-03T08:58:03+08:00",
+     "source": "Hacker News",
+     "language": "en",
+     "rss_category": "Startup",
+     "category": "Startup",
+     "description": "Comments",
+     "backfill": true,
+     "metrics": null
+    },
+    {
      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
      "link": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed",
      "published": "2026-12-03T05:42:03+08:00",
@@ -3593,6 +3581,18 @@
     }
    ],
    "Tech News": [
+    {
+     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+     "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+     "published": "2026-12-05T09:29:08+08:00",
+     "source": "TechCrunch",
+     "language": "en",
+     "rss_category": "Tech News",
+     "category": "Tech News",
+     "description": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+     "backfill": false,
+     "metrics": null
+    },
     {
      "title": "This $12 Snowflake Multitool Is A Handy Holiday Gift Idea",
      "link": "https://www.slashgear.com/2336766/olight-snowflak-multitool-holiday-gift-idea",
@@ -4108,30 +4108,102 @@
      "description": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
      "backfill": true,
      "metrics": null
-    },
-    {
-     "title": "The most important indicator in AI hasn’t turned red yet",
-     "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
-     "published": "2026-12-04T03:59:55+08:00",
-     "source": "TechCrunch",
-     "language": "en",
-     "rss_category": "Tech News",
-     "category": "Tech News",
-     "description": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-     "backfill": true,
-     "metrics": null
     }
    ],
    "BBC Top Stories": [
     {
+     "title": "The Papers: 'Irresponsible' not to pursue EU ties and King's 'Machina Carta' to curb AI",
+     "link": "https://www.bbc.co.uk/news/articles/cj3vg7kpnzl3o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-05T10:22:54+08:00",
+     "source": "BBC News",
+     "language": "en",
+     "rss_category": "BBC Top Stories",
+     "category": "BBC Top Stories",
+     "description": "A mix of stories make up Saturday's papers.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "Huang closed-door testimony included hundreds of 'I do not recall' and 'I don't know'",
+     "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-05T10:02:18+08:00",
+     "source": "BBC News",
+     "language": "en",
+     "rss_category": "BBC Top Stories",
+     "category": "BBC Top Stories",
+     "description": "During nearly 12 hours of testimony, the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times, according to newly released transcripts.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+     "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-05T10:00:24+08:00",
+     "source": "BBC News",
+     "language": "en",
+     "rss_category": "BBC Top Stories",
+     "category": "BBC Top Stories",
+     "description": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+     "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-05T09:32:28+08:00",
+     "source": "BBC News",
+     "language": "en",
+     "rss_category": "BBC Top Stories",
+     "category": "BBC Top Stories",
+     "description": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-05T08:16:41+08:00",
+     "published": "2026-12-05T09:10:02+08:00",
      "source": "BBC News",
      "language": "en",
      "rss_category": "BBC Top Stories",
      "category": "BBC Top Stories",
      "description": "Trump said the pilot \"is in great shape\" but that \"nobody knows exactly what happened to the plane\".",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "Mostly dry but murky cloud and fog persists for much of UK",
+     "link": "https://www.bbc.co.uk/weather/articles/c3vg2n8ndxego?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-05T09:08:52+08:00",
+     "source": "BBC News",
+     "language": "en",
+     "rss_category": "BBC Top Stories",
+     "category": "BBC Top Stories",
+     "description": "Cloudy, misty and damp weather will continue to dominate in the south this weekend. Northern areas could see something brighter and colder after initial rain.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
+     "link": "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-05T09:00:02+08:00",
+     "source": "BBC News",
+     "language": "en",
+     "rss_category": "BBC Top Stories",
+     "category": "BBC Top Stories",
+     "description": "Taylor Swift, Wayne Rooney and Count Binface were among the other viral highlights from the last 12 months.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+     "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-05T08:11:33+08:00",
+     "source": "BBC News",
+     "language": "en",
+     "rss_category": "BBC Top Stories",
+     "category": "BBC Top Stories",
+     "description": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
      "backfill": false,
      "metrics": null
     },
@@ -4184,18 +4256,6 @@
      "metrics": null
     },
     {
-     "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-     "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-05T05:32:30+08:00",
-     "source": "BBC News",
-     "language": "en",
-     "rss_category": "BBC Top Stories",
-     "category": "BBC Top Stories",
-     "description": "There has been a backlash against extending the TV licence to cover streaming services.",
-     "backfill": false,
-     "metrics": null
-    },
-    {
      "title": "Why is the US concerned about the TV licence fee?",
      "link": "https://www.bbc.co.uk/news/videos/cme87w1wwly0o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-05T05:30:51+08:00",
@@ -4220,18 +4280,6 @@
      "metrics": null
     },
     {
-     "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-     "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-05T05:00:52+08:00",
-     "source": "BBC News",
-     "language": "en",
-     "rss_category": "BBC Top Stories",
-     "category": "BBC Top Stories",
-     "description": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday.",
-     "backfill": false,
-     "metrics": null
-    },
-    {
      "title": "Woman claims £12m lottery prize six months after ticket thrown in bin",
      "link": "https://www.bbc.co.uk/news/articles/ckdd1g1l4zg4o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-05T04:19:27+08:00",
@@ -4252,6 +4300,18 @@
      "rss_category": "BBC Top Stories",
      "category": "BBC Top Stories",
      "description": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+     "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-05T03:02:19+08:00",
+     "source": "BBC News",
+     "language": "en",
+     "rss_category": "BBC Top Stories",
+     "category": "BBC Top Stories",
+     "description": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
      "backfill": false,
      "metrics": null
     },
@@ -4300,18 +4360,6 @@
      "rss_category": "BBC Top Stories",
      "category": "BBC Top Stories",
      "description": "The girl, believed to be of primary-school age, was airlifted to hospital but later pronounced dead.",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "Number of places for each country under UK-EU youth travel scheme revealed",
-     "link": "https://www.bbc.co.uk/news/articles/cmkgdn8j4p2yo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-05T01:32:07+08:00",
-     "source": "BBC News",
-     "language": "en",
-     "rss_category": "BBC Top Stories",
-     "category": "BBC Top Stories",
-     "description": "The scheme will allow 100,000 young Britons to work, study or travel in the EU for up to three years, and vice versa.",
      "backfill": false,
      "metrics": null
     },
@@ -4376,54 +4424,6 @@
      "metrics": null
     },
     {
-     "title": "What you eat could be making your hangovers worse - four meal swaps to try instead",
-     "link": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-04T22:15:13+08:00",
-     "source": "BBC News",
-     "language": "en",
-     "rss_category": "BBC Top Stories",
-     "category": "BBC Top Stories",
-     "description": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop",
-     "link": "https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-04T21:30:23+08:00",
-     "source": "BBC News",
-     "language": "en",
-     "rss_category": "BBC Top Stories",
-     "category": "BBC Top Stories",
-     "description": "Parcel thefts from doorsteps almost never results in an arrest, figures from police forces suggest.",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
-     "link": "https://www.bbc.co.uk/news/articles/crq5vywwg971o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-04T19:44:26+08:00",
-     "source": "BBC News",
-     "language": "en",
-     "rss_category": "BBC Top Stories",
-     "category": "BBC Top Stories",
-     "description": "The new film - I See Buildings Fall Like Lightning - follows a group of friends who realise that dreams and reality don't always match.",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "I had chemo in a hospital with a picture of me on the wall, says comedian Rhod Gilbert",
-     "link": "https://www.bbc.co.uk/news/articles/c6808154en8go?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-04T14:07:31+08:00",
-     "source": "BBC News",
-     "language": "en",
-     "rss_category": "BBC Top Stories",
-     "category": "BBC Top Stories",
-     "description": "The comedian says there's nothing funny about cancer but the irony and humour inspired his new show.",
-     "backfill": false,
-     "metrics": null
-    },
-    {
      "title": "Water Pressure: When the Taps Run Dry",
      "link": "https://www.bbc.co.uk/iplayer/episode/m003529j?at_mid=zoAyG06Y2n&at_campaign=Water_Pressure_When_the_Taps_Run_Dry_news_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m003529j&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Water_Pressure_When_the_Taps_Run_Dry_news_rail&at_bbc_team=BBC&at_creation=News",
      "published": "2026-12-04T14:00:00+08:00",
@@ -4436,26 +4436,14 @@
      "metrics": null
     },
     {
-     "title": "Silly, practical or thoughtful - what makes the best Secret Santa gift?",
-     "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-04T08:09:49+08:00",
+     "title": "Flu in five charts: How bad could it get this winter?",
+     "link": "https://www.bbc.co.uk/news/articles/cwyvd5epv77vo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-04T01:04:54+08:00",
      "source": "BBC News",
      "language": "en",
      "rss_category": "BBC Top Stories",
      "category": "BBC Top Stories",
-     "description": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
-     "backfill": true,
-     "metrics": null
-    },
-    {
-     "title": "Weekly quiz: Who gave Trump a rug with his face woven into it?",
-     "link": "https://www.bbc.co.uk/news/articles/cmwy48g38gvdo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-04T03:18:01+08:00",
-     "source": "BBC News",
-     "language": "en",
-     "rss_category": "BBC Top Stories",
-     "category": "BBC Top Stories",
-     "description": "How much attention did you pay to what happened in the world over the past seven days?",
+     "description": "Flu is hitting earlier and harder this year, with hospital cases in England already double last year's level. How bad might it get?",
      "backfill": true,
      "metrics": null
     }
@@ -4464,12 +4452,36 @@
     {
      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-05T05:13:36+08:00",
+     "published": "2026-12-05T10:34:15+08:00",
      "source": "BBC World",
      "language": "en",
      "rss_category": "BBC World",
      "category": "BBC World",
      "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "Second US judge blocks Trump's plan to build giant arch",
+     "link": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-05T09:32:05+08:00",
+     "source": "BBC World",
+     "language": "en",
+     "rss_category": "BBC World",
+     "category": "BBC World",
+     "description": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+     "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-05T05:32:30+08:00",
+     "source": "BBC World",
+     "language": "en",
+     "rss_category": "BBC World",
+     "category": "BBC World",
+     "description": "There has been a backlash against extending the TV licence to cover streaming services.",
      "backfill": false,
      "metrics": null
     },
@@ -4482,18 +4494,6 @@
      "rss_category": "BBC World",
      "category": "BBC World",
      "description": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-     "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-05T03:02:19+08:00",
-     "source": "BBC World",
-     "language": "en",
-     "rss_category": "BBC World",
-     "category": "BBC World",
-     "description": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
      "backfill": false,
      "metrics": null
     },
@@ -4558,18 +4558,6 @@
      "metrics": null
     },
     {
-     "title": "Second US judge blocks Trump's plan to build giant arch",
-     "link": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-04T22:05:34+08:00",
-     "source": "BBC World",
-     "language": "en",
-     "rss_category": "BBC World",
-     "category": "BBC World",
-     "description": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
-     "backfill": false,
-     "metrics": null
-    },
-    {
      "title": "Remains of another 21 infants found at former mother-and-baby home",
      "link": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-04T21:37:02+08:00",
@@ -4626,7 +4614,7 @@
      "rss_category": "BBC World",
      "category": "BBC World",
      "description": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -4638,7 +4626,7 @@
      "rss_category": "BBC World",
      "category": "BBC World",
      "description": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -4727,6 +4715,18 @@
     }
    ],
    "BBC Business": [
+    {
+     "title": "The biggest revelations of Jensen Huang's week in Washington",
+     "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-05T10:08:26+08:00",
+     "source": "BBC Business",
+     "language": "en",
+     "rss_category": "BBC Business",
+     "category": "BBC Business",
+     "description": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+     "backfill": false,
+     "metrics": null
+    },
     {
      "title": "Chancellor confirms £1.2bn miners' pension cash move",
      "link": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
@@ -4824,14 +4824,14 @@
      "metrics": null
     },
     {
-     "title": "The biggest revelations of Jensen Huang's week in Washington",
-     "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-04T06:51:27+08:00",
+     "title": "Silly, practical or thoughtful - what makes the best Secret Santa gift?",
+     "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-04T08:09:49+08:00",
      "source": "BBC Business",
      "language": "en",
      "rss_category": "BBC Business",
      "category": "BBC Business",
-     "description": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+     "description": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
      "backfill": true,
      "metrics": null
     },
@@ -5092,6 +5092,18 @@
    ],
    "BBC Technology": [
     {
+     "title": "Tech Now",
+     "link": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-05T09:00:00+08:00",
+     "source": "BBC Technology",
+     "language": "en",
+     "rss_category": "BBC Technology",
+     "category": "BBC Technology",
+     "description": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
      "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-05T02:26:00+08:00",
@@ -5142,6 +5154,18 @@
      "metrics": null
     },
     {
+     "title": "What you eat could be making your hangovers worse - four meal swaps to try instead",
+     "link": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-04T22:15:13+08:00",
+     "source": "BBC Health",
+     "language": "en",
+     "rss_category": "BBC Health",
+     "category": "BBC Health",
+     "description": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night",
+     "backfill": false,
+     "metrics": null
+    },
+    {
      "title": "Health boards reintroduce mandatory face masks as flu cases rise",
      "link": "https://www.bbc.co.uk/news/articles/crjeq1x99l8eo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-04T20:15:27+08:00",
@@ -5166,6 +5190,18 @@
      "metrics": null
     },
     {
+     "title": "I had chemo in a hospital with a picture of me on the wall, says comedian Rhod Gilbert",
+     "link": "https://www.bbc.co.uk/news/articles/c6808154en8go?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-04T14:07:31+08:00",
+     "source": "BBC Health",
+     "language": "en",
+     "rss_category": "BBC Health",
+     "category": "BBC Health",
+     "description": "The comedian says there's nothing funny about cancer but the irony and humour inspired his new show.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
      "title": "Maternity hospital whistleblowers to meet committee",
      "link": "https://www.bbc.co.uk/news/articles/cmx2rxq3d0gro?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-04T02:23:22+08:00",
@@ -5174,18 +5210,6 @@
      "rss_category": "BBC Health",
      "category": "BBC Health",
      "description": "The whistleblowers alleged trust bosses were advised not to accept the building because of ongoing issues.",
-     "backfill": true,
-     "metrics": null
-    },
-    {
-     "title": "Flu in five charts: How bad could it get this winter?",
-     "link": "https://www.bbc.co.uk/news/articles/cwyvd5epv77vo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-04T01:04:54+08:00",
-     "source": "BBC Health",
-     "language": "en",
-     "rss_category": "BBC Health",
-     "category": "BBC Health",
-     "description": "Flu is hitting earlier and harder this year, with hospital cases in England already double last year's level. How bad might it get?",
      "backfill": true,
      "metrics": null
     },
@@ -5222,18 +5246,6 @@
      "rss_category": "BBC Health",
      "category": "BBC Health",
      "description": "Until now, when a heart became available from a donor aged 16 or older, children were placed behind adults in the queue.",
-     "backfill": true,
-     "metrics": null
-    },
-    {
-     "title": "Thousands of one-year-olds invited for flu vaccine across England",
-     "link": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-02T09:24:37+08:00",
-     "source": "BBC Health",
-     "language": "en",
-     "rss_category": "BBC Health",
-     "category": "BBC Health",
-     "description": "Some one-year-olds are being offered the nasal flu vaccine this winter to see if it could be offered to all young toddlers across the UK.",
      "backfill": true,
      "metrics": null
     }
@@ -5332,7 +5344,7 @@
      "rss_category": "BBC Science & Environment",
      "category": "BBC Science & Environment",
      "description": "A former Nasa contractor could face ten years in prison for attempting to sell the wheel online for $2,000.",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -5472,6 +5484,90 @@
   "ja_news": {
    "頭條": [
     {
+     "title": "武豊がJRA2万6000回騎乗 史上初",
+     "link": "https://news.yahoo.co.jp/pickup/6605106",
+     "published": "2026-12-05T10:27:55+08:00",
+     "source": "Yahoo! Japan",
+     "language": "ja",
+     "rss_category": "頭條",
+     "category": "頭條",
+     "description": "",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "SNSでつらい気持ち発信 若い世代にどう向き合う 現場で続く模索",
+     "link": "http://www.asahi.com/articles/ASVD236SMVD2OXIE05MM.html",
+     "published": "2026-12-05T10:00:00+08:00",
+     "source": "朝日新聞",
+     "language": "ja",
+     "rss_category": "頭條",
+     "category": "頭條",
+     "description": "",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "「アンフェア」重なる関氏問題 サッチャー氏が説いた「大事なこと」",
+     "link": "http://www.asahi.com/articles/ASVD426J0VD4UTFK004M.html",
+     "published": "2026-12-05T10:00:00+08:00",
+     "source": "朝日新聞",
+     "language": "ja",
+     "rss_category": "頭條",
+     "category": "頭條",
+     "description": "",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "気ににゃるのは何かにゃ？町が逆質問で移住相談「にゃんこ太郎AI」",
+     "link": "https://www.asahi.com/articles/ASVD32GDFVD3PPZB00FM.html",
+     "published": "2026-12-05T10:00:00+08:00",
+     "source": "朝日新聞",
+     "language": "ja",
+     "rss_category": "頭條",
+     "category": "頭條",
+     "description": "",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "核禁条約の再検討会議 宣言採択",
+     "link": "https://news.yahoo.co.jp/pickup/6605102",
+     "published": "2026-12-05T09:37:28+08:00",
+     "source": "Yahoo! Japan",
+     "language": "ja",
+     "rss_category": "頭條",
+     "category": "頭條",
+     "description": "",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "VIVANTネタバレ回避 広がる理由",
+     "link": "https://news.yahoo.co.jp/pickup/6605101",
+     "published": "2026-12-05T09:11:59+08:00",
+     "source": "Yahoo! Japan",
+     "language": "ja",
+     "rss_category": "頭條",
+     "category": "頭條",
+     "description": "",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "NHKなどが支援の公共放送ススピーリネも被害 キーウへの攻撃続く",
+     "link": "http://www.asahi.com/articles/ASVD5059JVD5BQBQ034M.html",
+     "published": "2026-12-05T09:02:19+08:00",
+     "source": "朝日新聞",
+     "language": "ja",
+     "rss_category": "頭條",
+     "category": "頭條",
+     "description": "",
+     "backfill": false,
+     "metrics": null
+    },
+    {
      "title": "6歳で旅立った娘 親に遺したもの",
      "link": "https://news.yahoo.co.jp/pickup/6605100",
      "published": "2026-12-05T08:56:51+08:00",
@@ -5556,30 +5652,6 @@
      "metrics": null
     },
     {
-     "title": "小池都知事 地方交付税見直し訴え",
-     "link": "https://news.yahoo.co.jp/pickup/6605087",
-     "published": "2026-12-05T07:30:36+08:00",
-     "source": "Yahoo! Japan",
-     "language": "ja",
-     "rss_category": "頭條",
-     "category": "頭條",
-     "description": "",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "U-17W杯 コロンビア破り日本8強",
-     "link": "https://news.yahoo.co.jp/pickup/6605089",
-     "published": "2026-12-05T07:08:18+08:00",
-     "source": "Yahoo! Japan",
-     "language": "ja",
-     "rss_category": "頭條",
-     "category": "頭條",
-     "description": "",
-     "backfill": false,
-     "metrics": null
-    },
-    {
      "title": "詐欺拠点摘発で東南アジアや日本と「協力強化」 米国務省報道官語る",
      "link": "http://www.asahi.com/articles/ASVD47JR8VD4UHBI047M.html",
      "published": "2026-12-05T07:06:55+08:00",
@@ -5628,22 +5700,10 @@
      "metrics": null
     },
     {
-     "title": "トランプ氏の元補佐官ボルトン氏に禁錮6月 米地裁、機密を不法保持",
+     "title": "トランプ氏元補佐官ボルトン氏に禁錮6カ月 米地裁、機密を不法保持",
      "link": "http://www.asahi.com/articles/ASVD47GKTVD4UHBI008M.html",
      "published": "2026-12-05T06:31:11+08:00",
      "source": "朝日新聞",
-     "language": "ja",
-     "rss_category": "頭條",
-     "category": "頭條",
-     "description": "",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "ダンプで死亡ひき逃げ疑い 逮捕",
-     "link": "https://news.yahoo.co.jp/pickup/6605080",
-     "published": "2026-12-05T06:21:57+08:00",
-     "source": "Yahoo! Japan",
      "language": "ja",
      "rss_category": "頭條",
      "category": "頭條",
@@ -5738,18 +5798,6 @@
     {
      "title": "日韓経済、半導体が強めた結びつき AIブーム反転したらどうなる？",
      "link": "http://www.asahi.com/articles/ASVD42FCRVD4ULFA003M.html",
-     "published": "2026-12-05T05:00:00+08:00",
-     "source": "朝日新聞",
-     "language": "ja",
-     "rss_category": "頭條",
-     "category": "頭條",
-     "description": "",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "JTロシア事業、設立間もないロシア企業が｢代表｣に その実態は？",
-     "link": "http://www.asahi.com/articles/ASVD44G9RVD4UHBI01ZM.html",
      "published": "2026-12-05T05:00:00+08:00",
      "source": "朝日新聞",
      "language": "ja",
@@ -5868,18 +5916,6 @@
      "metrics": null
     },
     {
-     "title": "大阪都構想の住民投票、統一選と同日回避の陳情採択 市議会で一転",
-     "link": "http://www.asahi.com/articles/ASVD43TN0VD4OXIE01CM.html",
-     "published": "2026-12-04T20:12:51+08:00",
-     "source": "朝日新聞",
-     "language": "ja",
-     "rss_category": "頭條",
-     "category": "頭條",
-     "description": "",
-     "backfill": false,
-     "metrics": null
-    },
-    {
      "title": "アレフ関係者宅でピンポン100回以上 公安調査官、刑事裁判へ",
      "link": "http://www.asahi.com/articles/ASVD435H6VD4OIPE00MM.html",
      "published": "2026-12-04T20:00:00+08:00",
@@ -5917,7 +5953,7 @@
     },
     {
      "title": "3歳児虐待死、職員1人で80件担当 「40件でもギリギリ」の声",
-     "link": "http://www.asahi.com/articles/ASVD42F2PVD4PTIL00ZM.html",
+     "link": "https://www.asahi.com/articles/ASVD42F2PVD4PTIL00ZM.html",
      "published": "2026-12-04T19:00:00+08:00",
      "source": "朝日新聞",
      "language": "ja",
@@ -6156,30 +6192,6 @@
      "metrics": null
     },
     {
-     "title": "向精神薬4万錠を多重受診で入手か 営利所持容疑で和歌山の男ら逮捕",
-     "link": "https://www.asahi.com/articles/ASVD42696VD4PTIL00MM.html",
-     "published": "2026-12-04T15:45:22+08:00",
-     "source": "朝日新聞",
-     "language": "ja",
-     "rss_category": "頭條",
-     "category": "頭條",
-     "description": "",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "「違法」判断の電子データ提供命令、同様の請求は14件 警察庁",
-     "link": "https://www.asahi.com/articles/ASVD4269GVD4UTIL007M.html",
-     "published": "2026-12-04T15:14:20+08:00",
-     "source": "朝日新聞",
-     "language": "ja",
-     "rss_category": "頭條",
-     "category": "頭條",
-     "description": "",
-     "backfill": false,
-     "metrics": null
-    },
-    {
      "title": "中低所得者支援 最大10万円で調整",
      "link": "https://news.yahoo.co.jp/pickup/6605020",
      "published": "2026-12-04T11:46:37+08:00",
@@ -6236,7 +6248,7 @@
      "rss_category": "頭條",
      "category": "頭條",
      "description": "",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -6253,6 +6265,18 @@
     }
    ],
    "國際": [
+    {
+     "title": "プーチン氏 米開催G20出席見送り",
+     "link": "https://news.yahoo.co.jp/pickup/6605104",
+     "published": "2026-12-05T10:15:39+08:00",
+     "source": "Yahoo! Japan",
+     "language": "ja",
+     "rss_category": "國際",
+     "category": "國際",
+     "description": "",
+     "backfill": false,
+     "metrics": null
+    },
     {
      "title": "核兵器禁止条約の初の再検討会議、「政治宣言」で閉幕 現場から詳報",
      "link": "https://www.asahi.com/articles/ASVCW2G3QVCWPITB00DM.html",
@@ -6280,6 +6304,18 @@
     {
      "title": "AIで「自律化」するドローン兵器 開発者が「死ぬほど恐れる」未来",
      "link": "https://www.asahi.com/articles/ASVD342CDVD3UEFT00BM.html",
+     "published": "2026-12-05T05:00:00+08:00",
+     "source": "朝日新聞",
+     "language": "ja",
+     "rss_category": "國際",
+     "category": "國際",
+     "description": "",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "JTロシア事業、設立間もないロシア企業が｢代表｣に その実態は？",
+     "link": "https://www.asahi.com/articles/ASVD44G9RVD4UHBI01ZM.html",
      "published": "2026-12-05T05:00:00+08:00",
      "source": "朝日新聞",
      "language": "ja",
@@ -6410,18 +6446,6 @@
      "metrics": null
     },
     {
-     "title": "タイで娘殺され19年 時効撤廃訴え",
-     "link": "https://news.yahoo.co.jp/pickup/6605050",
-     "published": "2026-12-04T17:29:31+08:00",
-     "source": "Yahoo! Japan",
-     "language": "ja",
-     "rss_category": "國際",
-     "category": "國際",
-     "description": "",
-     "backfill": false,
-     "metrics": null
-    },
-    {
      "title": "塀を越え守った民主主義 深まる韓国政治の二重の亀裂、非常戒厳2年",
      "link": "https://www.asahi.com/articles/ASVD425G6VD4UHBI015M.html",
      "published": "2026-12-04T16:30:00+08:00",
@@ -6494,18 +6518,6 @@
      "metrics": null
     },
     {
-     "title": "核禁条約の「政治宣言」草案判明",
-     "link": "https://news.yahoo.co.jp/pickup/6605021",
-     "published": "2026-12-04T11:54:09+08:00",
-     "source": "Yahoo! Japan",
-     "language": "ja",
-     "rss_category": "國際",
-     "category": "國際",
-     "description": "",
-     "backfill": false,
-     "metrics": null
-    },
-    {
      "title": "中国がショートドラマ規制へ なぜ",
      "link": "https://news.yahoo.co.jp/pickup/6605014",
      "published": "2026-12-04T11:43:30+08:00",
@@ -6538,7 +6550,7 @@
      "rss_category": "國際",
      "category": "國際",
      "description": "",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -6550,7 +6562,7 @@
      "rss_category": "國際",
      "category": "國際",
      "description": "",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -6562,7 +6574,7 @@
      "rss_category": "國際",
      "category": "國際",
      "description": "",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -6574,7 +6586,7 @@
      "rss_category": "國際",
      "category": "國際",
      "description": "",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -6612,21 +6624,21 @@
      "description": "",
      "backfill": true,
      "metrics": null
-    },
-    {
-     "title": "インスタやフェイスブックで「詐欺広告」拡散 EUが違法の暫定見解",
-     "link": "https://www.asahi.com/articles/ASVD335SVVD3UHBI033M.html",
-     "published": "2026-12-03T19:00:00+08:00",
-     "source": "朝日新聞",
-     "language": "ja",
-     "rss_category": "國際",
-     "category": "國際",
-     "description": "",
-     "backfill": true,
-     "metrics": null
     }
    ],
    "政治": [
+    {
+     "title": "大阪都構想の住民投票、統一選と同日回避の陳情採択 市議会で一転",
+     "link": "https://www.asahi.com/articles/ASVD43TN0VD4OXIE01CM.html",
+     "published": "2026-12-04T20:12:51+08:00",
+     "source": "朝日新聞",
+     "language": "ja",
+     "rss_category": "政治",
+     "category": "政治",
+     "description": "",
+     "backfill": false,
+     "metrics": null
+    },
     {
      "title": "パーティー参加企業と補助事業の関係が焦点 関文科相、働きかけ否定",
      "link": "https://www.asahi.com/articles/ASVD43VGBVD4UTFK00XM.html",
@@ -6708,7 +6720,7 @@
      "rss_category": "政治",
      "category": "政治",
      "description": "",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -6720,7 +6732,7 @@
      "rss_category": "政治",
      "category": "政治",
      "description": "",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -6794,18 +6806,6 @@
      "description": "",
      "backfill": true,
      "metrics": null
-    },
-    {
-     "title": "関文科相、パーティー問題で回答応じず 与党からも「出処進退を」",
-     "link": "https://www.asahi.com/articles/ASVD333ZPVD3UTFK006M.html",
-     "published": "2026-12-03T18:10:00+08:00",
-     "source": "朝日新聞",
-     "language": "ja",
-     "rss_category": "政治",
-     "category": "政治",
-     "description": "",
-     "backfill": true,
-     "metrics": null
     }
    ],
    "運動": [
@@ -6813,6 +6813,18 @@
      "title": "日本ラグビー協会「殿堂」を創設",
      "link": "https://news.yahoo.co.jp/pickup/6605090",
      "published": "2026-12-05T07:45:35+08:00",
+     "source": "Yahoo! Japan",
+     "language": "ja",
+     "rss_category": "運動",
+     "category": "運動",
+     "description": "",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "U-17W杯 コロンビア破り日本8強",
+     "link": "https://news.yahoo.co.jp/pickup/6605089",
+     "published": "2026-12-05T07:08:18+08:00",
      "source": "Yahoo! Japan",
      "language": "ja",
      "rss_category": "運動",
@@ -6879,18 +6891,6 @@
      "category": "運動",
      "description": "",
      "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "小園海斗がロッテ入団 謝罪と決意",
-     "link": "https://news.yahoo.co.jp/pickup/6604997",
-     "published": "2026-12-04T08:44:58+08:00",
-     "source": "Yahoo! Japan",
-     "language": "ja",
-     "rss_category": "運動",
-     "category": "運動",
-     "description": "",
-     "backfill": true,
      "metrics": null
     },
     {
@@ -7240,7 +7240,7 @@
      "rss_category": "商業",
      "category": "商業",
      "description": "",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -7252,7 +7252,7 @@
      "rss_category": "商業",
      "category": "商業",
      "description": "",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -7462,10 +7462,34 @@
      "metrics": null
     },
     {
+     "title": "小池都知事 地方交付税見直し訴え",
+     "link": "https://news.yahoo.co.jp/pickup/6605087",
+     "published": "2026-12-05T07:30:36+08:00",
+     "source": "Yahoo! Japan",
+     "language": "ja",
+     "rss_category": "文化",
+     "category": "文化",
+     "description": "",
+     "backfill": false,
+     "metrics": null
+    },
+    {
      "title": "奈良で70年前に発掘された骨蔵器 国内最古級の藤原宮期の可能性",
      "link": "https://www.asahi.com/articles/ASVD425RVVD4POMB009M.html",
      "published": "2026-12-05T07:00:00+08:00",
      "source": "朝日新聞",
+     "language": "ja",
+     "rss_category": "文化",
+     "category": "文化",
+     "description": "",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "ダンプで死亡ひき逃げ疑い 逮捕",
+     "link": "https://news.yahoo.co.jp/pickup/6605080",
+     "published": "2026-12-05T06:21:57+08:00",
+     "source": "Yahoo! Japan",
      "language": "ja",
      "rss_category": "文化",
      "category": "文化",
@@ -7566,7 +7590,7 @@
      "rss_category": "文化",
      "category": "文化",
      "description": "",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -7683,18 +7707,6 @@
      "title": "「エスパー魔美」今なぜ新アニメ",
      "link": "https://news.yahoo.co.jp/pickup/6605015",
      "published": "2026-12-04T12:33:34+08:00",
-     "source": "Yahoo! Japan",
-     "language": "ja",
-     "rss_category": "娛樂",
-     "category": "娛樂",
-     "description": "",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "VIVANT 異例のネタバレ回避策",
-     "link": "https://news.yahoo.co.jp/pickup/6605000",
-     "published": "2026-12-04T09:36:05+08:00",
      "source": "Yahoo! Japan",
      "language": "ja",
      "rss_category": "娛樂",
@@ -7952,27 +7964,8 @@
   "ptt_hot": {
    "八卦板": [
     {
-     "title": "[問卦] 美國把Nvidia弄倒可以得到任何好處？",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796431066.A.D3A.html",
-     "published": "2026-12-05T20:00:00+08:00",
-     "source": "PTT 八卦板",
-     "language": "zh",
-     "rss_category": "八卦板",
-     "category": "全球國際新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 11,
-      "push_label": "11",
-      "author": "kinjk01",
-      "board": "Gossiping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "[問卦] 為什麼飲料店不開早上？",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796431339.A.5F1.html",
+     "title": "[問卦] 每個人少領2萬，台中人少領7萬會記多久?",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796438187.A.85E.html",
      "published": "2026-12-05T20:00:00+08:00",
      "source": "PTT 八卦板",
      "language": "zh",
@@ -7981,188 +7974,17 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 8,
-      "push_label": "8",
-      "author": "Alaner",
+      "push": 3,
+      "push_label": "3",
+      "author": "IJuBan",
       "board": "Gossiping",
       "origin": "ptt_list",
       "date_precision": "day"
      }
     },
     {
-     "title": "[新聞] 快訊／美軍F-16荷莫茲海峽墜毀「疑遭擊落",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796431847.A.C04.html",
-     "published": "2026-12-05T20:00:00+08:00",
-     "source": "PTT 八卦板",
-     "language": "zh",
-     "rss_category": "八卦板",
-     "category": "頭條新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 7,
-      "push_label": "7",
-      "author": "ihl123456",
-      "board": "Gossiping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "[問卦] 諾蘭要怎麼導黃勳的傳記電影？",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796431192.A.E0E.html",
-     "published": "2026-12-05T20:00:00+08:00",
-     "source": "PTT 八卦板",
-     "language": "zh",
-     "rss_category": "八卦板",
-     "category": "娛樂",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 6,
-      "push_label": "6",
-      "author": "WaWa3",
-      "board": "Gossiping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "[新聞] 噁男家門口「玩鳥」嚇高中妹 還嗆「一個",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796431328.A.40A.html",
-     "published": "2026-12-05T20:00:00+08:00",
-     "source": "PTT 八卦板",
-     "language": "zh",
-     "rss_category": "八卦板",
-     "category": "頭條新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 6,
-      "push_label": "6",
-      "author": "nobel777",
-      "board": "Gossiping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "[問卦] 校園司令台這個484該廢除？！",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796431555.A.B82.html",
-     "published": "2026-12-05T20:00:00+08:00",
-     "source": "PTT 八卦板",
-     "language": "zh",
-     "rss_category": "八卦板",
-     "category": "頭條新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 5,
-      "push_label": "5",
-      "author": "oopsskimo",
-      "board": "Gossiping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "[問卦] 美少女戰士真人版值得看八卦?",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796431462.A.777.html",
-     "published": "2026-12-05T20:00:00+08:00",
-     "source": "PTT 八卦板",
-     "language": "zh",
-     "rss_category": "八卦板",
-     "category": "頭條新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 2,
-      "push_label": "2",
-      "author": "autokey",
-      "board": "Gossiping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "[新聞] 從英偉達芯片到伊朗軍方 中企涉入關係鏈",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796431602.A.BC5.html",
-     "published": "2026-12-05T20:00:00+08:00",
-     "source": "PTT 八卦板",
-     "language": "zh",
-     "rss_category": "八卦板",
-     "category": "頭條新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 2,
-      "push_label": "2",
-      "author": "sunbysea",
-      "board": "Gossiping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "Re: [新聞] 聖誕大餐來了！高雄國小生營養午餐「加碼",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796432169.A.060.html",
-     "published": "2026-12-05T20:00:00+08:00",
-     "source": "PTT 八卦板",
-     "language": "zh",
-     "rss_category": "八卦板",
-     "category": "頭條新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 2,
-      "push_label": "2",
-      "author": "butmyass",
-      "board": "Gossiping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "Re: [問卦] 有人會防衛性站月台、避免被推落嗎",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796431047.A.0ED.html",
-     "published": "2026-12-05T20:00:00+08:00",
-     "source": "PTT 八卦板",
-     "language": "zh",
-     "rss_category": "八卦板",
-     "category": "頭條新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 1,
-      "push_label": "1",
-      "author": "laptic",
-      "board": "Gossiping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "Re: [新聞]沈伯洋敗選後拚2028「賴沈配」？陳鳳馨痛",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796431908.A.EA7.html",
-     "published": "2026-12-05T20:00:00+08:00",
-     "source": "PTT 八卦板",
-     "language": "zh",
-     "rss_category": "八卦板",
-     "category": "頭條新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 1,
-      "push_label": "1",
-      "author": "glucose0638",
-      "board": "Gossiping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "[問卦] 美國人知道自己選的議員很蠢嗎?",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796432256.A.3AD.html",
+     "title": "[問卦] 中國出事就推「他國事務」是說好的嗎?",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796438104.A.E66.html",
      "published": "2026-12-05T20:00:00+08:00",
      "source": "PTT 八卦板",
      "language": "zh",
@@ -8173,15 +7995,53 @@
      "metrics": {
       "push": 1,
       "push_label": "1",
-      "author": "syearth",
+      "author": "chang17a",
       "board": "Gossiping",
       "origin": "ptt_list",
       "date_precision": "day"
      }
     },
     {
-     "title": "[問卦] 假設黃樂求著跟你做愛？",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796431105.A.C59.html",
+     "title": "[問卦] 腦出血昏迷救起來算不算奇蹟?",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796438265.A.55F.html",
+     "published": "2026-12-05T20:00:00+08:00",
+     "source": "PTT 八卦板",
+     "language": "zh",
+     "rss_category": "八卦板",
+     "category": "頭條新聞",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 1,
+      "push_label": "1",
+      "author": "LYS5566",
+      "board": "Gossiping",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
+     "title": "[問卦] 現在還有幣圈人士嗎",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796438301.A.879.html",
+     "published": "2026-12-05T20:00:00+08:00",
+     "source": "PTT 八卦板",
+     "language": "zh",
+     "rss_category": "八卦板",
+     "category": "頭條新聞",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 1,
+      "push_label": "1",
+      "author": "chopinmozart",
+      "board": "Gossiping",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
+     "title": "[問卦] 媽的冬天中暑是不是很可笑",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796438063.A.E46.html",
      "published": "2026-12-05T20:00:00+08:00",
      "source": "PTT 八卦板",
      "language": "zh",
@@ -8192,15 +8052,15 @@
      "metrics": {
       "push": 0,
       "push_label": "0",
-      "author": "ffdqfe",
+      "author": "s080014",
       "board": "Gossiping",
       "origin": "ptt_list",
       "date_precision": "day"
      }
     },
     {
-     "title": "[問卦] 可可是不是都沒在運動！？",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796431670.A.0A9.html",
+     "title": "[問卦] 各行業拜什麼神?",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796438073.A.19C.html",
      "published": "2026-12-05T20:00:00+08:00",
      "source": "PTT 八卦板",
      "language": "zh",
@@ -8211,34 +8071,15 @@
      "metrics": {
       "push": 0,
       "push_label": "0",
-      "author": "ccyaztfe",
+      "author": "demonny",
       "board": "Gossiping",
       "origin": "ptt_list",
       "date_precision": "day"
      }
     },
     {
-     "title": "Re: [問卦] 美國把Nvidia弄倒可以得到任何好處？",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796431730.A.115.html",
-     "published": "2026-12-05T20:00:00+08:00",
-     "source": "PTT 八卦板",
-     "language": "zh",
-     "rss_category": "八卦板",
-     "category": "全球國際新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 0,
-      "push_label": "0",
-      "author": "brass",
-      "board": "Gossiping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "[問卦] 輝達總部想設在台北是不是有料",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796432386.A.B44.html",
+     "title": "[問卦] 不只個資連銀行壽險都爆Bi？",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796438301.A.26A.html",
      "published": "2026-12-05T20:00:00+08:00",
      "source": "PTT 八卦板",
      "language": "zh",
@@ -8249,64 +8090,7 @@
      "metrics": {
       "push": 0,
       "push_label": "0",
-      "author": "REECE1",
-      "board": "Gossiping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "[問卦] 還在唸書大學生升上處長",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796432401.A.701.html",
-     "published": "2026-12-05T20:00:00+08:00",
-     "source": "PTT 八卦板",
-     "language": "zh",
-     "rss_category": "八卦板",
-     "category": "頭條新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 0,
-      "push_label": "0",
-      "author": "er5820",
-      "board": "Gossiping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "Re: [新聞] 林13.7萬？謝國樑小內閣改組 白營24歲落",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796432435.A.0E8.html",
-     "published": "2026-12-05T20:00:00+08:00",
-     "source": "PTT 八卦板",
-     "language": "zh",
-     "rss_category": "八卦板",
-     "category": "頭條新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 0,
-      "push_label": "0",
-      "author": "Suppan",
-      "board": "Gossiping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "[新聞] 普發2萬 政院不副署 卓揆：國家預算由政",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1796432479.A.52F.html",
-     "published": "2026-12-05T20:00:00+08:00",
-     "source": "PTT 八卦板",
-     "language": "zh",
-     "rss_category": "八卦板",
-     "category": "頭條新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 0,
-      "push_label": "0",
-      "author": "james7923",
+      "author": "Sfortunate",
       "board": "Gossiping",
       "origin": "ptt_list",
       "date_precision": "day"
@@ -8314,6 +8098,25 @@
     }
    ],
    "股票板": [
+    {
+     "title": "[新聞] 黃仁勳眾院閉門作證逐字稿曝光！說不記",
+     "link": "https://www.ptt.cc/bbs/Stock/M.1796432905.A.76E.html",
+     "published": "2026-12-05T20:00:00+08:00",
+     "source": "PTT 股票板",
+     "language": "zh",
+     "rss_category": "股票板",
+     "category": "頭條新聞",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 88,
+      "push_label": "88",
+      "author": "ben108472",
+      "board": "Stock",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
     {
      "title": "[新聞] 台積電亞利桑那P5動土！魏哲家幽默喊「",
      "link": "https://www.ptt.cc/bbs/Stock/M.1796430775.A.937.html",
@@ -8325,8 +8128,8 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 15,
-      "push_label": "15",
+      "push": 47,
+      "push_label": "47",
       "author": "tanted",
       "board": "Stock",
       "origin": "ptt_list",
@@ -8344,8 +8147,8 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 7,
-      "push_label": "7",
+      "push": 38,
+      "push_label": "38",
       "author": "inyo",
       "board": "Stock",
       "origin": "ptt_list",
@@ -8363,9 +8166,28 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 6,
-      "push_label": "6",
+      "push": 33,
+      "push_label": "33",
       "author": "manlike",
+      "board": "Stock",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
+     "title": "[請益] 為何很多股票暴漲前 會先挖個坑",
+     "link": "https://www.ptt.cc/bbs/Stock/M.1796437899.A.9CC.html",
+     "published": "2026-12-05T20:00:00+08:00",
+     "source": "PTT 股票板",
+     "language": "zh",
+     "rss_category": "股票板",
+     "category": "股市",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 15,
+      "push_label": "15",
+      "author": "ceramimic",
       "board": "Stock",
       "origin": "ptt_list",
       "date_precision": "day"
@@ -8384,8 +8206,8 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 14,
-      "push_label": "14",
+      "push": 15,
+      "push_label": "15",
       "author": "office2017",
       "board": "Tech_Job",
       "origin": "ptt_list",
@@ -8425,6 +8247,25 @@
       "push": 7,
       "push_label": "7",
       "author": "tongydl5",
+      "board": "Tech_Job",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
+     "title": "[新聞] 川普稱追加1000億美元 台積電：對美投資",
+     "link": "https://www.ptt.cc/bbs/Tech_Job/M.1796438367.A.034.html",
+     "published": "2026-12-05T20:00:00+08:00",
+     "source": "PTT 科技業板",
+     "language": "zh",
+     "rss_category": "科技業板",
+     "category": "產經",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 0,
+      "push_label": "0",
+      "author": "qazxc1156892",
       "board": "Tech_Job",
       "origin": "ptt_list",
       "date_precision": "day"
@@ -8559,8 +8400,8 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 31,
-      "push_label": "31",
+      "push": 33,
+      "push_label": "33",
       "author": "baddaddy",
       "board": "PC_Shopping",
       "origin": "ptt_list",
@@ -8578,8 +8419,8 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 16,
-      "push_label": "16",
+      "push": 21,
+      "push_label": "21",
       "author": "sdtgfsrt",
       "board": "PC_Shopping",
       "origin": "ptt_list",
@@ -8597,8 +8438,8 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 8,
-      "push_label": "8",
+      "push": 9,
+      "push_label": "9",
       "author": "asiaivy",
       "board": "PC_Shopping",
       "origin": "ptt_list",
@@ -8616,8 +8457,8 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 7,
-      "push_label": "7",
+      "push": 9,
+      "push_label": "9",
       "author": "pl132",
       "board": "PC_Shopping",
       "origin": "ptt_list",
@@ -8663,6 +8504,25 @@
      }
     },
     {
+     "title": "[情報] 芝奇(G.SKILL)官網疑似遭駭，小心中毒",
+     "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1796433897.A.038.html",
+     "published": "2026-12-05T20:00:00+08:00",
+     "source": "PTT 電蝦板",
+     "language": "zh",
+     "rss_category": "電蝦板",
+     "category": "頭條新聞",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 1,
+      "push_label": "1",
+      "author": "Cubelia",
+      "board": "PC_Shopping",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
      "title": "[菜單] 30k文書輕遊戲機",
      "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1796364215.A.A40.html",
      "published": "2026-12-04T20:00:00+08:00",
@@ -8676,25 +8536,6 @@
       "push": 0,
       "push_label": "0",
       "author": "ShiBUUyyaa",
-      "board": "PC_Shopping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "[閒聊] 今夕是何年",
-     "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1796389769.A.D38.html",
-     "published": "2026-12-04T20:00:00+08:00",
-     "source": "PTT 電蝦板",
-     "language": "zh",
-     "rss_category": "電蝦板",
-     "category": "頭條新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 0,
-      "push_label": "0",
-      "author": "sharkbay",
       "board": "PC_Shopping",
       "origin": "ptt_list",
       "date_precision": "day"
