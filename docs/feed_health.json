@@ -1,9 +1,9 @@
 {
  "total_sources": 67,
- "ok_sources": 67,
+ "ok_sources": 66,
  "stale_sources": 0,
  "empty_sources": 0,
- "failed_sources": 0,
+ "failed_sources": 1,
  "expired_sources": 0,
  "dormant_sources": 3,
  "stale_after_hours": 168,
@@ -13,19 +13,19 @@
    "source_name": "Fabien Sanglard",
    "url": "https://fabiensanglard.net/rss.xml",
    "newest_published": "2026-08-21T00:00:00+00:00",
-   "newest_age_hours": 2637.5
+   "newest_age_hours": 2643.8
   },
   {
    "source_name": "Paul Graham",
    "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_paulgraham.xml",
    "newest_published": "2026-09-01T00:00:00+00:00",
-   "newest_age_hours": 2373.5
+   "newest_age_hours": 2379.8
   },
   {
    "source_name": "Keygen",
    "url": "https://keygen.sh/blog/feed.xml",
    "newest_published": "2024-09-09T00:00:00+00:00",
-   "newest_age_hours": 19701.5
+   "newest_age_hours": 19707.8
   }
  ],
  "by_tab": {
@@ -59,7 +59,7 @@
    "stale": 0,
    "empty": 0,
    "failed": 0,
-   "fetched_items": 75
+   "fetched_items": 57
   },
   "dcard_hot": {
    "total": 4,
@@ -71,14 +71,26 @@
   },
   "tech_blogs": {
    "total": 16,
-   "ok": 16,
+   "ok": 15,
    "stale": 0,
    "empty": 0,
-   "failed": 0,
-   "fetched_items": 305
+   "failed": 1,
+   "fetched_items": 295
   }
  },
- "problem_sources": [],
+ "problem_sources": [
+  {
+   "tab": "tech_blogs",
+   "category": "Tech Blogs",
+   "source_name": "Miguel Grinberg",
+   "url": "https://blog.miguelgrinberg.com/feed",
+   "health": "failed",
+   "status": "failed",
+   "error": "TLS error (gave up after 3 attempts)",
+   "newest_published": null,
+   "newest_age_hours": null
+  }
+ ],
  "sources": [
   {
    "tab": "zh_news",
@@ -91,8 +103,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-08T14:56:19+00:00",
-   "newest_age_hours": 6.6,
+   "newest_published": "2026-12-09T02:54:32+00:00",
+   "newest_age_hours": 0.9,
    "health": "ok"
   },
   {
@@ -106,8 +118,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-08T19:00:41+00:00",
-   "newest_age_hours": 2.5,
+   "newest_published": "2026-12-09T03:10:47+00:00",
+   "newest_age_hours": 0.6,
    "health": "ok"
   },
   {
@@ -121,8 +133,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-08T14:43:06+00:00",
-   "newest_age_hours": 6.8,
+   "newest_published": "2026-12-09T02:27:15+00:00",
+   "newest_age_hours": 1.4,
    "health": "ok"
   },
   {
@@ -136,8 +148,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-08T17:42:37+00:00",
-   "newest_age_hours": 3.8,
+   "newest_published": "2026-12-09T02:38:24+00:00",
+   "newest_age_hours": 1.2,
    "health": "ok"
   },
   {
@@ -151,8 +163,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-08T14:03:46+00:00",
-   "newest_age_hours": 7.4,
+   "newest_published": "2026-12-09T00:47:30+00:00",
+   "newest_age_hours": 3.0,
    "health": "ok"
   },
   {
@@ -166,8 +178,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-08T14:21:01+00:00",
-   "newest_age_hours": 7.2,
+   "newest_published": "2026-12-09T02:19:02+00:00",
+   "newest_age_hours": 1.5,
    "health": "ok"
   },
   {
@@ -182,7 +194,7 @@
    "fetched_count": 20,
    "error": null,
    "newest_published": "2026-12-08T14:54:17+00:00",
-   "newest_age_hours": 6.6,
+   "newest_age_hours": 12.9,
    "health": "ok"
   },
   {
@@ -196,8 +208,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-08T12:08:56+00:00",
-   "newest_age_hours": 9.4,
+   "newest_published": "2026-12-09T02:54:32+00:00",
+   "newest_age_hours": 0.9,
    "health": "ok"
   },
   {
@@ -211,8 +223,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-08T05:14:11+00:00",
-   "newest_age_hours": 16.3,
+   "newest_published": "2026-12-09T02:13:00+00:00",
+   "newest_age_hours": 1.6,
    "health": "ok"
   },
   {
@@ -226,8 +238,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-08T14:13:55+00:00",
-   "newest_age_hours": 7.3,
+   "newest_published": "2026-12-09T00:47:32+00:00",
+   "newest_age_hours": 3.0,
    "health": "ok"
   },
   {
@@ -241,8 +253,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-08T09:30:49+00:00",
-   "newest_age_hours": 12.0,
+   "newest_published": "2026-12-09T02:21:07+00:00",
+   "newest_age_hours": 1.5,
    "health": "ok"
   },
   {
@@ -256,8 +268,8 @@
    "status": "ok",
    "fetched_count": 30,
    "error": null,
-   "newest_published": "2026-12-08T20:20:00+00:00",
-   "newest_age_hours": 1.2,
+   "newest_published": "2026-12-09T03:43:49+00:00",
+   "newest_age_hours": 0.1,
    "health": "ok"
   },
   {
@@ -271,8 +283,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-08T17:15:24+00:00",
-   "newest_age_hours": 4.3,
+   "newest_published": "2026-12-09T02:29:41+00:00",
+   "newest_age_hours": 1.3,
    "health": "ok"
   },
   {
@@ -286,8 +298,8 @@
    "status": "ok",
    "fetched_count": 30,
    "error": null,
-   "newest_published": "2026-12-08T20:58:32+00:00",
-   "newest_age_hours": 0.5,
+   "newest_published": "2026-12-09T00:32:14+00:00",
+   "newest_age_hours": 3.3,
    "health": "ok"
   },
   {
@@ -301,8 +313,8 @@
    "status": "ok",
    "fetched_count": 19,
    "error": null,
-   "newest_published": "2026-12-08T18:00:00+00:00",
-   "newest_age_hours": 3.5,
+   "newest_published": "2026-12-08T22:54:27+00:00",
+   "newest_age_hours": 4.9,
    "health": "ok"
   },
   {
@@ -316,8 +328,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-08T21:30:00+00:00",
-   "newest_age_hours": 0.0,
+   "newest_published": "2026-12-09T03:45:00+00:00",
+   "newest_age_hours": 0.1,
    "health": "ok"
   },
   {
@@ -331,8 +343,8 @@
    "status": "ok",
    "fetched_count": 10,
    "error": null,
-   "newest_published": "2026-12-08T21:25:51+00:00",
-   "newest_age_hours": 0.1,
+   "newest_published": "2026-12-08T22:37:20+00:00",
+   "newest_age_hours": 5.2,
    "health": "ok"
   },
   {
@@ -346,8 +358,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-08T21:26:35+00:00",
-   "newest_age_hours": 0.1,
+   "newest_published": "2026-12-08T23:54:44+00:00",
+   "newest_age_hours": 3.9,
    "health": "ok"
   },
   {
@@ -361,8 +373,8 @@
    "status": "ok",
    "fetched_count": 30,
    "error": null,
-   "newest_published": "2026-12-08T20:58:32+00:00",
-   "newest_age_hours": 0.5,
+   "newest_published": "2026-12-09T00:32:14+00:00",
+   "newest_age_hours": 3.3,
    "health": "ok"
   },
   {
@@ -376,7 +388,7 @@
    "status": "ok",
    "fetched_count": 30,
    "error": null,
-   "newest_published": "2026-12-08T20:35:24+00:00",
+   "newest_published": "2026-12-09T02:56:05+00:00",
    "newest_age_hours": 0.9,
    "health": "ok"
   },
@@ -391,8 +403,8 @@
    "status": "ok",
    "fetched_count": 30,
    "error": null,
-   "newest_published": "2026-12-08T19:31:06+00:00",
-   "newest_age_hours": 2.0,
+   "newest_published": "2026-12-09T02:54:35+00:00",
+   "newest_age_hours": 0.9,
    "health": "ok"
   },
   {
@@ -406,8 +418,8 @@
    "status": "ok",
    "fetched_count": 30,
    "error": null,
-   "newest_published": "2026-12-08T18:58:15+00:00",
-   "newest_age_hours": 2.5,
+   "newest_published": "2026-12-09T01:52:49+00:00",
+   "newest_age_hours": 1.9,
    "health": "ok"
   },
   {
@@ -421,7 +433,7 @@
    "status": "ok",
    "fetched_count": 23,
    "error": null,
-   "newest_published": "2026-12-08T18:57:27+00:00",
+   "newest_published": "2026-12-09T01:14:35+00:00",
    "newest_age_hours": 2.6,
    "health": "ok"
   },
@@ -436,8 +448,8 @@
    "status": "ok",
    "fetched_count": 21,
    "error": null,
-   "newest_published": "2026-12-08T21:00:00+00:00",
-   "newest_age_hours": 0.5,
+   "newest_published": "2026-12-09T02:45:21+00:00",
+   "newest_age_hours": 1.0,
    "health": "ok"
   },
   {
@@ -451,8 +463,8 @@
    "status": "ok",
    "fetched_count": 30,
    "error": null,
-   "newest_published": "2026-12-08T10:56:09+00:00",
-   "newest_age_hours": 10.6,
+   "newest_published": "2026-12-08T23:21:10+00:00",
+   "newest_age_hours": 4.5,
    "health": "ok"
   },
   {
@@ -466,8 +478,8 @@
    "status": "ok",
    "fetched_count": 30,
    "error": null,
-   "newest_published": "2026-12-08T18:33:33+00:00",
-   "newest_age_hours": 3.0,
+   "newest_published": "2026-12-09T01:21:51+00:00",
+   "newest_age_hours": 2.4,
    "health": "ok"
   },
   {
@@ -481,7 +493,7 @@
    "status": "ok",
    "fetched_count": 30,
    "error": null,
-   "newest_published": "2026-12-08T21:00:00+00:00",
+   "newest_published": "2026-12-09T03:20:04+00:00",
    "newest_age_hours": 0.5,
    "health": "ok"
   },
@@ -496,7 +508,7 @@
    "status": "ok",
    "fetched_count": 8,
    "error": null,
-   "newest_published": "2026-12-08T21:25:58+00:00",
+   "newest_published": "2026-12-09T03:44:45+00:00",
    "newest_age_hours": 0.1,
    "health": "ok"
   },
@@ -511,8 +523,8 @@
    "status": "ok",
    "fetched_count": 30,
    "error": null,
-   "newest_published": "2026-12-08T21:00:00+00:00",
-   "newest_age_hours": 0.5,
+   "newest_published": "2026-12-09T03:00:00+00:00",
+   "newest_age_hours": 0.8,
    "health": "ok"
   },
   {
@@ -526,7 +538,7 @@
    "status": "ok",
    "fetched_count": 8,
    "error": null,
-   "newest_published": "2026-12-08T21:25:58+00:00",
+   "newest_published": "2026-12-09T03:44:45+00:00",
    "newest_age_hours": 0.1,
    "health": "ok"
   },
@@ -539,9 +551,9 @@
    "url": "https://www.asahi.com/rss/asahi/international.rdf",
    "type": "rss",
    "status": "ok",
-   "fetched_count": 26,
+   "fetched_count": 25,
    "error": null,
-   "newest_published": "2026-12-08T21:00:00+00:00",
+   "newest_published": "2026-12-09T03:20:04+00:00",
    "newest_age_hours": 0.5,
    "health": "ok"
   },
@@ -556,8 +568,8 @@
    "status": "ok",
    "fetched_count": 8,
    "error": null,
-   "newest_published": "2026-12-08T14:40:38+00:00",
-   "newest_age_hours": 6.8,
+   "newest_published": "2026-12-09T03:25:46+00:00",
+   "newest_age_hours": 0.4,
    "health": "ok"
   },
   {
@@ -571,8 +583,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-08T21:00:00+00:00",
-   "newest_age_hours": 0.5,
+   "newest_published": "2026-12-08T22:30:00+00:00",
+   "newest_age_hours": 5.3,
    "health": "ok"
   },
   {
@@ -586,8 +598,8 @@
    "status": "ok",
    "fetched_count": 8,
    "error": null,
-   "newest_published": "2026-12-08T11:30:00+00:00",
-   "newest_age_hours": 10.0,
+   "newest_published": "2026-12-09T03:00:00+00:00",
+   "newest_age_hours": 0.8,
    "health": "ok"
   },
   {
@@ -601,8 +613,8 @@
    "status": "ok",
    "fetched_count": 8,
    "error": null,
-   "newest_published": "2026-12-08T21:10:26+00:00",
-   "newest_age_hours": 0.3,
+   "newest_published": "2026-12-09T00:25:49+00:00",
+   "newest_age_hours": 3.4,
    "health": "ok"
   },
   {
@@ -616,8 +628,8 @@
    "status": "ok",
    "fetched_count": 30,
    "error": null,
-   "newest_published": "2026-12-08T21:00:00+00:00",
-   "newest_age_hours": 0.5,
+   "newest_published": "2026-12-09T03:00:00+00:00",
+   "newest_age_hours": 0.8,
    "health": "ok"
   },
   {
@@ -631,8 +643,8 @@
    "status": "ok",
    "fetched_count": 8,
    "error": null,
-   "newest_published": "2026-12-08T14:03:21+00:00",
-   "newest_age_hours": 7.5,
+   "newest_published": "2026-12-09T03:29:31+00:00",
+   "newest_age_hours": 0.3,
    "health": "ok"
   },
   {
@@ -646,8 +658,8 @@
    "status": "ok",
    "fetched_count": 8,
    "error": null,
-   "newest_published": "2026-12-08T14:31:03+00:00",
-   "newest_age_hours": 7.0,
+   "newest_published": "2026-12-09T03:14:29+00:00",
+   "newest_age_hours": 0.6,
    "health": "ok"
   },
   {
@@ -662,7 +674,7 @@
    "fetched_count": 8,
    "error": null,
    "newest_published": "2026-12-08T13:52:54+00:00",
-   "newest_age_hours": 7.6,
+   "newest_age_hours": 13.9,
    "health": "ok"
   },
   {
@@ -674,10 +686,10 @@
    "url": "https://www.asahi.com/rss/asahi/culture.rdf",
    "type": "rss",
    "status": "ok",
-   "fetched_count": 7,
+   "fetched_count": 8,
    "error": null,
-   "newest_published": "2026-12-08T12:05:00+00:00",
-   "newest_age_hours": 9.4,
+   "newest_published": "2026-12-09T01:30:00+00:00",
+   "newest_age_hours": 2.3,
    "health": "ok"
   },
   {
@@ -691,7 +703,7 @@
    "status": "ok",
    "fetched_count": 8,
    "error": null,
-   "newest_published": "2026-12-08T21:19:40+00:00",
+   "newest_published": "2026-12-09T03:37:45+00:00",
    "newest_age_hours": 0.2,
    "health": "ok"
   },
@@ -706,8 +718,8 @@
    "status": "ok",
    "fetched_count": 8,
    "error": null,
-   "newest_published": "2026-12-08T21:04:22+00:00",
-   "newest_age_hours": 0.4,
+   "newest_published": "2026-12-08T23:39:31+00:00",
+   "newest_age_hours": 4.1,
    "health": "ok"
   },
   {
@@ -719,10 +731,10 @@
    "url": "https://www.ptt.cc/bbs/Gossiping/index.html",
    "type": "ptt_list",
    "status": "ok",
-   "fetched_count": 16,
+   "fetched_count": 3,
    "error": null,
    "newest_published": "2026-12-09T12:00:00+00:00",
-   "newest_age_hours": -14.5,
+   "newest_age_hours": -8.2,
    "health": "ok"
   },
   {
@@ -734,10 +746,10 @@
    "url": "https://www.ptt.cc/bbs/Stock/index.html",
    "type": "ptt_list",
    "status": "ok",
-   "fetched_count": 20,
+   "fetched_count": 15,
    "error": null,
    "newest_published": "2026-12-09T12:00:00+00:00",
-   "newest_age_hours": -14.5,
+   "newest_age_hours": -8.2,
    "health": "ok"
   },
   {
@@ -752,7 +764,7 @@
    "fetched_count": 16,
    "error": null,
    "newest_published": "2026-12-08T12:00:00+00:00",
-   "newest_age_hours": 9.5,
+   "newest_age_hours": 15.8,
    "health": "ok"
   },
   {
@@ -767,7 +779,7 @@
    "fetched_count": 5,
    "error": null,
    "newest_published": "2026-12-03T12:00:00+00:00",
-   "newest_age_hours": 129.5,
+   "newest_age_hours": 135.8,
    "health": "ok"
   },
   {
@@ -782,7 +794,7 @@
    "fetched_count": 18,
    "error": null,
    "newest_published": "2026-12-09T12:00:00+00:00",
-   "newest_age_hours": -14.5,
+   "newest_age_hours": -8.2,
    "health": "ok"
   },
   {
@@ -856,8 +868,8 @@
    "status": "ok",
    "fetched_count": 30,
    "error": null,
-   "newest_published": "2026-12-08T19:17:25+00:00",
-   "newest_age_hours": 2.2,
+   "newest_published": "2026-12-08T23:58:28+00:00",
+   "newest_age_hours": 3.8,
    "health": "ok"
   },
   {
@@ -872,7 +884,7 @@
    "fetched_count": 20,
    "error": null,
    "newest_published": "2026-12-02T19:23:03+00:00",
-   "newest_age_hours": 146.1,
+   "newest_age_hours": 152.4,
    "health": "ok"
   },
   {
@@ -887,7 +899,7 @@
    "fetched_count": 10,
    "error": null,
    "newest_published": "2026-11-27T20:10:00+00:00",
-   "newest_age_hours": 265.4,
+   "newest_age_hours": 271.6,
    "health": "ok"
   },
   {
@@ -902,7 +914,7 @@
    "fetched_count": 10,
    "error": null,
    "newest_published": "2026-11-30T21:00:00+00:00",
-   "newest_age_hours": 192.5,
+   "newest_age_hours": 198.8,
    "health": "ok"
   },
   {
@@ -917,7 +929,7 @@
    "fetched_count": 10,
    "error": null,
    "newest_published": "2026-10-29T00:00:00+00:00",
-   "newest_age_hours": 981.5,
+   "newest_age_hours": 987.8,
    "health": "ok"
   },
   {
@@ -932,7 +944,7 @@
    "fetched_count": 5,
    "error": null,
    "newest_published": "2026-11-21T22:26:00+00:00",
-   "newest_age_hours": 407.1,
+   "newest_age_hours": 413.4,
    "health": "ok"
   },
   {
@@ -947,7 +959,7 @@
    "fetched_count": 30,
    "error": null,
    "newest_published": "2026-08-21T00:00:00+00:00",
-   "newest_age_hours": 2637.5,
+   "newest_age_hours": 2643.8,
    "health": "dormant"
   },
   {
@@ -958,12 +970,12 @@
    "group": "Software Engineering",
    "url": "https://blog.miguelgrinberg.com/feed",
    "type": "rss",
-   "status": "ok",
-   "fetched_count": 10,
-   "error": null,
-   "newest_published": "2026-12-04T12:07:37+00:00",
-   "newest_age_hours": 105.4,
-   "health": "ok"
+   "status": "failed",
+   "fetched_count": 0,
+   "error": "TLS error (gave up after 3 attempts)",
+   "newest_published": null,
+   "newest_age_hours": null,
+   "health": "failed"
   },
   {
    "tab": "tech_blogs",
@@ -976,8 +988,8 @@
    "status": "ok",
    "fetched_count": 10,
    "error": null,
-   "newest_published": "2026-12-02T15:17:48+00:00",
-   "newest_age_hours": 150.2,
+   "newest_published": "2026-12-09T00:42:14+00:00",
+   "newest_age_hours": 3.1,
    "health": "ok"
   },
   {
@@ -992,7 +1004,7 @@
    "fetched_count": 15,
    "error": null,
    "newest_published": "2026-12-08T07:33:31+00:00",
-   "newest_age_hours": 14.0,
+   "newest_age_hours": 20.3,
    "health": "ok"
   },
   {
@@ -1007,7 +1019,7 @@
    "fetched_count": 30,
    "error": null,
    "newest_published": "2026-09-01T00:00:00+00:00",
-   "newest_age_hours": 2373.5,
+   "newest_age_hours": 2379.8,
    "health": "dormant"
   },
   {
@@ -1022,7 +1034,7 @@
    "fetched_count": 20,
    "error": null,
    "newest_published": "2026-11-15T22:15:04+00:00",
-   "newest_age_hours": 551.3,
+   "newest_age_hours": 557.6,
    "health": "ok"
   },
   {
@@ -1037,7 +1049,7 @@
    "fetched_count": 15,
    "error": null,
    "newest_published": "2026-12-08T17:38:24+00:00",
-   "newest_age_hours": 3.9,
+   "newest_age_hours": 10.2,
    "health": "ok"
   },
   {
@@ -1052,7 +1064,7 @@
    "fetched_count": 30,
    "error": null,
    "newest_published": "2024-09-09T00:00:00+00:00",
-   "newest_age_hours": 19701.5,
+   "newest_age_hours": 19707.8,
    "health": "dormant"
   },
   {
@@ -1066,8 +1078,8 @@
    "status": "ok",
    "fetched_count": 30,
    "error": null,
-   "newest_published": "2026-12-08T19:02:12+00:00",
-   "newest_age_hours": 2.5,
+   "newest_published": "2026-12-09T02:31:09+00:00",
+   "newest_age_hours": 1.3,
    "health": "ok"
   },
   {
@@ -1082,9 +1094,9 @@
    "fetched_count": 30,
    "error": null,
    "newest_published": "2026-12-07T10:01:18+00:00",
-   "newest_age_hours": 35.5,
+   "newest_age_hours": 41.8,
    "health": "ok"
   }
  ],
- "generated_at": "2026-12-09T05:31:15.565446+08:00"
+ "generated_at": "2026-12-09T11:48:43.502616+08:00"
 }
