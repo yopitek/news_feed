@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-13T16:54:27.140414+08:00",
- "duration_seconds": 21.2,
+ "generated_at": "2026-12-13T17:43:24.546268+08:00",
+ "duration_seconds": 19.6,
  "window_hours": 24,
  "backfill_window_hours": 72,
  "totals": {
-  "fetched_entries": 1286,
-  "after_time_filter": 902,
-  "after_dedupe": 779,
-  "exported": 779
+  "fetched_entries": 1281,
+  "after_time_filter": 894,
+  "after_dedupe": 769,
+  "exported": 769
  },
  "tab_names": {
   "zh_news": "中文新聞",
@@ -25,7 +25,7 @@
    "股市": 36,
    "全球國際新聞": 40,
    "社會": 34,
-   "生活": 34,
+   "生活": 32,
    "娛樂": 10,
    "運動": 20,
    "房市": 21
@@ -33,7 +33,7 @@
   "en_news": {
    "Startup": 33,
    "Tech News": 48,
-   "BBC Top Stories": 25,
+   "BBC Top Stories": 24,
    "BBC World": 25,
    "BBC Business": 19,
    "BBC Education": 4,
@@ -43,18 +43,18 @@
   },
   "ja_news": {
    "頭條": 66,
-   "國際": 30,
-   "政治": 15,
-   "運動": 13,
-   "商業": 39,
-   "文化": 16,
-   "娛樂": 7
+   "國際": 31,
+   "政治": 11,
+   "運動": 14,
+   "商業": 38,
+   "文化": 15,
+   "娛樂": 8
   },
   "tech_blogs": {
-   "Tech Blogs": 23
+   "Tech Blogs": 22
   },
   "ptt_hot": {
-   "八卦板": 18,
+   "八卦板": 15,
    "股票板": 13,
    "科技業板": 16,
    "軟體工作板": 6,
@@ -426,7 +426,7 @@
      "rss_category": "產經",
      "category": "產經",
      "description": "（中央社記者潘姿羽台北12日電）台灣中油公司今天宣布，自下週一（14日）凌晨零時起至12月20日晚上12時止，汽、柴油價格維持不調整，分別為92無鉛汽油每公升新台幣31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元。",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -438,7 +438,7 @@
      "rss_category": "產經",
      "category": "產經",
      "description": "（中央社舊金山11日綜合外電報導）美國財星雜誌（Fortune）今天報導，人工智慧（AI）新創公司OpenAI將延至2027年推出其消費性硬體裝置，而非如原先計畫於2026年首度公開亮相。",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -611,6 +611,30 @@
     }
    ],
    "股市": [
+    {
+     "title": "先進製程明年有望漲價5%至10%！法人再度喊買台積電 成熟製程「 2檔」 同步受惠",
+     "link": "https://tw.stock.yahoo.com/news/%E5%85%88%E9%80%B2%E8%A3%BD%E7%A8%8B%E6%98%8E%E5%B9%B4%E6%9C%89%E6%9C%9B%E6%BC%B2%E5%83%B95-%E8%87%B310-%E6%B3%95%E4%BA%BA%E5%86%8D%E5%BA%A6%E5%96%8A%E8%B2%B7%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E6%88%90%E7%86%9F%E8%A3%BD%E7%A8%8B-2%E6%AA%94-090500883.html",
+     "published": "2026-12-13T17:05:00+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "[FTNN新聞網]記者周雅琦／綜合報導AI伺服器、先進製程及新一代晶片需求持續升溫，晶圓代工產業不只先進製程維持滿載，成熟製程也逐漸走出低谷。法人指出，儘...",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "台股本周迎反彈？ 5天全球財經大事一次看",
+     "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%9C%AC%E5%91%A8%E8%BF%8E%E5%8F%8D%E5%BD%88-5%E5%A4%A9%E5%85%A8%E7%90%83%E8%B2%A1%E7%B6%93%E5%A4%A7%E4%BA%8B-%E6%AC%A1%E7%9C%8B-085531116.html",
+     "published": "2026-12-13T16:55:31+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "摩爾證券投顧分析師陳昆仁表示，現階段不宜期待指數直接V型反轉，台股要真正回穩，可能透過震盪打底、甚至形成第二隻腳才能逐步站穩，投資人應靜待止跌訊號，並做好資金控管。20國集團（G20）峰會將於14、1",
+     "backfill": false,
+     "metrics": null
+    },
     {
      "title": "台股暴跌逾2000點！他急問「正2教」槓桿股民近況 網曝虧損：賠了50%",
      "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E6%9A%B4%E8%B7%8C%E9%80%BE2000%E9%BB%9E-%E4%BB%96%E6%80%A5%E5%95%8F-%E6%AD%A32%E6%95%99-%E6%A7%93%E6%A1%BF%E8%82%A1%E6%B0%91%E8%BF%91%E6%B3%81-%E7%B6%B2%E6%9B%9D%E8%99%A7%E6%90%8D-083900596.html",
@@ -956,30 +980,6 @@
      "rss_category": "股市",
      "category": "股市",
      "description": "（中央社記者潘智義台北13日電）在美國聯準會（Fed）升息、人工智慧（AI）業者融資成本升高及美國加強出口管制力道下，台股上週下跌10.13%。由於美國費城半導體指數強彈逾4%、台積電ADR上漲2.0",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "外籍散戶買台股遇隱形關卡 在台港日韓投資人點3痛點",
-     "link": "https://tw.stock.yahoo.com/news/%E5%A4%96%E7%B1%8D%E6%95%A3%E6%88%B6%E8%B2%B7%E5%8F%B0%E8%82%A1%E9%81%87%E9%9A%B1%E5%BD%A2%E9%97%9C%E5%8D%A1-%E5%9C%A8%E5%8F%B0%E6%B8%AF%E6%97%A5%E9%9F%93%E6%8A%95%E8%B3%87%E4%BA%BA%E9%BB%9E3%E7%97%9B%E9%BB%9E-014857449.html",
-     "published": "2026-12-13T09:48:57+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "（中央社記者高華謙台北2026年12月13日電）受惠於AI產業蓬勃發展，台股成為這波外國人投資關注市場之一，不過在台日韓港籍投資人反映，投資台股遇3痛點，包括開立證券戶程序繁瑣且須臨櫃辦理，其次為外語",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "台股暴跌投資人瘋配息 年前ETF紅包「這樣領」",
-     "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%9A%B4%E8%B7%8C%E6%8A%95%E8%B3%87%E4%BA%BA%E7%98%8B%E9%85%8D%E6%81%AF-%E5%B9%B4%E5%89%8Detf%E7%B4%85%E5%8C%85-%E9%80%99%E6%A8%A3%E9%A0%98-014856589.html",
-     "published": "2026-12-13T09:48:56+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "00878（國泰永續高股息）單季配息從0.42元一路拉到1.25元，翻近3倍，全年配發3.34元，改寫掛牌以來最高紀錄，全年度配息率9.6％，若以11月單季1.25元估算，年化配息率飆破14％。009",
      "backfill": false,
      "metrics": null
     },
@@ -1800,7 +1800,7 @@
      "rss_category": "社會",
      "category": "社會",
      "description": "（中央社記者吳玟嶸金門12日電）一名金門自小客車駕駛今天清晨駕車時遭警方攔停盤查，警方表示，唾液快篩檢測結果呈毒品陽性反應，當場逮捕駕駛移送檢方，並依法移置保管車輛，後續由監理單位執行沒入。",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -2320,30 +2320,6 @@
      "description": "（中央社記者趙靜瑜台北10日電）長榮交響樂團2027年將迎來創團25週年，指揮大師梵志登今天宣布正式接任首席指揮，更邀請到芝加哥交響樂團終身榮譽音樂總監慕提訪台客席，「他看見樂團影帶立刻答應，我覺得很驕傲。」",
      "backfill": true,
      "metrics": null
-    },
-    {
-     "title": "日本沖繩首里城修復團隊訪台南孔廟 交流清代御匾保存",
-     "link": "https://www.cna.com.tw/news/acul/202612100253.aspx",
-     "published": "2026-12-10T17:40:29+08:00",
-     "source": "中央社",
-     "language": "zh",
-     "rss_category": "文化",
-     "category": "生活",
-     "description": "（中央社記者張榮祥台南10日電）日本沖繩那霸市首里城修復團隊日前造訪國定古蹟台南孔廟，觀摩歷代清代御匾保存現況及專業交流，作為首里城正殿清代皇帝御書匾額復原參考。",
-     "backfill": true,
-     "metrics": null
-    },
-    {
-     "title": "「創新辦桌」新集數上線 黃翊人機共舞跨域創作",
-     "link": "https://www.cna.com.tw/news/acul/202612100233.aspx",
-     "published": "2026-12-10T17:14:47+08:00",
-     "source": "中央社",
-     "language": "zh",
-     "rss_category": "文化",
-     "category": "生活",
-     "description": "（中央社記者王寶兒台北10日電）文化總會攜手台灣證券交易所創新板打造影像企劃「創新辦桌」，今天推出全新集數，邀請「黃翊工作室＋」創辦人黃翊分享，如何以人機共舞開拓表演藝術新可能。",
-     "backfill": true,
-     "metrics": null
     }
    ],
    "娛樂": [
@@ -2712,6 +2688,18 @@
    ],
    "房市": [
     {
+     "title": "想等房價下跌恐落空！潤泰新董座簡滄圳揭建商難降價原因",
+     "link": "https://money.udn.com/money/story/5621/9937559",
+     "published": "2026-12-13T17:28:49+08:00",
+     "source": "經濟日報",
+     "language": "zh",
+     "rss_category": "房市",
+     "category": "房市",
+     "description": "房市歷經兩年信用管制，交易量持續低迷，房價卻未見明顯鬆動。潤泰新（9945）董事長簡滄圳表示，明年房市將走向「K型化」發展，不僅區域表現分化，建商品牌、產品及客群也將成為影響房價的關鍵。現階段土地、營建成本居高不下，多數具一定規模的建商寧可放慢推案腳步、減少供給，也不會輕易降價，預期明年各區域房價漲跌幅約落在正負10%之間。",
+     "backfill": false,
+     "metrics": null
+    },
+    {
      "title": "高雄116年中央擴大租金補貼 新戶元旦開放申請",
      "link": "https://www.cna.com.tw/news/aloc/202612130071.aspx",
      "published": "2026-12-13T12:36:47+08:00",
@@ -2756,7 +2744,7 @@
      "rss_category": "房市",
      "category": "房市",
      "description": "台灣房屋根據實價登錄資料，統計第七波信用管制實施後，台中預售屋解約量逐季攀升，今年第3季Q3解約409件創新高，較去年同期195件倍增，每日平均逾4件解約，其中又以西屯區高達143件最多，為重災區，突顯買家退場愈發嚴峻。",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -2950,23 +2938,23 @@
      "description": "台灣房屋根據實價登錄資料，統計第七波信用管制實施後，台中各季預售屋解約量。結果顯示，解約件數呈現逐季上升的趨勢，今年第3季解約量來到409件，刷新單季新高紀錄，足足較去年同期的195件倍增！等於今年第3季台中平均每天有超過4件解約，對照第七波打炒房初登場時一天不到一件的情況，突顯近期買家退場的情況愈來愈嚴峻。",
      "backfill": true,
      "metrics": null
-    },
-    {
-     "title": "央行17日召開理監事會 房仲全聯會提2訴求盼調升豪宅線",
-     "link": "https://money.udn.com/money/story/5621/9933988",
-     "published": "2026-12-11T11:36:55+08:00",
-     "source": "經濟日報",
-     "language": "zh",
-     "rss_category": "房市",
-     "category": "房市",
-     "description": "中央銀行將於17日舉行理監事會，其利率決策與房市管制措施動向受矚。房仲全聯會理事長吳本源提出2建言，希望央行延長「先買後...",
-     "backfill": true,
-     "metrics": null
     }
    ]
   },
   "en_news": {
    "Startup": [
+    {
+     "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+     "link": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+     "published": "2026-12-13T16:54:24+08:00",
+     "source": "Hacker News",
+     "language": "en",
+     "rss_category": "Startup",
+     "category": "Startup",
+     "description": "Comments",
+     "backfill": false,
+     "metrics": null
+    },
     {
      "title": "Oxford Handbooks",
      "link": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
@@ -2995,6 +2983,30 @@
      "title": "OriDomi – fold the DOM like paper",
      "link": "https://oridomi.dmotz.net/",
      "published": "2026-12-13T13:05:25+08:00",
+     "source": "Hacker News",
+     "language": "en",
+     "rss_category": "Startup",
+     "category": "Startup",
+     "description": "Comments",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "Inside Nokia's 60 KB General MIDI Soundbank",
+     "link": "https://www.mattmontag.com/music/nokia-chippy-soundbank",
+     "published": "2026-12-13T12:45:55+08:00",
+     "source": "Hacker News",
+     "language": "en",
+     "rss_category": "Startup",
+     "category": "Startup",
+     "description": "Comments",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "RScode: A VSCode Clone in Rust",
+     "link": "https://github.com/rokartur/rscode",
+     "published": "2026-12-13T12:45:00+08:00",
      "source": "Hacker News",
      "language": "en",
      "rss_category": "Startup",
@@ -3043,30 +3055,6 @@
      "title": "SSH-only operating system for the Macintosh SE",
      "link": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766",
      "published": "2026-12-13T11:11:46+08:00",
-     "source": "Hacker News",
-     "language": "en",
-     "rss_category": "Startup",
-     "category": "Startup",
-     "description": "Comments",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "Unblockable Communication with Gravity [pdf]",
-     "link": "https://arxiv.org/abs/2511.16710",
-     "published": "2026-12-13T11:09:09+08:00",
-     "source": "Hacker News",
-     "language": "en",
-     "rss_category": "Startup",
-     "category": "Startup",
-     "description": "Comments",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "Where does P-256 live in a passport?",
-     "link": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport",
-     "published": "2026-12-13T10:51:43+08:00",
      "source": "Hacker News",
      "language": "en",
      "rss_category": "Startup",
@@ -3268,18 +3256,6 @@
      "metrics": null
     },
     {
-     "title": "HumanWare BrailleNote Apex and FreeBSD via Bluetooth",
-     "link": "https://alfonsosiciliano.gitlab.io/posts/2026-12-03-freebsd-apex-bluetooth.html",
-     "published": "2026-12-12T02:13:06+08:00",
-     "source": "Hacker News",
-     "language": "en",
-     "rss_category": "Startup",
-     "category": "Startup",
-     "description": "Comments",
-     "backfill": true,
-     "metrics": null
-    },
-    {
      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
      "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters",
      "published": "2026-12-11T14:13:00+08:00",
@@ -3365,6 +3341,30 @@
     }
    ],
    "Tech News": [
+    {
+     "title": "Harbor Freight's Viral Meme Tool Is Getting Two Big Upgrades In 2027",
+     "link": "https://www.slashgear.com/2339900/harbor-freight-meme-tool-2-0-upgrade-2027",
+     "published": "2026-12-13T17:30:00+08:00",
+     "source": "SlashGear",
+     "language": "en",
+     "rss_category": "Tech News",
+     "category": "Tech News",
+     "description": "Harbor Freight's meme tool has already seen one update since it went viral. Here are the improvements to look for when the next version releases in 2027.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "What Is A Windowed Engine Block?",
+     "link": "https://www.slashgear.com/2334351/what-is-windowed-engine-block",
+     "published": "2026-12-13T12:45:00+08:00",
+     "source": "SlashGear",
+     "language": "en",
+     "rss_category": "Tech News",
+     "category": "Tech News",
+     "description": "Engine terminology can get confusing, especially when a term sounds like a design feature rather than a problem. Here's what windowed means for your engine.",
+     "backfill": false,
+     "metrics": null
+    },
     {
      "title": "How Long Did It Take The US To Construct 41K Miles Of Highway (And What Did It Cost)?",
      "link": "https://www.slashgear.com/2339889/how-long-it-take-us-to-construct-highway-system-what-it-cost",
@@ -3602,30 +3602,6 @@
      "rss_category": "Tech News",
      "category": "Tech News",
      "description": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "Which Bobcat Products Still Use Kubota Engines?",
-     "link": "https://www.slashgear.com/2339747/which-bobcat-products-use-kubota-engines",
-     "published": "2026-12-13T04:45:00+08:00",
-     "source": "SlashGear",
-     "language": "en",
-     "rss_category": "Tech News",
-     "category": "Tech News",
-     "description": "The highly-reliable, incredibly robust Japanese engines have powered Bobcat agricultural and industrial vehicles early on, and continue to do so.",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "Which Michelin Winter Tire Is Best For Ice And Snow? A New Tire Test Has The Results",
-     "link": "https://www.slashgear.com/2334115/best-michelin-winter-tire-for-snow-test-results",
-     "published": "2026-12-13T04:15:00+08:00",
-     "source": "SlashGear",
-     "language": "en",
-     "rss_category": "Tech News",
-     "category": "Tech News",
-     "description": "Michelin makes several winter tires, but they don't all handle snow and ice the same way. A new comparison shows where each one shines and where it struggles.",
      "backfill": false,
      "metrics": null
     },
@@ -3944,6 +3920,30 @@
    ],
    "BBC Top Stories": [
     {
+     "title": "Australia grind out draw in first Test with New Zealand",
+     "link": "https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-13T17:01:28+08:00",
+     "source": "BBC News",
+     "language": "en",
+     "rss_category": "BBC Top Stories",
+     "category": "BBC Top Stories",
+     "description": "Australia captain Pat Cummins and wicketkeeper Alex Carey dig in against New Zealand, ensuring the home side come out of the first Test in Perth with a draw.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "Have Hayes' once-intimidating USA lost their aura?",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cq4gn396924zo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-13T16:42:42+08:00",
+     "source": "BBC News",
+     "language": "en",
+     "rss_category": "BBC Top Stories",
+     "category": "BBC Top Stories",
+     "description": "The United States are powerhouses of women's football and head into the 2027 Women's World Cup as record four-time winners - but have they lost their aura?",
+     "backfill": false,
+     "metrics": null
+    },
+    {
      "title": "JK Rowling to skip Harry Potter premiere citing 'family stuff'",
      "link": "https://www.bbc.co.uk/news/articles/ck8dvnnr6dmro?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-13T16:38:41+08:00",
@@ -3963,7 +3963,7 @@
      "language": "en",
      "rss_category": "BBC Top Stories",
      "category": "BBC Top Stories",
-     "description": "BBC Sport columnist Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists, sometimes they have to be politicians and peacemakers too.",
+     "description": "Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists - they have to be politicians and peacemakers too.",
      "backfill": false,
      "metrics": null
     },
@@ -4028,18 +4028,6 @@
      "metrics": null
     },
     {
-     "title": "Wife of The Killers guitarist says she jumped from a window carrying infant during burglary",
-     "link": "https://www.bbc.co.uk/news/articles/cq23j55pjzryo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-13T10:20:50+08:00",
-     "source": "BBC News",
-     "language": "en",
-     "rss_category": "BBC Top Stories",
-     "category": "BBC Top Stories",
-     "description": "Los Angeles police confirmed a break-in at a Brentwood home but declined to identify the victims.",
-     "backfill": false,
-     "metrics": null
-    },
-    {
      "title": "How to keep your parcels safe from thieves ahead of Christmas",
      "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-13T09:30:35+08:00",
@@ -4060,6 +4048,18 @@
      "rss_category": "BBC Top Stories",
      "category": "BBC Top Stories",
      "description": "Cocaine deaths now outstrip those related to heroin, with drug charities warning people are underestimating the risks.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+     "link": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-13T08:33:20+08:00",
+     "source": "BBC News",
+     "language": "en",
+     "rss_category": "BBC Top Stories",
+     "category": "BBC Top Stories",
+     "description": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
      "backfill": false,
      "metrics": null
     },
@@ -4100,7 +4100,7 @@
      "metrics": null
     },
     {
-     "title": "Christmas rail travel and last day for post: Your essential guide to the festive period",
+     "title": "Christmas travel and last day for post: Your essential guide to the festive period",
      "link": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-13T08:10:35+08:00",
      "source": "BBC News",
@@ -4136,7 +4136,7 @@
      "metrics": null
     },
     {
-     "title": "More glory for Greaves with dominant win over Wade",
+     "title": "Beau Greaves becomes second woman in history to win match at PDC World Darts Championship",
      "link": "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-13T07:25:19+08:00",
      "source": "BBC News",
@@ -4144,18 +4144,6 @@
      "rss_category": "BBC Top Stories",
      "category": "BBC Top Stories",
      "description": "Beau Greaves dominates James Wade 3-0 for her first World Darts Championship victory, while scratch golfer Jack Drayton makes a dream debut.",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "500 applications and no luck: A top student's battle to find a job in China",
-     "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-13T06:59:55+08:00",
-     "source": "BBC News",
-     "language": "en",
-     "rss_category": "BBC Top Stories",
-     "category": "BBC Top Stories",
-     "description": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
      "backfill": false,
      "metrics": null
     },
@@ -4192,30 +4180,6 @@
      "rss_category": "BBC Top Stories",
      "category": "BBC Top Stories",
      "description": "Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "'Pathetic' and 'humiliating' - pressure increases on O'Neil after loss",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-13T02:51:30+08:00",
-     "source": "BBC News",
-     "language": "en",
-     "rss_category": "BBC Top Stories",
-     "category": "BBC Top Stories",
-     "description": "Ipswich's defending against Newcastle is described as \"pathetic\" and \"humiliating\" as pressure increases on boss Gary O'Neil following their latest loss.",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making",
-     "link": "https://www.bbc.co.uk/news/articles/cwvg2mgzy88yo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-12T23:14:14+08:00",
-     "source": "BBC News",
-     "language": "en",
-     "rss_category": "BBC Top Stories",
-     "category": "BBC Top Stories",
-     "description": "Burnham's 10-year plan is due to be published next week - but will it be credible with pledges, dates and prices?",
      "backfill": false,
      "metrics": null
     },
@@ -4270,14 +4234,14 @@
      "metrics": null
     },
     {
-     "title": "It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
-     "link": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-13T08:33:20+08:00",
+     "title": "500 applications and no luck: A top student's battle to find a job in China",
+     "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-13T06:59:55+08:00",
      "source": "BBC World",
      "language": "en",
      "rss_category": "BBC World",
      "category": "BBC World",
-     "description": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
+     "description": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
      "backfill": false,
      "metrics": null
     },
@@ -5208,6 +5172,90 @@
   "ja_news": {
    "頭條": [
     {
+     "title": "事故で6人けが ひき逃げ疑い逮捕",
+     "link": "https://news.yahoo.co.jp/pickup/6606107",
+     "published": "2026-12-13T17:33:39+08:00",
+     "source": "Yahoo! Japan",
+     "language": "ja",
+     "rss_category": "頭條",
+     "category": "頭條",
+     "description": "",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "SB栗原 契約交渉に「ドキドキ」",
+     "link": "https://news.yahoo.co.jp/pickup/6606106",
+     "published": "2026-12-13T17:32:18+08:00",
+     "source": "Yahoo! Japan",
+     "language": "ja",
+     "rss_category": "頭條",
+     "category": "頭條",
+     "description": "",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "茨城県議選の投票率、午後4時時点で16.86% 統一選前哨戦",
+     "link": "http://www.asahi.com/articles/ASVDF21JDVDFUJHB00RM.html",
+     "published": "2026-12-13T17:30:00+08:00",
+     "source": "朝日新聞",
+     "language": "ja",
+     "rss_category": "頭條",
+     "category": "頭條",
+     "description": "",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "長崎の斉藤監督、就任2戦未勝利 森保Jではコーチ「ここから挽回」",
+     "link": "http://www.asahi.com/articles/ASVDF2RNRVDFUTQP007M.html",
+     "published": "2026-12-13T17:10:52+08:00",
+     "source": "朝日新聞",
+     "language": "ja",
+     "rss_category": "頭條",
+     "category": "頭條",
+     "description": "",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "前川恭子調教師が女性初のGI勝利 ジーティーマイカで阪神JF制覇",
+     "link": "http://www.asahi.com/articles/ASVDF0DQ3VDFUTQP00BM.html",
+     "published": "2026-12-13T16:54:11+08:00",
+     "source": "朝日新聞",
+     "language": "ja",
+     "rss_category": "頭條",
+     "category": "頭條",
+     "description": "",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "香港ファンド 永守重信氏らを提訴",
+     "link": "https://news.yahoo.co.jp/pickup/6606101",
+     "published": "2026-12-13T16:48:15+08:00",
+     "source": "Yahoo! Japan",
+     "language": "ja",
+     "rss_category": "頭條",
+     "category": "頭條",
+     "description": "",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "ボート転覆し救助 1人心肺停止",
+     "link": "https://news.yahoo.co.jp/pickup/6606100",
+     "published": "2026-12-13T16:47:24+08:00",
+     "source": "Yahoo! Japan",
+     "language": "ja",
+     "rss_category": "頭條",
+     "category": "頭條",
+     "description": "",
+     "backfill": false,
+     "metrics": null
+    },
+    {
      "title": "女性調教師初JRA・G1制覇 阪神JF",
      "link": "https://news.yahoo.co.jp/pickup/6606096",
      "published": "2026-12-13T16:17:05+08:00",
@@ -5328,58 +5376,10 @@
      "metrics": null
     },
     {
-     "title": "大泉洋 東京コミコンに現れ騒然",
-     "link": "https://news.yahoo.co.jp/pickup/6606091",
-     "published": "2026-12-13T15:24:05+08:00",
-     "source": "Yahoo! Japan",
-     "language": "ja",
-     "rss_category": "頭條",
-     "category": "頭條",
-     "description": "",
-     "backfill": false,
-     "metrics": null
-    },
-    {
      "title": "東京ビッグサイトのイベントで男性が刃物で自傷 警視庁が現行犯逮捕",
      "link": "http://www.asahi.com/articles/ASVDF255GVDFOXIE008M.html",
      "published": "2026-12-13T15:00:00+08:00",
      "source": "朝日新聞",
-     "language": "ja",
-     "rss_category": "頭條",
-     "category": "頭條",
-     "description": "",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "ファンの大声で馬が停止 JRA声明",
-     "link": "https://news.yahoo.co.jp/pickup/6606089",
-     "published": "2026-12-13T14:55:38+08:00",
-     "source": "Yahoo! Japan",
-     "language": "ja",
-     "rss_category": "頭條",
-     "category": "頭條",
-     "description": "",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "前川恭子調教師が女性初のGI勝利 ジーティーマイカで阪神JF制覇",
-     "link": "http://www.asahi.com/articles/ASVDF0DQ3VDFUTQP00BM.html",
-     "published": "2026-12-13T14:54:19+08:00",
-     "source": "朝日新聞",
-     "language": "ja",
-     "rss_category": "頭條",
-     "category": "頭條",
-     "description": "",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "南京事件式典 演説で日本批判が増",
-     "link": "https://news.yahoo.co.jp/pickup/6606087",
-     "published": "2026-12-13T14:44:49+08:00",
-     "source": "Yahoo! Japan",
      "language": "ja",
      "rss_category": "頭條",
      "category": "頭條",
@@ -5428,18 +5428,6 @@
      "link": "http://www.asahi.com/articles/ASVDF1QF2VDFUHBI00KM.html",
      "published": "2026-12-13T13:26:47+08:00",
      "source": "朝日新聞",
-     "language": "ja",
-     "rss_category": "頭條",
-     "category": "頭條",
-     "description": "",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "6人搬送 運転手らアルコール検出",
-     "link": "https://news.yahoo.co.jp/pickup/6606076",
-     "published": "2026-12-13T13:08:49+08:00",
-     "source": "Yahoo! Japan",
      "language": "ja",
      "rss_category": "頭條",
      "category": "頭條",
@@ -5820,18 +5808,6 @@
      "metrics": null
     },
     {
-     "title": "「今シーズンはあの敗戦から始まった」 BR東京、悔しさ晴らす白星",
-     "link": "http://www.asahi.com/articles/ASVDD3GXCVDDUTQP00DM.html",
-     "published": "2026-12-12T19:26:55+08:00",
-     "source": "朝日新聞",
-     "language": "ja",
-     "rss_category": "頭條",
-     "category": "頭條",
-     "description": "",
-     "backfill": false,
-     "metrics": null
-    },
-    {
      "title": "紀子さま、佳子さま、悠仁さま 首里城再建祝う琉球芸能を鑑賞",
      "link": "https://www.asahi.com/articles/ASVDD3692VDDUQIP01HM.html",
      "published": "2026-12-12T18:05:33+08:00",
@@ -5964,18 +5940,6 @@
      "metrics": null
     },
     {
-     "title": "宮崎県知事選、候補者はどんな人？ 元現新3人の争い、27日投開票",
-     "link": "http://www.asahi.com/articles/ASVDC43X4VDCTNAB004M.html",
-     "published": "2026-12-12T10:30:00+08:00",
-     "source": "朝日新聞",
-     "language": "ja",
-     "rss_category": "頭條",
-     "category": "頭條",
-     "description": "",
-     "backfill": true,
-     "metrics": null
-    },
-    {
      "title": "横浜市で水道管破裂か、水が10メートル噴き上がる 住民「まさか」",
      "link": "https://www.asahi.com/articles/ASVDD050YVDDUTNB001M.html",
      "published": "2026-12-12T09:06:13+08:00",
@@ -6005,6 +5969,18 @@
      "title": "NYで中国系移民死亡 全米で抗議",
      "link": "https://news.yahoo.co.jp/pickup/6606095",
      "published": "2026-12-13T16:08:59+08:00",
+     "source": "Yahoo! Japan",
+     "language": "ja",
+     "rss_category": "國際",
+     "category": "國際",
+     "description": "",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "南京事件式典 演説で日本批判が増",
+     "link": "https://news.yahoo.co.jp/pickup/6606087",
+     "published": "2026-12-13T14:44:49+08:00",
      "source": "Yahoo! Japan",
      "language": "ja",
      "rss_category": "國際",
@@ -6364,6 +6340,18 @@
    ],
    "政治": [
     {
+     "title": "宮崎県知事選、候補者はどんな人？ 元現新3人の争い、27日投開票",
+     "link": "https://www.asahi.com/articles/ASVDC43X4VDCTNAB004M.html",
+     "published": "2026-12-12T10:30:00+08:00",
+     "source": "朝日新聞",
+     "language": "ja",
+     "rss_category": "政治",
+     "category": "政治",
+     "description": "",
+     "backfill": true,
+     "metrics": null
+    },
+    {
      "title": "そのとき政治は動かなかった 不発の「石破・小渕の乱」に思うこと",
      "link": "https://www.asahi.com/articles/ASVDC1STKVDCUTFK00LM.html",
      "published": "2026-12-12T10:00:00+08:00",
@@ -6482,73 +6470,25 @@
      "description": "",
      "backfill": true,
      "metrics": null
-    },
-    {
-     "title": "立憲と民主改革、「再結集」協議をスタート 結論の期限は示さず",
-     "link": "https://www.asahi.com/articles/ASVDC332YVDCUTFK00VM.html",
-     "published": "2026-12-11T17:32:35+08:00",
-     "source": "朝日新聞",
-     "language": "ja",
-     "rss_category": "政治",
-     "category": "政治",
-     "description": "",
-     "backfill": true,
-     "metrics": null
-    },
-    {
-     "title": "非核三原則「持ち込ませず」の例外記述、政府案が判明「厳正に決断」",
-     "link": "https://www.asahi.com/articles/ASVDC2DGCVDCUTFK00SM.html",
-     "published": "2026-12-11T15:38:33+08:00",
-     "source": "朝日新聞",
-     "language": "ja",
-     "rss_category": "政治",
-     "category": "政治",
-     "description": "",
-     "backfill": true,
-     "metrics": null
-    },
-    {
-     "title": "京都市バス運賃の二重価格 国交相「直ちに不当な差別にはあたらず」",
-     "link": "https://www.asahi.com/articles/ASVDC13S8VDCPLZB008M.html",
-     "published": "2026-12-11T13:00:00+08:00",
-     "source": "朝日新聞",
-     "language": "ja",
-     "rss_category": "政治",
-     "category": "政治",
-     "description": "",
-     "backfill": true,
-     "metrics": null
-    },
-    {
-     "title": "斎藤元彦知事の給料削減案、兵庫県議会が否決 自民の賛否割れ2票差",
-     "link": "https://www.asahi.com/articles/ASVDC0Q2DVDCPIHB00XM.html",
-     "published": "2026-12-11T11:10:39+08:00",
-     "source": "朝日新聞",
-     "language": "ja",
-     "rss_category": "政治",
-     "category": "政治",
-     "description": "",
-     "backfill": true,
-     "metrics": null
-    },
-    {
-     "title": "高市首相の改憲目標に身内から「期限」先送り発言 起草委設置は困難",
-     "link": "https://www.asahi.com/articles/ASVDB41BQVDBUTFK00QM.html",
-     "published": "2026-12-11T05:30:00+08:00",
-     "source": "朝日新聞",
-     "language": "ja",
-     "rss_category": "政治",
-     "category": "政治",
-     "description": "",
-     "backfill": true,
-     "metrics": null
     }
    ],
    "運動": [
     {
-     "title": "張本美和 世界5位に敗れ決勝逃す",
-     "link": "https://news.yahoo.co.jp/pickup/6606088",
-     "published": "2026-12-13T14:51:15+08:00",
+     "title": "卓球戸上隼輔 初の年間王者に王手",
+     "link": "https://news.yahoo.co.jp/pickup/6606104",
+     "published": "2026-12-13T17:15:25+08:00",
+     "source": "Yahoo! Japan",
+     "language": "ja",
+     "rss_category": "運動",
+     "category": "運動",
+     "description": "",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "ファンの大声で馬が停止 JRA声明",
+     "link": "https://news.yahoo.co.jp/pickup/6606089",
+     "published": "2026-12-13T14:55:38+08:00",
      "source": "Yahoo! Japan",
      "language": "ja",
      "rss_category": "運動",
@@ -6582,18 +6522,6 @@
      "metrics": null
     },
     {
-     "title": "DeNA メジャー193登板の剛腕獲得",
-     "link": "https://news.yahoo.co.jp/pickup/6606064",
-     "published": "2026-12-13T11:22:22+08:00",
-     "source": "Yahoo! Japan",
-     "language": "ja",
-     "rss_category": "運動",
-     "category": "運動",
-     "description": "",
-     "backfill": false,
-     "metrics": null
-    },
-    {
      "title": "織田への55番提示 桑田真澄氏驚き",
      "link": "https://news.yahoo.co.jp/pickup/6606035",
      "published": "2026-12-13T06:29:26+08:00",
@@ -6610,6 +6538,18 @@
      "link": "https://news.yahoo.co.jp/pickup/6606026",
      "published": "2026-12-12T22:23:50+08:00",
      "source": "Yahoo! Japan",
+     "language": "ja",
+     "rss_category": "運動",
+     "category": "運動",
+     "description": "",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "「今シーズンはあの敗戦から始まった」 BR東京、悔しさ晴らす白星",
+     "link": "https://www.asahi.com/articles/ASVDD3GXCVDDUTQP00DM.html",
+     "published": "2026-12-12T19:26:55+08:00",
+     "source": "朝日新聞",
      "language": "ja",
      "rss_category": "運動",
      "category": "運動",
@@ -6650,7 +6590,7 @@
      "rss_category": "運動",
      "category": "運動",
      "description": "",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -6703,18 +6643,6 @@
     }
    ],
    "商業": [
-    {
-     "title": "香港ファンド 永守重信氏らを提訴",
-     "link": "https://news.yahoo.co.jp/pickup/6606101",
-     "published": "2026-12-13T16:48:15+08:00",
-     "source": "Yahoo! Japan",
-     "language": "ja",
-     "rss_category": "商業",
-     "category": "商業",
-     "description": "",
-     "backfill": false,
-     "metrics": null
-    },
     {
      "title": "俵さん SNSで素敵なことシェアを",
      "link": "https://news.yahoo.co.jp/pickup/6606084",
@@ -7174,18 +7102,6 @@
    ],
    "文化": [
     {
-     "title": "ボート転覆し救助 1人心肺停止",
-     "link": "https://news.yahoo.co.jp/pickup/6606100",
-     "published": "2026-12-13T16:47:24+08:00",
-     "source": "Yahoo! Japan",
-     "language": "ja",
-     "rss_category": "文化",
-     "category": "文化",
-     "description": "",
-     "backfill": false,
-     "metrics": null
-    },
-    {
      "title": "小3で不登校 あの日の僕を作品に",
      "link": "https://news.yahoo.co.jp/pickup/6606080",
      "published": "2026-12-13T13:49:34+08:00",
@@ -7367,6 +7283,18 @@
     }
    ],
    "娛樂": [
+    {
+     "title": "大泉洋 東京コミコンに現れ騒然",
+     "link": "https://news.yahoo.co.jp/pickup/6606091",
+     "published": "2026-12-13T15:24:05+08:00",
+     "source": "Yahoo! Japan",
+     "language": "ja",
+     "rss_category": "娛樂",
+     "category": "娛樂",
+     "description": "",
+     "backfill": false,
+     "metrics": null
+    },
     {
      "title": "花子さん死去 上沼恵美子が追悼",
      "link": "https://news.yahoo.co.jp/pickup/6606085",
@@ -7718,45 +7646,147 @@
      "description": "Scharon Harding, with an eye-opener at Ars Technica: Backblaze says it has removed a tracking tool from its B2 cloud storage service that was sending the metadata of users’ files to LinkedIn. Last month, a Bluesky user reported finding “multiple trackers loaded on the interface for browsing uploaded files, including one for LinkedIn” on the enterprise storage service. Security researcher Simon Fondrie-Teitler shared purported screenshots showing the behavior when accessing B2’s file browsing...",
      "backfill": true,
      "metrics": null
-    },
-    {
-     "title": "Pluralistic: Swindle or scam (10 Dec 2026)",
-     "link": "https://pluralistic.net/2026/12/10/wouldja-like-to-buy-an-o",
-     "published": "2026-12-10T17:20:33+08:00",
-     "source": "Cory Doctorow",
-     "language": "en",
-     "rss_category": "Tech Blogs",
-     "category": "Tech Blogs",
-     "description": "Today's links Swindle or scam: Sometimes, the spammers are the (unsympathetic) victims, too. Hey look at this: Delights to delectate. Object permanence: \"Nature Girl\"; Dead authors x more copyright; \"Rumpole at Christmas\"; \"How to Fix Copyright\"; Apple's missing taxes are all in T-bills; \"Electrify\"; Big tech x \"the world's heaviest airplane.\" Upcoming appearances: San Francisco, Alameda, Santa Barbara, Montreal. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep...",
-     "backfill": true,
-     "metrics": null
     }
    ]
   },
   "ptt_hot": {
    "八卦板": [
     {
-     "title": "[問卦] 這兩天臉書怎麼一堆洗台積電不是缺電是缺",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797150613.A.5C8.html",
+     "title": "[新聞] 國軍教召改固定編組一年一召、一次14天",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797153436.A.E4D.html",
      "published": "2026-12-13T20:00:00+08:00",
      "source": "PTT 八卦板",
      "language": "zh",
      "rss_category": "八卦板",
-     "category": "產經",
+     "category": "頭條新聞",
      "description": "",
      "backfill": false,
      "metrics": {
       "push": 25,
       "push_label": "25",
-      "author": "GGishot",
+      "author": "MikaHakkinen",
       "board": "Gossiping",
       "origin": "ptt_list",
       "date_precision": "day"
      }
     },
     {
-     "title": "[問卦] 娶越南新娘破100萬越來越普遍！",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797150398.A.CE3.html",
+     "title": "[問卦] 即日起，店內不再播放吳克群音樂作品",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797153319.A.F0F.html",
+     "published": "2026-12-13T20:00:00+08:00",
+     "source": "PTT 八卦板",
+     "language": "zh",
+     "rss_category": "八卦板",
+     "category": "頭條新聞",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 16,
+      "push_label": "16",
+      "author": "psychohero",
+      "board": "Gossiping",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
+     "title": "[問卦] 七年級生是不是很幸運碰到這麼多大事件",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797153332.A.C0B.html",
+     "published": "2026-12-13T20:00:00+08:00",
+     "source": "PTT 八卦板",
+     "language": "zh",
+     "rss_category": "八卦板",
+     "category": "頭條新聞",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 9,
+      "push_label": "9",
+      "author": "x111222333",
+      "board": "Gossiping",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
+     "title": "[問卦] 台灣人容易被騙 是不是自願的？",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797153978.A.AAD.html",
+     "published": "2026-12-13T20:00:00+08:00",
+     "source": "PTT 八卦板",
+     "language": "zh",
+     "rss_category": "八卦板",
+     "category": "頭條新聞",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 8,
+      "push_label": "8",
+      "author": "HTC92",
+      "board": "Gossiping",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
+     "title": "[問卦] 八卦板各位都準備移民中國了嗎？",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797153633.A.C38.html",
+     "published": "2026-12-13T20:00:00+08:00",
+     "source": "PTT 八卦板",
+     "language": "zh",
+     "rss_category": "八卦板",
+     "category": "全球國際新聞",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 7,
+      "push_label": "7",
+      "author": "maple76226",
+      "board": "Gossiping",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
+     "title": "[問卦] 學校怎麼不教怎麼貼衛生棉啊？",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797153832.A.8F4.html",
+     "published": "2026-12-13T20:00:00+08:00",
+     "source": "PTT 八卦板",
+     "language": "zh",
+     "rss_category": "八卦板",
+     "category": "頭條新聞",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 7,
+      "push_label": "7",
+      "author": "QooIN",
+      "board": "Gossiping",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
+     "title": "[新聞] 比爾蓋茲驚悚預言！未來恐「每週有重大網攻」 電網、醫院癱",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797154468.A.086.html",
+     "published": "2026-12-13T20:00:00+08:00",
+     "source": "PTT 八卦板",
+     "language": "zh",
+     "rss_category": "八卦板",
+     "category": "生活",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 7,
+      "push_label": "7",
+      "author": "BBQ2591",
+      "board": "Gossiping",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
+     "title": "[問卦] 柯莉絲汀現在在幹嘛",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797154086.A.B85.html",
      "published": "2026-12-13T20:00:00+08:00",
      "source": "PTT 八卦板",
      "language": "zh",
@@ -7767,15 +7797,34 @@
      "metrics": {
       "push": 6,
       "push_label": "6",
-      "author": "b122771",
+      "author": "downloadboy",
       "board": "Gossiping",
       "origin": "ptt_list",
       "date_precision": "day"
      }
     },
     {
-     "title": "[問卦] 開戰被指派什麼任務是穩死的?",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797151395.A.200.html",
+     "title": "[問卦] 為什麼60年前經濟不好能一直生小孩？",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797153440.A.0DA.html",
+     "published": "2026-12-13T20:00:00+08:00",
+     "source": "PTT 八卦板",
+     "language": "zh",
+     "rss_category": "八卦板",
+     "category": "產經",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 4,
+      "push_label": "4",
+      "author": "herrycome",
+      "board": "Gossiping",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
+     "title": "Re: [問卦] 王品炎上事件懶人包",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797154200.A.619.html",
      "published": "2026-12-13T20:00:00+08:00",
      "source": "PTT 八卦板",
      "language": "zh",
@@ -7784,55 +7833,17 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 5,
-      "push_label": "5",
-      "author": "yangzy",
+      "push": 4,
+      "push_label": "4",
+      "author": "jouen",
       "board": "Gossiping",
       "origin": "ptt_list",
       "date_precision": "day"
      }
     },
     {
-     "title": "[問卦] 我這是被騙了嗎？",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797151741.A.E91.html",
-     "published": "2026-12-13T20:00:00+08:00",
-     "source": "PTT 八卦板",
-     "language": "zh",
-     "rss_category": "八卦板",
-     "category": "頭條新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 5,
-      "push_label": "5",
-      "author": "RINPE",
-      "board": "Gossiping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "[新聞] 台中立委補選誰上陣？柯文哲當場點名江和樹還爆「今天密談」",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797150381.A.93F.html",
-     "published": "2026-12-13T20:00:00+08:00",
-     "source": "PTT 八卦板",
-     "language": "zh",
-     "rss_category": "八卦板",
-     "category": "頭條新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 3,
-      "push_label": "3",
-      "author": "JinCheng5566",
-      "board": "Gossiping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "[問卦] 逃逸黑工外勞不繳稅要台灣人養？",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797151021.A.C65.html",
+     "title": "[問卦] 不讀書還拿第一名的學生畢業都在做什麼",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797154588.A.D29.html",
      "published": "2026-12-13T20:00:00+08:00",
      "source": "PTT 八卦板",
      "language": "zh",
@@ -7843,34 +7854,15 @@
      "metrics": {
       "push": 3,
       "push_label": "3",
-      "author": "cattielin",
+      "author": "kinjk01",
       "board": "Gossiping",
       "origin": "ptt_list",
       "date_precision": "day"
      }
     },
     {
-     "title": "[問卦] 你親眼看過大奶翹臀窄裙高跟鞋OL嗎",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797151512.A.F11.html",
-     "published": "2026-12-13T20:00:00+08:00",
-     "source": "PTT 八卦板",
-     "language": "zh",
-     "rss_category": "八卦板",
-     "category": "頭條新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 3,
-      "push_label": "3",
-      "author": "tose4433",
-      "board": "Gossiping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "[問卦] 有小孩後另一半不想幹怎摸辦？",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797150593.A.1BD.html",
+     "title": "[問卦] 權力遊戲最後兩集看不下去是正常的嗎",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797154839.A.9E3.html",
      "published": "2026-12-13T20:00:00+08:00",
      "source": "PTT 八卦板",
      "language": "zh",
@@ -7881,53 +7873,15 @@
      "metrics": {
       "push": 2,
       "push_label": "2",
-      "author": "EstelleRinz",
+      "author": "teaplus",
       "board": "Gossiping",
       "origin": "ptt_list",
       "date_precision": "day"
      }
     },
     {
-     "title": "[問卦] 移工要遊行只能接受條件嗎",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797151474.A.2A1.html",
-     "published": "2026-12-13T20:00:00+08:00",
-     "source": "PTT 八卦板",
-     "language": "zh",
-     "rss_category": "八卦板",
-     "category": "頭條新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 2,
-      "push_label": "2",
-      "author": "end56",
-      "board": "Gossiping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "Re: [爆卦] 台南水泥廠將廢水倒入灌溉水道",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797151760.A.336.html",
-     "published": "2026-12-13T20:00:00+08:00",
-     "source": "PTT 八卦板",
-     "language": "zh",
-     "rss_category": "八卦板",
-     "category": "頭條新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 2,
-      "push_label": "2",
-      "author": "likemimi",
-      "board": "Gossiping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "[問卦] 電子支付 現金 信用卡悠遊卡哪個好的八掛",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797150416.A.EF4.html",
+     "title": "Re: [問卦] 好羨慕楊理博有勇氣躺平?",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797154002.A.B5C.html",
      "published": "2026-12-13T20:00:00+08:00",
      "source": "PTT 八卦板",
      "language": "zh",
@@ -7938,53 +7892,15 @@
      "metrics": {
       "push": 1,
       "push_label": "1",
-      "author": "a386036",
+      "author": "SweetBreaker",
       "board": "Gossiping",
       "origin": "ptt_list",
       "date_precision": "day"
      }
     },
     {
-     "title": "[問卦] GAMFORCE電競嘉年華有什麼看點嗎?",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797151170.A.C6B.html",
-     "published": "2026-12-13T20:00:00+08:00",
-     "source": "PTT 八卦板",
-     "language": "zh",
-     "rss_category": "八卦板",
-     "category": "頭條新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 1,
-      "push_label": "1",
-      "author": "james7923",
-      "board": "Gossiping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "[問卦] B站感覺真的不錯欸",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797151330.A.10B.html",
-     "published": "2026-12-13T20:00:00+08:00",
-     "source": "PTT 八卦板",
-     "language": "zh",
-     "rss_category": "八卦板",
-     "category": "頭條新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 1,
-      "push_label": "1",
-      "author": "s13541298",
-      "board": "Gossiping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "[新聞] 媒體識讀／網傳涉毒移工安置政府買單",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797150846.A.A3A.html",
+     "title": "[新聞] 盼組「最強台中隊」 何欣純周一公布首波",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797154487.A.8AE.html",
      "published": "2026-12-13T20:00:00+08:00",
      "source": "PTT 八卦板",
      "language": "zh",
@@ -7995,15 +7911,15 @@
      "metrics": {
       "push": 0,
       "push_label": "0",
-      "author": "noposo",
+      "author": "HTC92",
       "board": "Gossiping",
       "origin": "ptt_list",
       "date_precision": "day"
      }
     },
     {
-     "title": "[問卦] 今天是12月13是南京大屠殺89週年？",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797151339.A.2AB.html",
+     "title": "[問卦] 未來台北市房子會是移工接手嗎？",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797154871.A.2F4.html",
      "published": "2026-12-13T20:00:00+08:00",
      "source": "PTT 八卦板",
      "language": "zh",
@@ -8014,64 +7930,7 @@
      "metrics": {
       "push": 0,
       "push_label": "0",
-      "author": "BIA",
-      "board": "Gossiping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "[新聞] 吳克群任中國文聯代表喊「為人民寫詩」",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797151884.A.CFA.html",
-     "published": "2026-12-13T20:00:00+08:00",
-     "source": "PTT 八卦板",
-     "language": "zh",
-     "rss_category": "八卦板",
-     "category": "全球國際新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 0,
-      "push_label": "0",
-      "author": "pooznn",
-      "board": "Gossiping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "Re: [新聞] 明道、吳克群赴陸當代表！「罰再多都願意",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797151908.A.ED0.html",
-     "published": "2026-12-13T20:00:00+08:00",
-     "source": "PTT 八卦板",
-     "language": "zh",
-     "rss_category": "八卦板",
-     "category": "頭條新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 0,
-      "push_label": "0",
-      "author": "neil136",
-      "board": "Gossiping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "[新聞] 台股本週累計重挫4149點 金管會：非單一",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797151914.A.C38.html",
-     "published": "2026-12-13T20:00:00+08:00",
-     "source": "PTT 八卦板",
-     "language": "zh",
-     "rss_category": "八卦板",
-     "category": "股市",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 0,
-      "push_label": "0",
-      "author": "crocus",
+      "author": "GB5566",
       "board": "Gossiping",
       "origin": "ptt_list",
       "date_precision": "day"
@@ -8118,19 +7977,19 @@
      }
     },
     {
-     "title": "[新聞] OpenAI GPT-6.3 Astra 上線額度3倍不漲價",
-     "link": "https://www.ptt.cc/bbs/Stock/M.1797120329.A.A67.html",
+     "title": "[新聞] 試駕中國車！德國百萬車評突淚崩",
+     "link": "https://www.ptt.cc/bbs/Stock/M.1797147165.A.30B.html",
      "published": "2026-12-13T20:00:00+08:00",
      "source": "PTT 股票板",
      "language": "zh",
      "rss_category": "股票板",
-     "category": "頭條新聞",
+     "category": "全球國際新聞",
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 57,
-      "push_label": "57",
-      "author": "xephon",
+      "push": 69,
+      "push_label": "69",
+      "author": "googolplex",
       "board": "Stock",
       "origin": "ptt_list",
       "date_precision": "day"
@@ -8147,8 +8006,8 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 49,
-      "push_label": "49",
+      "push": 66,
+      "push_label": "66",
       "author": "DrowningPool",
       "board": "Stock",
       "origin": "ptt_list",
@@ -8156,19 +8015,19 @@
      }
     },
     {
-     "title": "[新聞] 試駕中國車！德國百萬車評突淚崩",
-     "link": "https://www.ptt.cc/bbs/Stock/M.1797147165.A.30B.html",
+     "title": "[新聞] OpenAI GPT-6.3 Astra 上線額度3倍不漲價",
+     "link": "https://www.ptt.cc/bbs/Stock/M.1797120329.A.A67.html",
      "published": "2026-12-13T20:00:00+08:00",
      "source": "PTT 股票板",
      "language": "zh",
      "rss_category": "股票板",
-     "category": "全球國際新聞",
+     "category": "頭條新聞",
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 46,
-      "push_label": "46",
-      "author": "googolplex",
+      "push": 58,
+      "push_label": "58",
+      "author": "xephon",
       "board": "Stock",
       "origin": "ptt_list",
       "date_precision": "day"
@@ -8185,8 +8044,8 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 24,
-      "push_label": "24",
+      "push": 31,
+      "push_label": "31",
       "author": "diefishfish",
       "board": "Stock",
       "origin": "ptt_list",
@@ -8204,8 +8063,8 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 23,
-      "push_label": "23",
+      "push": 30,
+      "push_label": "30",
       "author": "d8917936",
       "board": "Stock",
       "origin": "ptt_list",
@@ -8223,8 +8082,8 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 13,
-      "push_label": "13",
+      "push": 11,
+      "push_label": "11",
       "author": "gakkag",
       "board": "Stock",
       "origin": "ptt_list",
@@ -8299,8 +8158,8 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 4,
-      "push_label": "4",
+      "push": 5,
+      "push_label": "5",
       "author": "uilmas1",
       "board": "Stock",
       "origin": "ptt_list",
@@ -8761,8 +8620,8 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 77,
-      "push_label": "77",
+      "push": 78,
+      "push_label": "78",
       "author": "ssjayss",
       "board": "PC_Shopping",
       "origin": "ptt_list",
@@ -8780,8 +8639,8 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 65,
-      "push_label": "65",
+      "push": 67,
+      "push_label": "67",
       "author": "kimisawa",
       "board": "PC_Shopping",
       "origin": "ptt_list",
@@ -8789,9 +8648,9 @@
      }
     },
     {
-     "title": "Re: [心得] 等等黨的大勝利快來臨了",
-     "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1797071583.A.F74.html",
-     "published": "2026-12-12T20:00:00+08:00",
+     "title": "[情報] MediaTek 閉源 Wi-Fi 驅動爆嚴重漏洞 毋",
+     "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1797140532.A.B0F.html",
+     "published": "2026-12-13T20:00:00+08:00",
      "source": "PTT 電蝦板",
      "language": "zh",
      "rss_category": "電蝦板",
@@ -8799,9 +8658,9 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 23,
-      "push_label": "23",
-      "author": "felaray",
+      "push": 9,
+      "push_label": "9",
+      "author": "seiya2000",
       "board": "PC_Shopping",
       "origin": "ptt_list",
       "date_precision": "day"
@@ -8827,25 +8686,6 @@
      }
     },
     {
-     "title": "[情報] MediaTek 閉源 Wi-Fi 驅動爆嚴重漏洞 毋",
-     "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1797140532.A.B0F.html",
-     "published": "2026-12-13T20:00:00+08:00",
-     "source": "PTT 電蝦板",
-     "language": "zh",
-     "rss_category": "電蝦板",
-     "category": "頭條新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 8,
-      "push_label": "8",
-      "author": "seiya2000",
-      "board": "PC_Shopping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
      "title": "[測試] MSI Claw 8 EX對決RTX 5050筆電遊戲效能",
      "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1797051022.A.4D0.html",
      "published": "2026-12-12T20:00:00+08:00",
@@ -8865,6 +8705,44 @@
      }
     },
     {
+     "title": "[菜單] 遊戲機小升級",
+     "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1797089967.A.E33.html",
+     "published": "2026-12-12T20:00:00+08:00",
+     "source": "PTT 電蝦板",
+     "language": "zh",
+     "rss_category": "電蝦板",
+     "category": "頭條新聞",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 1,
+      "push_label": "1",
+      "author": "Creolophus",
+      "board": "PC_Shopping",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
+     "title": "Re: [心得] 等等黨的大勝利快來臨了",
+     "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1797154248.A.7E2.html",
+     "published": "2026-12-13T20:00:00+08:00",
+     "source": "PTT 電蝦板",
+     "language": "zh",
+     "rss_category": "電蝦板",
+     "category": "頭條新聞",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 0,
+      "push_label": "0",
+      "author": "tommylee525",
+      "board": "PC_Shopping",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
      "title": "[菜單] 50k工作與遊戲機",
      "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1797049985.A.D32.html",
      "published": "2026-12-12T20:00:00+08:00",
@@ -8878,25 +8756,6 @@
       "push": 0,
       "push_label": "0",
       "author": "ENJOYIN",
-      "board": "PC_Shopping",
-      "origin": "ptt_list",
-      "date_precision": "day"
-     }
-    },
-    {
-     "title": "[菜單] 遊戲機小升級",
-     "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1797089967.A.E33.html",
-     "published": "2026-12-12T20:00:00+08:00",
-     "source": "PTT 電蝦板",
-     "language": "zh",
-     "rss_category": "電蝦板",
-     "category": "頭條新聞",
-     "description": "",
-     "backfill": false,
-     "metrics": {
-      "push": 0,
-      "push_label": "0",
-      "author": "Creolophus",
       "board": "PC_Shopping",
       "origin": "ptt_list",
       "date_precision": "day"
