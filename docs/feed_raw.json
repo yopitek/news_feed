@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T05:30:50.552868+08:00",
- "duration_seconds": 23.3,
+ "generated_at": "2026-12-19T06:07:37.634477+08:00",
+ "duration_seconds": 22.9,
  "window_hours": 24,
  "backfill_window_hours": 72,
  "totals": {
-  "fetched_entries": 1270,
-  "after_time_filter": 916,
-  "after_dedupe": 788,
-  "exported": 788
+  "fetched_entries": 1274,
+  "after_time_filter": 921,
+  "after_dedupe": 792,
+  "exported": 792
  },
  "tab_names": {
   "zh_news": "中文新聞",
@@ -43,7 +43,7 @@
   },
   "ja_news": {
    "頭條": 62,
-   "國際": 31,
+   "國際": 30,
    "政治": 15,
    "運動": 12,
    "商業": 42,
@@ -51,10 +51,10 @@
    "娛樂": 7
   },
   "tech_blogs": {
-   "Tech Blogs": 33
+   "Tech Blogs": 34
   },
   "ptt_hot": {
-   "八卦板": 11,
+   "八卦板": 15,
    "股票板": 17,
    "科技業板": 8,
    "軟體工作板": 8,
@@ -2992,9 +2992,57 @@
   "en_news": {
    "Startup": [
     {
+     "title": "The Issue with Nvidia No One Is Talking About",
+     "link": "https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking",
+     "published": "2026-12-19T05:36:10+08:00",
+     "source": "Hacker News",
+     "language": "en",
+     "rss_category": "Startup",
+     "category": "Startup",
+     "description": "Comments",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+     "link": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18",
+     "published": "2026-12-19T05:27:37+08:00",
+     "source": "Hacker News",
+     "language": "en",
+     "rss_category": "Startup",
+     "category": "Startup",
+     "description": "Comments",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "Muse Glimmer 30B",
+     "link": "https://dev.meta.ai/models/muse-glimmer",
+     "published": "2026-12-19T05:24:54+08:00",
+     "source": "Hacker News",
+     "language": "en",
+     "rss_category": "Startup",
+     "category": "Startup",
+     "description": "Comments",
+     "backfill": false,
+     "metrics": null
+    },
+    {
      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
      "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
      "published": "2026-12-19T04:56:56+08:00",
+     "source": "Hacker News",
+     "language": "en",
+     "rss_category": "Startup",
+     "category": "Startup",
+     "description": "Comments",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+     "link": "https://subjective.work/blog/piskuit/en.html",
+     "published": "2026-12-19T04:51:03+08:00",
      "source": "Hacker News",
      "language": "en",
      "rss_category": "Startup",
@@ -3055,18 +3103,6 @@
      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
      "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
      "published": "2026-12-19T02:20:59+08:00",
-     "source": "Hacker News",
-     "language": "en",
-     "rss_category": "Startup",
-     "category": "Startup",
-     "description": "Comments",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-     "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-     "published": "2026-12-19T02:16:57+08:00",
      "source": "Hacker News",
      "language": "en",
      "rss_category": "Startup",
@@ -3292,42 +3328,6 @@
      "metrics": null
     },
     {
-     "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-     "link": "https://github.com/web-casa/divemakeup",
-     "published": "2026-12-18T13:30:04+08:00",
-     "source": "Hacker News",
-     "language": "en",
-     "rss_category": "Startup",
-     "category": "Startup",
-     "description": "Comments",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "The Hacker News community in your city",
-     "link": "https://meet.hn/",
-     "published": "2026-12-18T12:55:30+08:00",
-     "source": "Hacker News",
-     "language": "en",
-     "rss_category": "Startup",
-     "category": "Startup",
-     "description": "Comments",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "My first hardware project in Shenzhen",
-     "link": "https://livingmechanisms.com/blog/piaf-in-shenzhen",
-     "published": "2026-12-18T11:26:32+08:00",
-     "source": "Hacker News",
-     "language": "en",
-     "rss_category": "Startup",
-     "category": "Startup",
-     "description": "Comments",
-     "backfill": false,
-     "metrics": null
-    },
-    {
      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
      "published": "2026-12-18T09:02:00+08:00",
@@ -3360,18 +3360,6 @@
      "rss_category": "Startup",
      "category": "Startup",
      "description": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-     "backfill": true,
-     "metrics": null
-    },
-    {
-     "title": "Gmail \"Send as\" for third-party accounts is staying",
-     "link": "https://support.google.com/mail/answer/17101213?hl=en",
-     "published": "2026-12-17T14:42:36+08:00",
-     "source": "Hacker News",
-     "language": "en",
-     "rss_category": "Startup",
-     "category": "Startup",
-     "description": "Comments",
      "backfill": true,
      "metrics": null
     },
@@ -3412,6 +3400,18 @@
      "metrics": null
     },
     {
+     "title": "Faster Monte Carlo with Rust's Algebraic Floats",
+     "link": "https://manualmeida.dev/articles/faster-monte-carlo-rust-algebraic",
+     "published": "2026-12-16T23:02:11+08:00",
+     "source": "Hacker News",
+     "language": "en",
+     "rss_category": "Startup",
+     "category": "Startup",
+     "description": "Comments",
+     "backfill": true,
+     "metrics": null
+    },
+    {
      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
      "link": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew",
      "published": "2026-12-16T14:45:18+08:00",
@@ -3437,6 +3437,30 @@
     }
    ],
    "Tech News": [
+    {
+     "title": "Not BMW Or Honda: This Car Brand Gets Consumer Reports' Top Road-Test Score In 2026",
+     "link": "https://www.slashgear.com/2348425/car-brand-best-road-test-score-consumer-reports",
+     "published": "2026-12-19T05:45:00+08:00",
+     "source": "SlashGear",
+     "language": "en",
+     "rss_category": "Tech News",
+     "category": "Tech News",
+     "description": "Automakers like BMW and Honda consistently rank high among Consumer Reports' road-test scores, but this time a small, new EV manufacturer came out on top.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "12 Tools And Gadgets You'll Want For Winter Hiking",
+     "link": "https://www.slashgear.com/2344751/winter-camping-tool-gadget-buying-guide",
+     "published": "2026-12-19T05:30:00+08:00",
+     "source": "SlashGear",
+     "language": "en",
+     "rss_category": "Tech News",
+     "category": "Tech News",
+     "description": "Getting caught out after dark on an icy trail is a rite of passage nobody actually wants. Pack the right gear, and you'll mostly just laugh about it later.",
+     "backfill": false,
+     "metrics": null
+    },
     {
      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
@@ -3834,18 +3858,6 @@
      "metrics": null
     },
     {
-     "title": "How Full Should You Keep Your DEF Tank In Winter?",
-     "link": "https://www.slashgear.com/2343274/should-you-keep-def-tank-full-winter",
-     "published": "2026-12-18T06:45:00+08:00",
-     "source": "SlashGear",
-     "language": "en",
-     "rss_category": "Tech News",
-     "category": "Tech News",
-     "description": "Because diesel exhaust fluid expands in freezing temperatures, it's important to know how much room to leave in a DEF tank during winter months.",
-     "backfill": false,
-     "metrics": null
-    },
-    {
      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
      "published": "2026-12-18T06:16:36+08:00",
@@ -3854,18 +3866,6 @@
      "rss_category": "Tech News",
      "category": "Tech News",
      "description": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "4 Toyota Cars Likely To Outlast A Camry, Per iSeeCars",
-     "link": "https://www.slashgear.com/2343250/toyota-cars-likely-to-outlast-camry-iseecars",
-     "published": "2026-12-18T06:15:00+08:00",
-     "source": "SlashGear",
-     "language": "en",
-     "rss_category": "Tech News",
-     "category": "Tech News",
-     "description": "The Toyota Camry is a bastion of reliability in the world of cars, but according to this iSeeCars study, several other Toyotas might last you even longer.",
      "backfill": false,
      "metrics": null
     },
@@ -4004,6 +4004,18 @@
    ],
    "BBC Top Stories": [
     {
+     "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+     "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-19T05:45:15+08:00",
+     "source": "BBC News",
+     "language": "en",
+     "rss_category": "BBC Top Stories",
+     "category": "BBC Top Stories",
+     "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
      "title": "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
      "link": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-19T05:12:38+08:00",
@@ -4072,18 +4084,6 @@
      "rss_category": "BBC Top Stories",
      "category": "BBC Top Stories",
      "description": "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-     "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-19T02:22:59+08:00",
-     "source": "BBC News",
-     "language": "en",
-     "rss_category": "BBC Top Stories",
-     "category": "BBC Top Stories",
-     "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
      "backfill": false,
      "metrics": null
     },
@@ -5184,6 +5184,18 @@
   "ja_news": {
    "頭條": [
     {
+     "title": "新たな国連トップ、年内の選出断念か 「代行」調整する異常事態",
+     "link": "http://www.asahi.com/articles/ASVDL71RPVDLUHBI004M.html",
+     "published": "2026-12-19T05:34:42+08:00",
+     "source": "朝日新聞",
+     "language": "ja",
+     "rss_category": "頭條",
+     "category": "頭條",
+     "description": "",
+     "backfill": false,
+     "metrics": null
+    },
+    {
      "title": "「子の気持ちがわからない」「民間で過ごした方が…」首長たちの本音",
      "link": "http://www.asahi.com/articles/ASVDK2TBBVDKOXIE04MM.html",
      "published": "2026-12-19T05:00:00+08:00",
@@ -5892,18 +5904,6 @@
      "metrics": null
     },
     {
-     "title": "金正日総書記死去から15年、北朝鮮で追悼式典 金正恩氏らが参加",
-     "link": "http://www.asahi.com/articles/ASVDL04XQVDLUHBI00CM.html",
-     "published": "2026-12-18T09:00:34+08:00",
-     "source": "朝日新聞",
-     "language": "ja",
-     "rss_category": "頭條",
-     "category": "頭條",
-     "description": "",
-     "backfill": false,
-     "metrics": null
-    },
-    {
      "title": "FIFA理事会から帰国の田嶋氏 会長選撤退の声に「最後まで行く」",
      "link": "http://www.asahi.com/articles/ASVDK33LRVDKUTQP01LM.html",
      "published": "2026-12-17T17:44:24+08:00",
@@ -5945,6 +5945,18 @@
      "title": "トランプ氏、ウォーシュFRBに「失望」 議長と再び対立か?",
      "link": "https://www.asahi.com/articles/ASVDL0GH1VDLUHBI00FM.html",
      "published": "2026-12-18T10:12:12+08:00",
+     "source": "朝日新聞",
+     "language": "ja",
+     "rss_category": "國際",
+     "category": "國際",
+     "description": "",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "金正日総書記死去から15年、北朝鮮で追悼式典 金正恩氏らが参加",
+     "link": "https://www.asahi.com/articles/ASVDL04XQVDLUHBI00CM.html",
+     "published": "2026-12-18T09:00:34+08:00",
      "source": "朝日新聞",
      "language": "ja",
      "rss_category": "國際",
@@ -5998,7 +6010,7 @@
      "rss_category": "國際",
      "category": "國際",
      "description": "",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -6269,30 +6281,6 @@
      "title": "国連トップが最後の会見 紛争、AI…「これほどの悪化、想定せず」",
      "link": "https://www.asahi.com/articles/ASVDJ6W7QVDJUHBI03KM.html",
      "published": "2026-12-17T06:00:00+08:00",
-     "source": "朝日新聞",
-     "language": "ja",
-     "rss_category": "國際",
-     "category": "國際",
-     "description": "",
-     "backfill": true,
-     "metrics": null
-    },
-    {
-     "title": "イスラエル軍の砲撃が国連PKO施設着弾、4人死亡 「誤り」と説明",
-     "link": "https://www.asahi.com/articles/ASVDJ6Q8LVDJUHBI03NM.html",
-     "published": "2026-12-17T05:00:00+08:00",
-     "source": "朝日新聞",
-     "language": "ja",
-     "rss_category": "國際",
-     "category": "國際",
-     "description": "",
-     "backfill": true,
-     "metrics": null
-    },
-    {
-     "title": "エヌビディア経営陣に認識問う召喚状、NY司法長官 米メディア報道",
-     "link": "https://www.asahi.com/articles/ASVDJ6SMGVDJUHBI03PM.html",
-     "published": "2026-12-17T04:56:08+08:00",
      "source": "朝日新聞",
      "language": "ja",
      "rss_category": "國際",
@@ -7480,6 +7468,30 @@
   "tech_blogs": {
    "Tech Blogs": [
     {
+     "title": "Ben Sandofsky’s iPhone 18 Pro Camera Review: The Everywhere Camera",
+     "link": "https://www.lux.camera/iphone-18-pro-review",
+     "published": "2026-12-19T06:02:06+08:00",
+     "source": "Daring Fireball",
+     "language": "en",
+     "rss_category": "Tech Blogs",
+     "category": "Tech Blogs",
+     "description": "After two love letters to the very fine Duo camera system, including Ben Sandofsky’s, here’s his follow-up review for the iPhones 18 Pro: The iPhone 18 Pro is the first iPhone that strives to be a Camera. Up to now, it was more about results than process. You press a button, it captures a memory. Contrast this with the 18 Pro’s two tentpole camera features: a variable aperture, and Pro Controls built right into Apple’s camera app. Is it a “real” camera now? There are three certainties in life:...",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+     "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals",
+     "published": "2026-12-19T05:31:00+08:00",
+     "source": "Simon Willison",
+     "language": "en",
+     "rss_category": "Tech Blogs",
+     "category": "Tech Blogs",
+     "description": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form t kick off those imports. You can try them out directly in Datasette Lite in your browser. Tags: open-data, youtube, datasette,...",
+     "backfill": false,
+     "metrics": null
+    },
+    {
      "title": "Ben Sandofsky’s iPhone Duo Camera Review",
      "link": "https://www.lux.camera/iphone-duo-camera-review",
      "published": "2026-12-19T04:22:53+08:00",
@@ -7862,18 +7874,6 @@
      "description": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
      "backfill": true,
      "metrics": null
-    },
-    {
-     "title": "Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026)",
-     "link": "https://pluralistic.net/2026/12/15/hoa",
-     "published": "2026-12-16T05:31:16+08:00",
-     "source": "Cory Doctorow",
-     "language": "en",
-     "rss_category": "Tech Blogs",
-     "category": "Tech Blogs",
-     "description": "Today's links Fixing the world without being a buzzkill: If I can't dance… Hey look at this: Delights to delectate. Object permanence: \"Geek syndrome\"; Sarkozy is a pirate; Get your SOPA on; Everybody hates SOPA: Universal uses copyfraud to censor copyfraud accusations; Spider Robinson reads \"Chronic Offender\"; NC GOP stages administrative coup; Schneier's Trump survival plan; Creative Computing; California will launch its own satellite. Upcoming appearances: San Francisco, Alameda, Santa...",
-     "backfill": true,
-     "metrics": null
     }
    ]
   },
@@ -7890,8 +7890,8 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 7,
-      "push_label": "7",
+      "push": 8,
+      "push_label": "8",
       "author": "psychohero",
       "board": "Gossiping",
       "origin": "ptt_list",
@@ -7937,6 +7937,63 @@
      }
     },
     {
+     "title": "Re: [爆卦] 國防大學學生爆料 那兩位學生被記過",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797629039.A.892.html",
+     "published": "2026-12-19T20:00:00+08:00",
+     "source": "PTT 八卦板",
+     "language": "zh",
+     "rss_category": "八卦板",
+     "category": "頭條新聞",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 4,
+      "push_label": "4",
+      "author": "rtoday",
+      "board": "Gossiping",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
+     "title": "[問卦] 動物三餐吃水果 不會糖尿病嗎？",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797627938.A.D22.html",
+     "published": "2026-12-19T20:00:00+08:00",
+     "source": "PTT 八卦板",
+     "language": "zh",
+     "rss_category": "八卦板",
+     "category": "頭條新聞",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 3,
+      "push_label": "3",
+      "author": "Dinenger",
+      "board": "Gossiping",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
+     "title": "[問卦] 為什麼公主會對駙馬這麼癡迷",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797629534.A.673.html",
+     "published": "2026-12-19T20:00:00+08:00",
+     "source": "PTT 八卦板",
+     "language": "zh",
+     "rss_category": "八卦板",
+     "category": "頭條新聞",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 3,
+      "push_label": "3",
+      "author": "e741000",
+      "board": "Gossiping",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
      "title": "Re: [問卦] 會不會哪天突然被天網攻佔",
      "link": "https://www.ptt.cc/bbs/Gossiping/M.1797622982.A.AE0.html",
      "published": "2026-12-19T20:00:00+08:00",
@@ -7950,6 +8007,25 @@
       "push": 2,
       "push_label": "2",
       "author": "HuangJC",
+      "board": "Gossiping",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
+     "title": "Re: [爆卦] 國防大學學生爆料 那兩位學生被記過嚴懲",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797630746.A.B50.html",
+     "published": "2026-12-19T20:00:00+08:00",
+     "source": "PTT 八卦板",
+     "language": "zh",
+     "rss_category": "八卦板",
+     "category": "頭條新聞",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 2,
+      "push_label": "2",
+      "author": "euson11",
       "board": "Gossiping",
       "origin": "ptt_list",
       "date_precision": "day"
@@ -7994,27 +8070,27 @@
      }
     },
     {
-     "title": "[問卦] 動物三餐吃水果 不會糖尿病嗎？",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797627938.A.D22.html",
+     "title": "[爆卦] 有沒有日本首相在G20被川普衝康的八卦",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797627955.A.ABC.html",
      "published": "2026-12-19T20:00:00+08:00",
      "source": "PTT 八卦板",
      "language": "zh",
      "rss_category": "八卦板",
-     "category": "頭條新聞",
+     "category": "全球國際新聞",
      "description": "",
      "backfill": false,
      "metrics": {
       "push": 1,
       "push_label": "1",
-      "author": "Dinenger",
+      "author": "plauge",
       "board": "Gossiping",
       "origin": "ptt_list",
       "date_precision": "day"
      }
     },
     {
-     "title": "Re: [爆卦] 國防大學學生爆料 那兩位學生被記過",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797629039.A.892.html",
+     "title": "[問卦] AI什麼時候可以取代剪頭髮的",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797631551.A.732.html",
      "published": "2026-12-19T20:00:00+08:00",
      "source": "PTT 八卦板",
      "language": "zh",
@@ -8025,7 +8101,7 @@
      "metrics": {
       "push": 1,
       "push_label": "1",
-      "author": "rtoday",
+      "author": "hmenri",
       "board": "Gossiping",
       "origin": "ptt_list",
       "date_precision": "day"
@@ -8070,19 +8146,19 @@
      }
     },
     {
-     "title": "[爆卦] 有沒有日本首相在G20被川普衝康的八卦",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797627955.A.ABC.html",
+     "title": "[問卦] 我們所處的世界真的是模擬的證據出現了?",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1797631570.A.5D7.html",
      "published": "2026-12-19T20:00:00+08:00",
      "source": "PTT 八卦板",
      "language": "zh",
      "rss_category": "八卦板",
-     "category": "全球國際新聞",
+     "category": "頭條新聞",
      "description": "",
      "backfill": false,
      "metrics": {
       "push": 0,
       "push_label": "0",
-      "author": "plauge",
+      "author": "dosiris",
       "board": "Gossiping",
       "origin": "ptt_list",
       "date_precision": "day"
@@ -8139,8 +8215,8 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 42,
-      "push_label": "42",
+      "push": 44,
+      "push_label": "44",
       "author": "a0808996",
       "board": "Stock",
       "origin": "ptt_list",
@@ -8158,8 +8234,8 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 29,
-      "push_label": "29",
+      "push": 30,
+      "push_label": "30",
       "author": "zjeff1",
       "board": "Stock",
       "origin": "ptt_list",
@@ -8177,8 +8253,8 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 23,
-      "push_label": "23",
+      "push": 24,
+      "push_label": "24",
       "author": "Dalapa",
       "board": "Stock",
       "origin": "ptt_list",
@@ -8215,8 +8291,8 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 22,
-      "push_label": "22",
+      "push": 21,
+      "push_label": "21",
       "author": "a0808996",
       "board": "Stock",
       "origin": "ptt_list",
