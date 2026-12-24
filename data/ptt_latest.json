@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "collected_at": "2026-12-24T07:30:05+08:00",
+  "collected_at": "2026-12-25T07:30:04+08:00",
   "collector": "tools/collect_ptt.py (direct HTTP)",
   "requested_boards": [
     "Gossiping",
@@ -14,19 +14,19 @@
       "board": "Gossiping",
       "name": "八卦板",
       "status": "ok",
-      "count": 15
+      "count": 19
     },
     {
       "board": "Stock",
       "name": "股票板",
       "status": "ok",
-      "count": 1
+      "count": 15
     },
     {
       "board": "Tech_Job",
       "name": "科技業板",
       "status": "ok",
-      "count": 10
+      "count": 12
     },
     {
       "board": "Soft_Job",
@@ -38,217 +38,451 @@
       "board": "PC_Shopping",
       "name": "電蝦板",
       "status": "ok",
-      "count": 13
+      "count": 7
     }
   ],
   "posts": [
     {
       "board": "Gossiping",
       "board_name": "八卦板",
-      "title": "[問卦] 國外警車鳴笛時 不讓警車會怎麼樣嗎",
-      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798060743.A.E62.html",
-      "published": "2026-12-24T12:00:00+08:00",
-      "author": "grant790110",
-      "push": 7,
-      "push_label": "7",
+      "title": "[問卦] 超扯！國二往機場車潮真洶湧",
+      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798149813.A.B01.html",
+      "published": "2026-12-25T12:00:00+08:00",
+      "author": "ansfan",
+      "push": 5,
+      "push_label": "5",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Gossiping",
       "board_name": "八卦板",
-      "title": "[問卦] 真人版林克 薩爾達是白人，加儂是黑人？",
-      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798062266.A.FA9.html",
-      "published": "2026-12-24T12:00:00+08:00",
-      "author": "L1ON",
-      "push": 7,
-      "push_label": "7",
+      "title": "Re: [問卦] 麥當勞為什麼會恢復送餐到桌",
+      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798150963.A.E4B.html",
+      "published": "2026-12-25T12:00:00+08:00",
+      "author": "gyGirl",
+      "push": 0,
+      "push_label": "0",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Gossiping",
       "board_name": "八卦板",
-      "title": "[問卦] starlights還有免疫力,大陸人開始沒免疫?",
-      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798063858.A.52A.html",
-      "published": "2026-12-24T12:00:00+08:00",
-      "author": "starlights",
+      "title": "Re: [問卦] 沒人發現宇宙外面的外面的外面 無法想像",
+      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798150984.A.856.html",
+      "published": "2026-12-25T12:00:00+08:00",
+      "author": "q123212",
+      "push": 1,
+      "push_label": "1",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Gossiping",
+      "board_name": "八卦板",
+      "title": "[問卦] 怎麼休息才算真的休息？",
+      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798151069.A.396.html",
+      "published": "2026-12-25T12:00:00+08:00",
+      "author": "adf926",
+      "push": 5,
+      "push_label": "5",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Gossiping",
+      "board_name": "八卦板",
+      "title": "[問卦] 欸不是 古早文怎麼消失那麼快",
+      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798151302.A.DD1.html",
+      "published": "2026-12-25T12:00:00+08:00",
+      "author": "mike110100",
+      "push": 0,
+      "push_label": "0",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Gossiping",
+      "board_name": "八卦板",
+      "title": "[問卦] 早餐如果食水煮蛋，可說是經濟實惠？",
+      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798151691.A.D05.html",
+      "published": "2026-12-25T12:00:00+08:00",
+      "author": "words2012",
+      "push": 6,
+      "push_label": "6",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Gossiping",
+      "board_name": "八卦板",
+      "title": "[問卦] 有沒有騎機車正常騎卻被閃大燈喇叭",
+      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798151861.A.D68.html",
+      "published": "2026-12-25T12:00:00+08:00",
+      "author": "TonyTang",
+      "push": 5,
+      "push_label": "5",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Gossiping",
+      "board_name": "八卦板",
+      "title": "Re: [問卦] 麥當勞為什麼會恢復送餐到桌",
+      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798152164.A.47A.html",
+      "published": "2026-12-25T12:00:00+08:00",
+      "author": "shrines",
+      "push": 1,
+      "push_label": "1",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Gossiping",
+      "board_name": "八卦板",
+      "title": "[問卦] 幹 散蛋一斤65？",
+      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798152703.A.9C8.html",
+      "published": "2026-12-25T12:00:00+08:00",
+      "author": "ncc5566",
       "push": 2,
       "push_label": "2",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Gossiping",
       "board_name": "八卦板",
-      "title": "[新聞] 台南移工宿舍火警 三死六傷 疑微電車充電",
-      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798064059.A.CAE.html",
-      "published": "2026-12-24T12:00:00+08:00",
-      "author": "s110269",
-      "push": 8,
-      "push_label": "8",
+      "title": "[問卦] 收到聖誕禮物了沒？",
+      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798153075.A.A11.html",
+      "published": "2026-12-25T12:00:00+08:00",
+      "author": "HTC92",
+      "push": 0,
+      "push_label": "0",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Gossiping",
       "board_name": "八卦板",
-      "title": "[問卦] 為什麼要請移工？",
-      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798064259.A.F7E.html",
-      "published": "2026-12-24T12:00:00+08:00",
-      "author": "thank7595",
-      "push": 3,
-      "push_label": "3",
+      "title": "[新聞] 鄭麗文：不希望國民黨為奪權不擇手段",
+      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798153402.A.897.html",
+      "published": "2026-12-25T12:00:00+08:00",
+      "author": "jal809",
+      "push": 0,
+      "push_label": "0",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Gossiping",
       "board_name": "八卦板",
-      "title": "[新聞] 同居男友大便用蓮蓬頭洗屁股 女友氣炸飆罵：我拿它漱口 一票",
-      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798064962.A.1B6.html",
-      "published": "2026-12-24T12:00:00+08:00",
+      "title": "[問卦] Judy怎會一直強調自己的餐廳好吃？",
+      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798153982.A.E32.html",
+      "published": "2026-12-25T12:00:00+08:00",
+      "author": "geniustu",
+      "push": 1,
+      "push_label": "1",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Gossiping",
+      "board_name": "八卦板",
+      "title": "[問卦] 騎車被警察闖紅燈撞死是不是比殺警嚴重",
+      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798154041.A.735.html",
+      "published": "2026-12-25T12:00:00+08:00",
+      "author": "seanliengodp",
+      "push": 0,
+      "push_label": "0",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Gossiping",
+      "board_name": "八卦板",
+      "title": "[問卦] 做披薩的可以保養很多女主播嗎",
+      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798154197.A.E2B.html",
+      "published": "2026-12-25T12:00:00+08:00",
+      "author": "Eric00132",
+      "push": 1,
+      "push_label": "1",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Gossiping",
+      "board_name": "八卦板",
+      "title": "[問卦] 中國被川普打臉 習近平對美國繼續軟弱？",
+      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798154302.A.5CC.html",
+      "published": "2026-12-25T12:00:00+08:00",
+      "author": "taiwannext",
+      "push": 1,
+      "push_label": "1",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Gossiping",
+      "board_name": "八卦板",
+      "title": "[新聞] iPhone16充電自燃獲升級！蘋果賠償18Pro",
+      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798154373.A.479.html",
+      "published": "2026-12-25T12:00:00+08:00",
+      "author": "ohfly",
+      "push": 0,
+      "push_label": "0",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Gossiping",
+      "board_name": "八卦板",
+      "title": "[問卦] 是警車被撞還是機車被撞",
+      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798154410.A.54F.html",
+      "published": "2026-12-25T12:00:00+08:00",
+      "author": "CTC0115",
+      "push": 1,
+      "push_label": "1",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Gossiping",
+      "board_name": "八卦板",
+      "title": "[新聞] 【獨家】台鋼勸進沈伯洋接中職會長　看準「洋流」壯大棒運",
+      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798154480.A.9FF.html",
+      "published": "2026-12-25T12:00:00+08:00",
       "author": "betweenus020",
-      "push": 10,
-      "push_label": "10",
+      "push": 1,
+      "push_label": "1",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Gossiping",
       "board_name": "八卦板",
-      "title": "Re: [問卦] 台股夜盤大漲 是發生什麼大事？",
-      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798065421.A.819.html",
-      "published": "2026-12-24T12:00:00+08:00",
-      "author": "yokann",
-      "push": 9,
-      "push_label": "9",
-      "date_precision": "day",
-      "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
-    },
-    {
-      "board": "Gossiping",
-      "board_name": "八卦板",
-      "title": "[新聞] 白沙屯媽祖25日南下屏東！連假遶境撞聖",
-      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798065490.A.F4A.html",
-      "published": "2026-12-24T12:00:00+08:00",
-      "author": "jal0309",
-      "push": 4,
-      "push_label": "4",
-      "date_precision": "day",
-      "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
-    },
-    {
-      "board": "Gossiping",
-      "board_name": "八卦板",
-      "title": "Re: [問卦] 機車不要再騎了吧 完全沒有安全性",
-      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798066162.A.AED.html",
-      "published": "2026-12-24T12:00:00+08:00",
-      "author": "yokann",
-      "push": 2,
-      "push_label": "2",
-      "date_precision": "day",
-      "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
-    },
-    {
-      "board": "Gossiping",
-      "board_name": "八卦板",
-      "title": "Re: [新聞] 惡搞火鍋店老爸賠500萬? 實際金額是45萬",
-      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798066371.A.611.html",
-      "published": "2026-12-24T12:00:00+08:00",
-      "author": "laptic",
-      "push": 2,
-      "push_label": "2",
-      "date_precision": "day",
-      "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
-    },
-    {
-      "board": "Gossiping",
-      "board_name": "八卦板",
-      "title": "Re: [問卦] 台股夜盤大漲 是發生什麼大事？",
-      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798066538.A.92D.html",
-      "published": "2026-12-24T12:00:00+08:00",
-      "author": "icehorng",
+      "title": "Re: [新聞] 陳世軒殺出爭新北副議長　國民黨團堅持",
+      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798154784.A.491.html",
+      "published": "2026-12-25T12:00:00+08:00",
+      "author": "greenseason",
       "push": 0,
       "push_label": "0",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
-    },
-    {
-      "board": "Gossiping",
-      "board_name": "八卦板",
-      "title": "[問卦] 為什麼中國不用稀土報復美國晶片限制？",
-      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798067155.A.FCD.html",
-      "published": "2026-12-24T12:00:00+08:00",
-      "author": "brokenback3",
-      "push": 7,
-      "push_label": "7",
-      "date_precision": "day",
-      "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
-    },
-    {
-      "board": "Gossiping",
-      "board_name": "八卦板",
-      "title": "[問卦] 2000元流動性怎麼這麼差",
-      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798067370.A.14A.html",
-      "published": "2026-12-24T12:00:00+08:00",
-      "author": "jej",
-      "push": 11,
-      "push_label": "11",
-      "date_precision": "day",
-      "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
-    },
-    {
-      "board": "Gossiping",
-      "board_name": "八卦板",
-      "title": "[問卦] 美國賓州喝酒殺警察，被判處死刑",
-      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798068288.A.C08.html",
-      "published": "2026-12-24T12:00:00+08:00",
-      "author": "kogsww",
-      "push": 3,
-      "push_label": "3",
-      "date_precision": "day",
-      "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
-    },
-    {
-      "board": "Gossiping",
-      "board_name": "八卦板",
-      "title": "Re: [問卦] 人活著是有什麼意義嗎？",
-      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798068444.A.1D5.html",
-      "published": "2026-12-24T12:00:00+08:00",
-      "author": "pizzafan",
-      "push": 0,
-      "push_label": "0",
-      "date_precision": "day",
-      "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Stock",
       "board_name": "股票板",
-      "title": "[請益] 國安基金還在點火GG，是不是要多點火ETF",
-      "link": "https://www.ptt.cc/bbs/Stock/M.1798065841.A.F65.html",
+      "title": "[新聞] 二手輝達AI晶片供過於求 衛報揭融資隱憂",
+      "link": "https://www.ptt.cc/bbs/Stock/M.1798113464.A.348.html",
       "published": "2026-12-24T12:00:00+08:00",
-      "author": "uilmas1",
+      "author": "a0808996",
+      "push": 37,
+      "push_label": "37",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Stock",
+      "board_name": "股票板",
+      "title": "Re: [新聞] 記憶體搶到2033年！三星、SK海力士長約延",
+      "link": "https://www.ptt.cc/bbs/Stock/M.1798116775.A.8A7.html",
+      "published": "2026-12-24T12:00:00+08:00",
+      "author": "googstar",
+      "push": 7,
+      "push_label": "7",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Stock",
+      "board_name": "股票板",
+      "title": "[情報] 5863 瑞興銀 開戶平台及網路銀行服務疑似",
+      "link": "https://www.ptt.cc/bbs/Stock/M.1798117427.A.1A0.html",
+      "published": "2026-12-24T12:00:00+08:00",
+      "author": "wu73",
       "push": 11,
       "push_label": "11",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Stock",
+      "board_name": "股票板",
+      "title": "[情報] 115年12月24日信用交易統計",
+      "link": "https://www.ptt.cc/bbs/Stock/M.1798118956.A.40B.html",
+      "published": "2026-12-24T12:00:00+08:00",
+      "author": "steward135",
+      "push": 55,
+      "push_label": "55",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Stock",
+      "board_name": "股票板",
+      "title": "[情報] 2645長榮航太 線上學習系統發生資安事件",
+      "link": "https://www.ptt.cc/bbs/Stock/M.1798120306.A.CEF.html",
+      "published": "2026-12-24T12:00:00+08:00",
+      "author": "addy7533967",
+      "push": 12,
+      "push_label": "12",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Stock",
+      "board_name": "股票板",
+      "title": "Re: [新聞] 星鏈限速惹禍！美民主黨提案凍資金",
+      "link": "https://www.ptt.cc/bbs/Stock/M.1798123059.A.56B.html",
+      "published": "2026-12-24T12:00:00+08:00",
+      "author": "NovaShin",
+      "push": 34,
+      "push_label": "34",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Stock",
+      "board_name": "股票板",
+      "title": "[情報] 主動ETF/外資共同買賣超排行 (12/24)",
+      "link": "https://www.ptt.cc/bbs/Stock/M.1798124270.A.548.html",
+      "published": "2026-12-24T12:00:00+08:00",
+      "author": "terransis",
+      "push": 0,
+      "push_label": "0",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Stock",
+      "board_name": "股票板",
+      "title": "Re: [新聞] 星鏈限速惹禍！美民主黨提案凍資金",
+      "link": "https://www.ptt.cc/bbs/Stock/M.1798124684.A.E82.html",
+      "published": "2026-12-24T12:00:00+08:00",
+      "author": "yam193431",
+      "push": 5,
+      "push_label": "5",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Stock",
+      "board_name": "股票板",
+      "title": "Re: [情報] 市場高估通膨風險 1/13前低點都是買點",
+      "link": "https://www.ptt.cc/bbs/Stock/M.1798125062.A.EC6.html",
+      "published": "2026-12-24T12:00:00+08:00",
+      "author": "jchuanghome",
+      "push": 0,
+      "push_label": "0",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Stock",
+      "board_name": "股票板",
+      "title": "[新聞] 黃仁勳台上拚酒！PwC美國執行長被爆「喝",
+      "link": "https://www.ptt.cc/bbs/Stock/M.1798125903.A.9B0.html",
+      "published": "2026-12-24T12:00:00+08:00",
+      "author": "slutgirl104",
+      "push": 47,
+      "push_label": "47",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Stock",
+      "board_name": "股票板",
+      "title": "[新聞] 平安夜反彈700點全是假象？陳嘉偉急補一",
+      "link": "https://www.ptt.cc/bbs/Stock/M.1798129034.A.032.html",
+      "published": "2026-12-25T12:00:00+08:00",
+      "author": "diefishfish",
+      "push": 12,
+      "push_label": "12",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Stock",
+      "board_name": "股票板",
+      "title": "[新聞] 震盪劇烈2026！莫德納飆漲745％ 輝達急崩",
+      "link": "https://www.ptt.cc/bbs/Stock/M.1798135476.A.7E1.html",
+      "published": "2026-12-25T12:00:00+08:00",
+      "author": "Marle",
+      "push": 7,
+      "push_label": "7",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Stock",
+      "board_name": "股票板",
+      "title": "[新聞] 美國國會鐵了心嚴管晶片技術 擬納台灣組",
+      "link": "https://www.ptt.cc/bbs/Stock/M.1798137942.A.FB3.html",
+      "published": "2026-12-25T12:00:00+08:00",
+      "author": "a0808996",
+      "push": 16,
+      "push_label": "16",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Stock",
+      "board_name": "股票板",
+      "title": "[新聞] 川普：很快會簽署晶片出口管制法案",
+      "link": "https://www.ptt.cc/bbs/Stock/M.1798141084.A.1EB.html",
+      "published": "2026-12-25T12:00:00+08:00",
+      "author": "a0808996",
+      "push": 58,
+      "push_label": "58",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Stock",
+      "board_name": "股票板",
+      "title": "[請益] 會建議退休長輩用高股息ETF取代定存嗎？",
+      "link": "https://www.ptt.cc/bbs/Stock/M.1798154492.A.2F2.html",
+      "published": "2026-12-25T12:00:00+08:00",
+      "author": "sadness0830",
+      "push": 3,
+      "push_label": "3",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Tech_Job",
@@ -261,7 +495,7 @@
       "push_label": "0",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Tech_Job",
@@ -274,7 +508,7 @@
       "push_label": "0",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Tech_Job",
@@ -287,7 +521,7 @@
       "push_label": "5",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Tech_Job",
@@ -296,11 +530,11 @@
       "link": "https://www.ptt.cc/bbs/Tech_Job/M.1797776900.A.D71.html",
       "published": "2026-12-20T12:00:00+08:00",
       "author": "a19881130",
-      "push": 9,
-      "push_label": "9",
+      "push": 11,
+      "push_label": "11",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Tech_Job",
@@ -313,7 +547,7 @@
       "push_label": "19",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Tech_Job",
@@ -322,11 +556,11 @@
       "link": "https://www.ptt.cc/bbs/Tech_Job/M.1797787684.A.03F.html",
       "published": "2026-12-21T12:00:00+08:00",
       "author": "u1010843",
-      "push": 6,
-      "push_label": "6",
+      "push": 7,
+      "push_label": "7",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Tech_Job",
@@ -335,11 +569,11 @@
       "link": "https://www.ptt.cc/bbs/Tech_Job/M.1797853490.A.AB7.html",
       "published": "2026-12-21T12:00:00+08:00",
       "author": "ming1988",
-      "push": 8,
-      "push_label": "8",
+      "push": 9,
+      "push_label": "9",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Tech_Job",
@@ -348,11 +582,11 @@
       "link": "https://www.ptt.cc/bbs/Tech_Job/M.1797982489.A.143.html",
       "published": "2026-12-23T12:00:00+08:00",
       "author": "claymath",
-      "push": 6,
-      "push_label": "6",
+      "push": 7,
+      "push_label": "7",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Tech_Job",
@@ -361,11 +595,11 @@
       "link": "https://www.ptt.cc/bbs/Tech_Job/M.1798030003.A.210.html",
       "published": "2026-12-23T12:00:00+08:00",
       "author": "fcsh",
-      "push": 6,
-      "push_label": "6",
+      "push": 12,
+      "push_label": "12",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Tech_Job",
@@ -378,7 +612,33 @@
       "push_label": "0",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Tech_Job",
+      "board_name": "科技業板",
+      "title": "[問卷] 填問卷抽Switch2！",
+      "link": "https://www.ptt.cc/bbs/Tech_Job/M.1798094325.A.BE6.html",
+      "published": "2026-12-24T12:00:00+08:00",
+      "author": "hsin02250401",
+      "push": 0,
+      "push_label": "0",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "Tech_Job",
+      "board_name": "科技業板",
+      "title": "[新聞] 報告：甲骨文公司部分高管希望將員工人數",
+      "link": "https://www.ptt.cc/bbs/Tech_Job/M.1798099222.A.4C2.html",
+      "published": "2026-12-24T12:00:00+08:00",
+      "author": "baddaddy",
+      "push": 7,
+      "push_label": "7",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Soft_Job",
@@ -391,7 +651,7 @@
       "push_label": "44",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Soft_Job",
@@ -404,7 +664,7 @@
       "push_label": "5",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Soft_Job",
@@ -417,7 +677,7 @@
       "push_label": "35",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Soft_Job",
@@ -430,7 +690,7 @@
       "push_label": "3",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Soft_Job",
@@ -443,7 +703,7 @@
       "push_label": "4",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Soft_Job",
@@ -456,7 +716,7 @@
       "push_label": "1",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Soft_Job",
@@ -469,7 +729,7 @@
       "push_label": "0",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Soft_Job",
@@ -478,11 +738,11 @@
       "link": "https://www.ptt.cc/bbs/Soft_Job/M.1796987050.A.14C.html",
       "published": "2026-12-11T12:00:00+08:00",
       "author": "ll6a",
-      "push": 13,
-      "push_label": "13",
+      "push": 14,
+      "push_label": "14",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Soft_Job",
@@ -495,7 +755,7 @@
       "push_label": "18",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Soft_Job",
@@ -508,7 +768,7 @@
       "push_label": "3",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Soft_Job",
@@ -517,11 +777,11 @@
       "link": "https://www.ptt.cc/bbs/Soft_Job/M.1797694676.A.53D.html",
       "published": "2026-12-19T12:00:00+08:00",
       "author": "accessdenied",
-      "push": 11,
-      "push_label": "11",
+      "push": 12,
+      "push_label": "12",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Soft_Job",
@@ -530,11 +790,11 @@
       "link": "https://www.ptt.cc/bbs/Soft_Job/M.1797728332.A.39D.html",
       "published": "2026-12-20T12:00:00+08:00",
       "author": "hidog",
-      "push": 10,
-      "push_label": "10",
+      "push": 11,
+      "push_label": "11",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Soft_Job",
@@ -547,7 +807,7 @@
       "push_label": "2",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Soft_Job",
@@ -560,7 +820,7 @@
       "push_label": "1",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Soft_Job",
@@ -573,7 +833,7 @@
       "push_label": "6",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "Soft_Job",
@@ -586,176 +846,98 @@
       "push_label": "21",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "PC_Shopping",
       "board_name": "電蝦板",
-      "title": "[開箱] XPG CORE REACTOR III 1000W金牌全模電源",
-      "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1797861646.A.5A1.html",
-      "published": "2026-12-21T12:00:00+08:00",
-      "author": "wolflsi",
-      "push": 6,
-      "push_label": "6",
+      "title": "[心得] 君主Century II掛了",
+      "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1798118066.A.A8D.html",
+      "published": "2026-12-24T12:00:00+08:00",
+      "author": "ZakuAmazing",
+      "push": 4,
+      "push_label": "4",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "PC_Shopping",
       "board_name": "電蝦板",
-      "title": "[請益] Intel 7 270k一定要用上水冷散熱？",
-      "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1797862659.A.A23.html",
-      "published": "2026-12-21T12:00:00+08:00",
-      "author": "xup654z",
-      "push": 28,
-      "push_label": "28",
-      "date_precision": "day",
-      "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
-    },
-    {
-      "board": "PC_Shopping",
-      "board_name": "電蝦板",
-      "title": "[菜單] 80K-100K遊戲機",
-      "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1797863556.A.6C4.html",
-      "published": "2026-12-21T12:00:00+08:00",
-      "author": "nachimu",
-      "push": 3,
-      "push_label": "3",
-      "date_precision": "day",
-      "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
-    },
-    {
-      "board": "PC_Shopping",
-      "board_name": "電蝦板",
-      "title": "[菜單] 23~30k長輩機",
-      "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1797871752.A.829.html",
-      "published": "2026-12-22T12:00:00+08:00",
-      "author": "mimi95742",
-      "push": 6,
-      "push_label": "6",
-      "date_precision": "day",
-      "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
-    },
-    {
-      "board": "PC_Shopping",
-      "board_name": "電蝦板",
-      "title": "[請益] 筆電空間不夠加裝硬碟",
-      "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1797915688.A.947.html",
-      "published": "2026-12-22T12:00:00+08:00",
-      "author": "iouma4947",
-      "push": 7,
-      "push_label": "7",
-      "date_precision": "day",
-      "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
-    },
-    {
-      "board": "PC_Shopping",
-      "board_name": "電蝦板",
-      "title": "[菜單] 30k內 輕度遊戲文書機(不含顯卡)",
-      "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1797916777.A.466.html",
-      "published": "2026-12-22T12:00:00+08:00",
-      "author": "lucuv",
+      "title": "Re: [菜單] 55K AI工作與遊戲機",
+      "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1798122780.A.D2E.html",
+      "published": "2026-12-24T12:00:00+08:00",
+      "author": "a1e",
       "push": 0,
       "push_label": "0",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
     },
     {
       "board": "PC_Shopping",
       "board_name": "電蝦板",
-      "title": "[請益] asus xg32ucg 的疑問",
-      "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1797924509.A.2B9.html",
-      "published": "2026-12-22T12:00:00+08:00",
-      "author": "daniem1314",
-      "push": 4,
-      "push_label": "4",
-      "date_precision": "day",
-      "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
-    },
-    {
-      "board": "PC_Shopping",
-      "board_name": "電蝦板",
-      "title": "[開箱] 誠意滿滿的千元級機殼，振華FLUX M-708",
-      "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1797924581.A.216.html",
-      "published": "2026-12-22T12:00:00+08:00",
-      "author": "vcchang",
-      "push": 22,
-      "push_label": "22",
-      "date_precision": "day",
-      "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
-    },
-    {
-      "board": "PC_Shopping",
-      "board_name": "電蝦板",
-      "title": "[菜單] 55K AI工作與遊戲機",
-      "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1797926075.A.BA8.html",
-      "published": "2026-12-22T12:00:00+08:00",
-      "author": "common7",
-      "push": 34,
-      "push_label": "34",
-      "date_precision": "day",
-      "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
-    },
-    {
-      "board": "PC_Shopping",
-      "board_name": "電蝦板",
-      "title": "[請益] BenQ 螢幕掛燈",
-      "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1797988038.A.D0D.html",
-      "published": "2026-12-23T12:00:00+08:00",
-      "author": "a85405",
-      "push": 32,
-      "push_label": "32",
-      "date_precision": "day",
-      "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
-    },
-    {
-      "board": "PC_Shopping",
-      "board_name": "電蝦板",
-      "title": "[菜單] 95k遊戲機",
-      "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1797997945.A.583.html",
-      "published": "2026-12-23T12:00:00+08:00",
-      "author": "tpps92210",
-      "push": 4,
-      "push_label": "4",
-      "date_precision": "day",
-      "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
-    },
-    {
-      "board": "PC_Shopping",
-      "board_name": "電蝦板",
-      "title": "[菜單] 50K 鳴潮、原神遊戲直播機",
-      "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1798007052.A.37A.html",
-      "published": "2026-12-23T12:00:00+08:00",
-      "author": "kwnbsfi2ga",
-      "push": 4,
-      "push_label": "4",
-      "date_precision": "day",
-      "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
-    },
-    {
-      "board": "PC_Shopping",
-      "board_name": "電蝦板",
-      "title": "[菜單] 66K輕度剪輯修圖遊戲機",
-      "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1798012627.A.EBF.html",
-      "published": "2026-12-23T12:00:00+08:00",
-      "author": "elvisTO",
+      "title": "[閒聊] 幻視乘以四，四條膽大黨記憶體輕開箱",
+      "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1798123127.A.099.html",
+      "published": "2026-12-24T12:00:00+08:00",
+      "author": "hix020421680",
       "push": 1,
       "push_label": "1",
       "date_precision": "day",
       "summary": "",
-      "collected_at": "2026-12-24T07:30:05+08:00"
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "PC_Shopping",
+      "board_name": "電蝦板",
+      "title": "Re: [開箱] 經典空冷機殼歸來 FD Torrent 2",
+      "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1798125485.A.287.html",
+      "published": "2026-12-24T12:00:00+08:00",
+      "author": "RGZ91B",
+      "push": 2,
+      "push_label": "2",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "PC_Shopping",
+      "board_name": "電蝦板",
+      "title": "[新聞] 4K遊戲實測效能平手 高階處理器價差百美",
+      "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1798126039.A.2D1.html",
+      "published": "2026-12-24T12:00:00+08:00",
+      "author": "tanted",
+      "push": 10,
+      "push_label": "10",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "PC_Shopping",
+      "board_name": "電蝦板",
+      "title": "Re: [新聞] 4K遊戲實測效能平手 高階處理器價差百美",
+      "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1798130202.A.088.html",
+      "published": "2026-12-25T12:00:00+08:00",
+      "author": "kkcity59",
+      "push": 1,
+      "push_label": "1",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
+    },
+    {
+      "board": "PC_Shopping",
+      "board_name": "電蝦板",
+      "title": "[菜單] 35K左右舊系統升級照片RAW編輯用",
+      "link": "https://www.ptt.cc/bbs/PC_Shopping/M.1798133133.A.DA1.html",
+      "published": "2026-12-25T12:00:00+08:00",
+      "author": "fishopen77",
+      "push": 0,
+      "push_label": "0",
+      "date_precision": "day",
+      "summary": "",
+      "collected_at": "2026-12-25T07:30:04+08:00"
     }
   ]
 }
