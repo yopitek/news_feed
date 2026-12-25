@@ -1,7 +1,7 @@
 {
  "total_sources": 67,
- "ok_sources": 67,
- "stale_sources": 0,
+ "ok_sources": 66,
+ "stale_sources": 1,
  "empty_sources": 0,
  "failed_sources": 0,
  "expired_sources": 0,
@@ -13,19 +13,19 @@
    "source_name": "Fabien Sanglard",
    "url": "https://fabiensanglard.net/rss.xml",
    "newest_published": "2026-08-21T00:00:00+00:00",
-   "newest_age_hours": 3026.7
+   "newest_age_hours": 3045.5
   },
   {
    "source_name": "Paul Graham",
    "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_paulgraham.xml",
    "newest_published": "2026-09-01T00:00:00+00:00",
-   "newest_age_hours": 2762.7
+   "newest_age_hours": 2781.5
   },
   {
    "source_name": "Keygen",
    "url": "https://keygen.sh/blog/feed.xml",
    "newest_published": "2024-09-09T00:00:00+00:00",
-   "newest_age_hours": 20090.7
+   "newest_age_hours": 20109.5
   }
  ],
  "by_tab": {
@@ -39,11 +39,11 @@
   },
   "en_news": {
    "total": 13,
-   "ok": 13,
-   "stale": 0,
+   "ok": 12,
+   "stale": 1,
    "empty": 0,
    "failed": 0,
-   "fetched_items": 319
+   "fetched_items": 315
   },
   "ja_news": {
    "total": 16,
@@ -51,7 +51,7 @@
    "stale": 0,
    "empty": 0,
    "failed": 0,
-   "fetched_items": 244
+   "fetched_items": 242
   },
   "ptt_hot": {
    "total": 5,
@@ -59,7 +59,7 @@
    "stale": 0,
    "empty": 0,
    "failed": 0,
-   "fetched_items": 52
+   "fetched_items": 61
   },
   "dcard_hot": {
    "total": 4,
@@ -78,7 +78,19 @@
    "fetched_items": 305
   }
  },
- "problem_sources": [],
+ "problem_sources": [
+  {
+   "tab": "en_news",
+   "category": "Startup",
+   "source_name": "TechCrunch Startups",
+   "url": "https://techcrunch.com/category/startups/feed/",
+   "health": "stale",
+   "status": "ok",
+   "error": null,
+   "newest_published": "2026-12-18T19:29:10+00:00",
+   "newest_age_hours": 170.0
+  }
+ ],
  "sources": [
   {
    "tab": "zh_news",
@@ -91,8 +103,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-25T01:44:27+00:00",
-   "newest_age_hours": 0.9,
+   "newest_published": "2026-12-25T13:49:18+00:00",
+   "newest_age_hours": 7.7,
    "health": "ok"
   },
   {
@@ -106,8 +118,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-25T01:17:21+00:00",
-   "newest_age_hours": 1.4,
+   "newest_published": "2026-12-25T20:46:59+00:00",
+   "newest_age_hours": 0.7,
    "health": "ok"
   },
   {
@@ -121,8 +133,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-25T01:33:25+00:00",
-   "newest_age_hours": 1.1,
+   "newest_published": "2026-12-25T15:11:36+00:00",
+   "newest_age_hours": 6.3,
    "health": "ok"
   },
   {
@@ -136,8 +148,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-25T00:37:07+00:00",
-   "newest_age_hours": 2.0,
+   "newest_published": "2026-12-25T14:09:29+00:00",
+   "newest_age_hours": 7.4,
    "health": "ok"
   },
   {
@@ -151,8 +163,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-25T01:29:23+00:00",
-   "newest_age_hours": 1.2,
+   "newest_published": "2026-12-25T10:01:46+00:00",
+   "newest_age_hours": 11.5,
    "health": "ok"
   },
   {
@@ -166,8 +178,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-25T00:41:10+00:00",
-   "newest_age_hours": 2.0,
+   "newest_published": "2026-12-25T14:08:27+00:00",
+   "newest_age_hours": 7.4,
    "health": "ok"
   },
   {
@@ -181,8 +193,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-25T02:06:32+00:00",
-   "newest_age_hours": 0.5,
+   "newest_published": "2026-12-25T11:14:19+00:00",
+   "newest_age_hours": 10.3,
    "health": "ok"
   },
   {
@@ -196,8 +208,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-25T01:15:19+00:00",
-   "newest_age_hours": 1.4,
+   "newest_published": "2026-12-25T13:11:05+00:00",
+   "newest_age_hours": 8.3,
    "health": "ok"
   },
   {
@@ -211,8 +223,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-24T12:53:23+00:00",
-   "newest_age_hours": 13.8,
+   "newest_published": "2026-12-25T13:02:02+00:00",
+   "newest_age_hours": 8.5,
    "health": "ok"
   },
   {
@@ -226,8 +238,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-24T21:56:50+00:00",
-   "newest_age_hours": 4.7,
+   "newest_published": "2026-12-25T14:46:31+00:00",
+   "newest_age_hours": 6.7,
    "health": "ok"
   },
   {
@@ -241,8 +253,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-24T11:27:38+00:00",
-   "newest_age_hours": 15.2,
+   "newest_published": "2026-12-25T11:21:23+00:00",
+   "newest_age_hours": 10.2,
    "health": "ok"
   },
   {
@@ -256,8 +268,8 @@
    "status": "ok",
    "fetched_count": 30,
    "error": null,
-   "newest_published": "2026-12-25T02:29:00+00:00",
-   "newest_age_hours": 0.2,
+   "newest_published": "2026-12-25T19:15:00+00:00",
+   "newest_age_hours": 2.3,
    "health": "ok"
   },
   {
@@ -271,8 +283,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-25T00:00:59+00:00",
-   "newest_age_hours": 2.6,
+   "newest_published": "2026-12-25T17:08:17+00:00",
+   "newest_age_hours": 4.4,
    "health": "ok"
   },
   {
@@ -286,8 +298,8 @@
    "status": "ok",
    "fetched_count": 30,
    "error": null,
-   "newest_published": "2026-12-25T01:04:56+00:00",
-   "newest_age_hours": 1.6,
+   "newest_published": "2026-12-25T20:44:57+00:00",
+   "newest_age_hours": 0.8,
    "health": "ok"
   },
   {
@@ -302,8 +314,8 @@
    "fetched_count": 20,
    "error": null,
    "newest_published": "2026-12-18T19:29:10+00:00",
-   "newest_age_hours": 151.2,
-   "health": "ok"
+   "newest_age_hours": 170.0,
+   "health": "stale"
   },
   {
    "tab": "en_news",
@@ -316,8 +328,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-25T01:15:00+00:00",
-   "newest_age_hours": 1.4,
+   "newest_published": "2026-12-25T21:30:00+00:00",
+   "newest_age_hours": 0.0,
    "health": "ok"
   },
   {
@@ -331,8 +343,8 @@
    "status": "ok",
    "fetched_count": 10,
    "error": null,
-   "newest_published": "2026-12-24T18:00:00+00:00",
-   "newest_age_hours": 8.7,
+   "newest_published": "2026-12-25T13:00:00+00:00",
+   "newest_age_hours": 8.5,
    "health": "ok"
   },
   {
@@ -347,7 +359,7 @@
    "fetched_count": 20,
    "error": null,
    "newest_published": "2026-12-24T22:32:42+00:00",
-   "newest_age_hours": 4.1,
+   "newest_age_hours": 23.0,
    "health": "ok"
   },
   {
@@ -361,8 +373,8 @@
    "status": "ok",
    "fetched_count": 30,
    "error": null,
-   "newest_published": "2026-12-25T01:04:56+00:00",
-   "newest_age_hours": 1.6,
+   "newest_published": "2026-12-25T20:44:57+00:00",
+   "newest_age_hours": 0.8,
    "health": "ok"
   },
   {
@@ -374,10 +386,10 @@
    "url": "http://feeds.bbci.co.uk/news/rss.xml",
    "type": "rss",
    "status": "ok",
-   "fetched_count": 30,
+   "fetched_count": 28,
    "error": null,
-   "newest_published": "2026-12-25T02:05:23+00:00",
-   "newest_age_hours": 0.6,
+   "newest_published": "2026-12-25T21:15:05+00:00",
+   "newest_age_hours": 0.3,
    "health": "ok"
   },
   {
@@ -389,10 +401,10 @@
    "url": "http://feeds.bbci.co.uk/news/world/rss.xml",
    "type": "rss",
    "status": "ok",
-   "fetched_count": 25,
+   "fetched_count": 23,
    "error": null,
-   "newest_published": "2026-12-25T01:21:15+00:00",
-   "newest_age_hours": 1.3,
+   "newest_published": "2026-12-25T21:15:05+00:00",
+   "newest_age_hours": 0.3,
    "health": "ok"
   },
   {
@@ -406,8 +418,8 @@
    "status": "ok",
    "fetched_count": 30,
    "error": null,
-   "newest_published": "2026-12-24T19:16:27+00:00",
-   "newest_age_hours": 7.4,
+   "newest_published": "2026-12-25T14:01:20+00:00",
+   "newest_age_hours": 7.5,
    "health": "ok"
   },
   {
@@ -422,7 +434,7 @@
    "fetched_count": 23,
    "error": null,
    "newest_published": "2026-12-24T10:12:21+00:00",
-   "newest_age_hours": 16.5,
+   "newest_age_hours": 35.3,
    "health": "ok"
   },
   {
@@ -436,8 +448,8 @@
    "status": "ok",
    "fetched_count": 21,
    "error": null,
-   "newest_published": "2026-12-24T16:40:54+00:00",
-   "newest_age_hours": 10.0,
+   "newest_published": "2026-12-25T14:01:20+00:00",
+   "newest_age_hours": 7.5,
    "health": "ok"
   },
   {
@@ -452,7 +464,7 @@
    "fetched_count": 30,
    "error": null,
    "newest_published": "2026-12-25T00:06:55+00:00",
-   "newest_age_hours": 2.5,
+   "newest_age_hours": 21.4,
    "health": "ok"
   },
   {
@@ -466,8 +478,8 @@
    "status": "ok",
    "fetched_count": 30,
    "error": null,
-   "newest_published": "2026-12-25T01:21:15+00:00",
-   "newest_age_hours": 1.3,
+   "newest_published": "2026-12-25T21:15:05+00:00",
+   "newest_age_hours": 0.3,
    "health": "ok"
   },
   {
@@ -481,8 +493,8 @@
    "status": "ok",
    "fetched_count": 30,
    "error": null,
-   "newest_published": "2026-12-25T02:04:58+00:00",
-   "newest_age_hours": 0.6,
+   "newest_published": "2026-12-25T21:01:00+00:00",
+   "newest_age_hours": 0.5,
    "health": "ok"
   },
   {
@@ -496,8 +508,8 @@
    "status": "ok",
    "fetched_count": 8,
    "error": null,
-   "newest_published": "2026-12-25T02:31:52+00:00",
-   "newest_age_hours": 0.1,
+   "newest_published": "2026-12-25T14:52:18+00:00",
+   "newest_age_hours": 6.6,
    "health": "ok"
   },
   {
@@ -511,8 +523,8 @@
    "status": "ok",
    "fetched_count": 30,
    "error": null,
-   "newest_published": "2026-12-25T01:49:15+00:00",
-   "newest_age_hours": 0.8,
+   "newest_published": "2026-12-25T21:00:00+00:00",
+   "newest_age_hours": 0.5,
    "health": "ok"
   },
   {
@@ -526,8 +538,8 @@
    "status": "ok",
    "fetched_count": 8,
    "error": null,
-   "newest_published": "2026-12-25T01:56:20+00:00",
-   "newest_age_hours": 0.7,
+   "newest_published": "2026-12-25T14:31:02+00:00",
+   "newest_age_hours": 7.0,
    "health": "ok"
   },
   {
@@ -539,10 +551,10 @@
    "url": "https://www.asahi.com/rss/asahi/international.rdf",
    "type": "rss",
    "status": "ok",
-   "fetched_count": 27,
+   "fetched_count": 25,
    "error": null,
-   "newest_published": "2026-12-24T23:00:00+00:00",
-   "newest_age_hours": 3.7,
+   "newest_published": "2026-12-25T11:36:02+00:00",
+   "newest_age_hours": 9.9,
    "health": "ok"
   },
   {
@@ -556,8 +568,8 @@
    "status": "ok",
    "fetched_count": 8,
    "error": null,
-   "newest_published": "2026-12-25T02:33:39+00:00",
-   "newest_age_hours": 0.1,
+   "newest_published": "2026-12-25T13:35:22+00:00",
+   "newest_age_hours": 7.9,
    "health": "ok"
   },
   {
@@ -571,8 +583,8 @@
    "status": "ok",
    "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-25T02:04:58+00:00",
-   "newest_age_hours": 0.6,
+   "newest_published": "2026-12-25T21:01:00+00:00",
+   "newest_age_hours": 0.5,
    "health": "ok"
   },
   {
@@ -584,10 +596,10 @@
    "url": "https://www.asahi.com/rss/asahi/sports.rdf",
    "type": "rss",
    "status": "ok",
-   "fetched_count": 18,
+   "fetched_count": 20,
    "error": null,
-   "newest_published": "2026-12-24T22:00:00+00:00",
-   "newest_age_hours": 4.7,
+   "newest_published": "2026-12-25T21:00:00+00:00",
+   "newest_age_hours": 0.5,
    "health": "ok"
   },
   {
@@ -601,8 +613,8 @@
    "status": "ok",
    "fetched_count": 8,
    "error": null,
-   "newest_published": "2026-12-24T23:41:46+00:00",
-   "newest_age_hours": 3.0,
+   "newest_published": "2026-12-25T13:19:27+00:00",
+   "newest_age_hours": 8.2,
    "health": "ok"
   },
   {
@@ -616,8 +628,8 @@
    "status": "ok",
    "fetched_count": 30,
    "error": null,
-   "newest_published": "2026-12-25T01:24:22+00:00",
-   "newest_age_hours": 1.3,
+   "newest_published": "2026-12-25T21:00:00+00:00",
+   "newest_age_hours": 0.5,
    "health": "ok"
   },
   {
@@ -631,8 +643,8 @@
    "status": "ok",
    "fetched_count": 8,
    "error": null,
-   "newest_published": "2026-12-25T02:31:52+00:00",
-   "newest_age_hours": 0.1,
+   "newest_published": "2026-12-25T13:02:31+00:00",
+   "newest_age_hours": 8.5,
    "health": "ok"
   },
   {
@@ -646,8 +658,8 @@
    "status": "ok",
    "fetched_count": 8,
    "error": null,
-   "newest_published": "2026-12-24T23:11:14+00:00",
-   "newest_age_hours": 3.5,
+   "newest_published": "2026-12-25T08:47:28+00:00",
+   "newest_age_hours": 12.7,
    "health": "ok"
   },
   {
@@ -661,8 +673,8 @@
    "status": "ok",
    "fetched_count": 8,
    "error": null,
-   "newest_published": "2026-12-24T12:21:55+00:00",
-   "newest_age_hours": 14.3,
+   "newest_published": "2026-12-25T13:49:32+00:00",
+   "newest_age_hours": 7.7,
    "health": "ok"
   },
   {
@@ -674,10 +686,10 @@
    "url": "https://www.asahi.com/rss/asahi/culture.rdf",
    "type": "rss",
    "status": "ok",
-   "fetched_count": 17,
+   "fetched_count": 15,
    "error": null,
-   "newest_published": "2026-12-24T22:00:00+00:00",
-   "newest_age_hours": 4.7,
+   "newest_published": "2026-12-25T11:25:00+00:00",
+   "newest_age_hours": 10.1,
    "health": "ok"
   },
   {
@@ -691,8 +703,8 @@
    "status": "ok",
    "fetched_count": 8,
    "error": null,
-   "newest_published": "2026-12-24T23:54:20+00:00",
-   "newest_age_hours": 2.8,
+   "newest_published": "2026-12-25T12:14:50+00:00",
+   "newest_age_hours": 9.3,
    "health": "ok"
   },
   {
@@ -706,8 +718,8 @@
    "status": "ok",
    "fetched_count": 8,
    "error": null,
-   "newest_published": "2026-12-25T02:25:57+00:00",
-   "newest_age_hours": 0.2,
+   "newest_published": "2026-12-25T14:52:18+00:00",
+   "newest_age_hours": 6.6,
    "health": "ok"
   },
   {
@@ -719,10 +731,10 @@
    "url": "https://www.ptt.cc/bbs/Gossiping/index.html",
    "type": "ptt_list",
    "status": "ok",
-   "fetched_count": 15,
+   "fetched_count": 8,
    "error": null,
-   "newest_published": "2026-12-25T12:00:00+00:00",
-   "newest_age_hours": -9.3,
+   "newest_published": "2026-12-26T12:00:00+00:00",
+   "newest_age_hours": -14.5,
    "health": "ok"
   },
   {
@@ -734,10 +746,10 @@
    "url": "https://www.ptt.cc/bbs/Stock/index.html",
    "type": "ptt_list",
    "status": "ok",
-   "fetched_count": 2,
+   "fetched_count": 13,
    "error": null,
-   "newest_published": "2026-12-25T12:00:00+00:00",
-   "newest_age_hours": -9.3,
+   "newest_published": "2026-12-26T12:00:00+00:00",
+   "newest_age_hours": -14.5,
    "health": "ok"
   },
   {
@@ -749,10 +761,10 @@
    "url": "https://www.ptt.cc/bbs/Tech_Job/index.html",
    "type": "ptt_list",
    "status": "ok",
-   "fetched_count": 12,
+   "fetched_count": 14,
    "error": null,
-   "newest_published": "2026-12-24T12:00:00+00:00",
-   "newest_age_hours": 14.7,
+   "newest_published": "2026-12-25T12:00:00+00:00",
+   "newest_age_hours": 9.5,
    "health": "ok"
   },
   {
@@ -764,10 +776,10 @@
    "url": "https://www.ptt.cc/bbs/Soft_Job/index.html",
    "type": "ptt_list",
    "status": "ok",
-   "fetched_count": 16,
+   "fetched_count": 17,
    "error": null,
-   "newest_published": "2026-12-21T12:00:00+00:00",
-   "newest_age_hours": 86.7,
+   "newest_published": "2026-12-25T12:00:00+00:00",
+   "newest_age_hours": 9.5,
    "health": "ok"
   },
   {
@@ -779,10 +791,10 @@
    "url": "https://www.ptt.cc/bbs/PC_Shopping/index.html",
    "type": "ptt_list",
    "status": "ok",
-   "fetched_count": 7,
+   "fetched_count": 9,
    "error": null,
    "newest_published": "2026-12-25T12:00:00+00:00",
-   "newest_age_hours": -9.3,
+   "newest_age_hours": 9.5,
    "health": "ok"
   },
   {
@@ -856,8 +868,8 @@
    "status": "ok",
    "fetched_count": 30,
    "error": null,
-   "newest_published": "2026-12-24T22:58:15+00:00",
-   "newest_age_hours": 3.7,
+   "newest_published": "2026-12-25T15:45:33+00:00",
+   "newest_age_hours": 5.8,
    "health": "ok"
   },
   {
@@ -872,7 +884,7 @@
    "fetched_count": 20,
    "error": null,
    "newest_published": "2026-12-22T17:17:06+00:00",
-   "newest_age_hours": 57.4,
+   "newest_age_hours": 76.2,
    "health": "ok"
   },
   {
@@ -887,7 +899,7 @@
    "fetched_count": 10,
    "error": null,
    "newest_published": "2026-12-20T21:15:00+00:00",
-   "newest_age_hours": 101.4,
+   "newest_age_hours": 120.3,
    "health": "ok"
   },
   {
@@ -902,7 +914,7 @@
    "fetched_count": 10,
    "error": null,
    "newest_published": "2026-12-20T05:00:00+00:00",
-   "newest_age_hours": 117.7,
+   "newest_age_hours": 136.5,
    "health": "ok"
   },
   {
@@ -917,7 +929,7 @@
    "fetched_count": 10,
    "error": null,
    "newest_published": "2026-10-29T00:00:00+00:00",
-   "newest_age_hours": 1370.7,
+   "newest_age_hours": 1389.5,
    "health": "ok"
   },
   {
@@ -932,7 +944,7 @@
    "fetched_count": 5,
    "error": null,
    "newest_published": "2026-12-17T01:56:00+00:00",
-   "newest_age_hours": 192.7,
+   "newest_age_hours": 211.6,
    "health": "ok"
   },
   {
@@ -947,7 +959,7 @@
    "fetched_count": 30,
    "error": null,
    "newest_published": "2026-08-21T00:00:00+00:00",
-   "newest_age_hours": 3026.7,
+   "newest_age_hours": 3045.5,
    "health": "dormant"
   },
   {
@@ -962,7 +974,7 @@
    "fetched_count": 10,
    "error": null,
    "newest_published": "2026-12-04T12:07:37+00:00",
-   "newest_age_hours": 494.5,
+   "newest_age_hours": 513.4,
    "health": "ok"
   },
   {
@@ -977,7 +989,7 @@
    "fetched_count": 10,
    "error": null,
    "newest_published": "2026-12-21T23:05:56+00:00",
-   "newest_age_hours": 75.6,
+   "newest_age_hours": 94.4,
    "health": "ok"
   },
   {
@@ -992,7 +1004,7 @@
    "fetched_count": 15,
    "error": null,
    "newest_published": "2026-12-21T17:40:04+00:00",
-   "newest_age_hours": 81.0,
+   "newest_age_hours": 99.9,
    "health": "ok"
   },
   {
@@ -1007,7 +1019,7 @@
    "fetched_count": 30,
    "error": null,
    "newest_published": "2026-09-01T00:00:00+00:00",
-   "newest_age_hours": 2762.7,
+   "newest_age_hours": 2781.5,
    "health": "dormant"
   },
   {
@@ -1022,7 +1034,7 @@
    "fetched_count": 20,
    "error": null,
    "newest_published": "2026-12-14T14:00:10+00:00",
-   "newest_age_hours": 252.7,
+   "newest_age_hours": 271.5,
    "health": "ok"
   },
   {
@@ -1037,7 +1049,7 @@
    "fetched_count": 15,
    "error": null,
    "newest_published": "2026-12-23T16:16:51+00:00",
-   "newest_age_hours": 34.4,
+   "newest_age_hours": 53.2,
    "health": "ok"
   },
   {
@@ -1052,7 +1064,7 @@
    "fetched_count": 30,
    "error": null,
    "newest_published": "2024-09-09T00:00:00+00:00",
-   "newest_age_hours": 20090.7,
+   "newest_age_hours": 20109.5,
    "health": "dormant"
   },
   {
@@ -1067,7 +1079,7 @@
    "fetched_count": 30,
    "error": null,
    "newest_published": "2026-12-23T22:19:49+00:00",
-   "newest_age_hours": 28.3,
+   "newest_age_hours": 47.2,
    "health": "ok"
   },
   {
@@ -1082,9 +1094,9 @@
    "fetched_count": 30,
    "error": null,
    "newest_published": "2026-12-16T22:54:32+00:00",
-   "newest_age_hours": 195.8,
+   "newest_age_hours": 214.6,
    "health": "ok"
   }
  ],
- "generated_at": "2026-12-25T10:39:39.673613+08:00"
+ "generated_at": "2026-12-26T05:31:09.227066+08:00"
 }
