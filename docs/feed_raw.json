@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T05:31:07.979057+08:00",
- "duration_seconds": 26.3,
+ "generated_at": "2026-12-27T05:58:26.407137+08:00",
+ "duration_seconds": 24.4,
  "window_hours": 24,
  "backfill_window_hours": 72,
  "totals": {
-  "fetched_entries": 1258,
-  "after_time_filter": 820,
-  "after_dedupe": 711,
-  "exported": 711
+  "fetched_entries": 1261,
+  "after_time_filter": 823,
+  "after_dedupe": 714,
+  "exported": 714
  },
  "tab_names": {
   "zh_news": "中文新聞",
@@ -21,7 +21,7 @@
  "counts": {
   "zh_news": {
    "頭條新聞": 20,
-   "產經": 26,
+   "產經": 25,
    "股市": 33,
    "全球國際新聞": 39,
    "社會": 40,
@@ -33,9 +33,9 @@
   "en_news": {
    "Startup": 31,
    "Tech News": 41,
-   "BBC Top Stories": 23,
+   "BBC Top Stories": 24,
    "BBC World": 23,
-   "BBC Business": 7,
+   "BBC Business": 8,
    "BBC Education": 5,
    "BBC Technology": 2,
    "BBC Health": 7,
@@ -54,8 +54,8 @@
    "Tech Blogs": 7
   },
   "ptt_hot": {
-   "八卦板": 4,
-   "股票板": 1,
+   "八卦板": 5,
+   "股票板": 2,
    "科技業板": 14,
    "軟體工作板": 14,
    "電蝦板": 17
@@ -514,18 +514,6 @@
      "metrics": null
     },
     {
-     "title": "龔明鑫：不擔心AI短期風雨 有廠商預定2030年後土地",
-     "link": "https://www.cna.com.tw/news/afe/202612250222.aspx",
-     "published": "2026-12-25T19:35:34+08:00",
-     "source": "中央社",
-     "language": "zh",
-     "rss_category": "產經",
-     "category": "產經",
-     "description": "（中央社記者蘇思云台北25日電）經濟部長龔明鑫今天於節目表示，觀察9、10月台灣出口維持高成長，台灣2026年經濟成長率有可能達13.54%；AI實質發展不可逆，不擔心AI浪潮短期風風雨雨，現在部分高科技產業訂單能見度已看到2029年，也有廠商已預定2030年後的土地。",
-     "backfill": true,
-     "metrics": null
-    },
-    {
      "title": "NASA平安夜分享宇宙「耶誕樹」 五彩恆星宛如閃爍裝飾球",
      "link": "https://www.cna.com.tw/news/ait/202612250200.aspx",
      "published": "2026-12-25T18:01:46+08:00",
@@ -636,6 +624,42 @@
    ],
    "股市": [
     {
+     "title": "AI錢荒》帳上現金逾3.6兆 權王台積電也是台股現金王",
+     "link": "https://tw.news.yahoo.com/ai%E9%8C%A2%E8%8D%92-%E5%B8%B3%E4%B8%8A%E7%8F%BE%E9%87%91%E9%80%BE3-6%E5%85%86-%E6%AC%8A%E7%8E%8B%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%B9%9F%E6%98%AF%E5%8F%B0%E8%82%A1%E7%8F%BE%E9%87%91%E7%8E%8B-213000632.html",
+     "published": "2026-12-27T05:30:00+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "台股AI伺服器組裝與通路廠因備料周轉等壓力，營業與自由現金流轉負，AI供應鏈領頭羊台積電與關鍵零組件族群，展現截然不同的強大印鈔實力；根據二〇二六年第三季上市公司現金流量表（不含金融保險業），台積電帳",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "AI錢荒》自由現金流轉負 台股逾30檔AI股借很大也賺很大",
+     "link": "https://tw.news.yahoo.com/ai%E9%8C%A2%E8%8D%92-%E8%87%AA%E7%94%B1%E7%8F%BE%E9%87%91%E6%B5%81%E8%BD%89%E8%B2%A0-%E5%8F%B0%E8%82%A1%E9%80%BE30%E6%AA%94ai%E8%82%A1%E5%80%9F%E5%BE%88%E5%A4%A7%E4%B9%9F%E8%B3%BA%E5%BE%88%E5%A4%A7-213000700.html",
+     "published": "2026-12-27T05:30:00+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "根據二〇二六年前三季台股上市財報，排除併購或金融資產進出造成的統計誤差後，上市電子股中營業現金流轉負或資本支出大於本業現金流入、自由現金流轉負的AI相關供應鏈廠商逾三十檔。但這波現金流缺口並非營運惡化",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "【名師專欄】台股千點洗盤後迎年底封關！下週資金輪動聚焦防疫、金融支付與後量子資安",
+     "link": "https://tw.stock.yahoo.com/news/%E5%90%8D%E5%B8%AB%E5%B0%88%E6%AC%84-%E5%8F%B0%E8%82%A1%E5%8D%83%E9%BB%9E%E6%B4%97%E7%9B%A4%E5%BE%8C%E8%BF%8E%E5%B9%B4%E5%BA%95%E5%B0%81%E9%97%9C-%E4%B8%8B%E9%80%B1%E8%B3%87%E9%87%91%E8%BC%AA%E5%8B%95%E8%81%9A%E7%84%A6%E9%98%B2%E7%96%AB-%E9%87%91%E8%9E%8D%E6%94%AF%E4%BB%98%E8%88%87%E5%BE%8C%E9%87%8F%E5%AD%90%E8%B3%87%E5%AE%89-210530466.html",
+     "published": "2026-12-27T05:05:30+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "本周適逢行憲紀念日連假，台股僅有四個交易日，盤勢呈現先攻後震格局。周初大漲逾千點收復月線，惟受美國晶片出口管制升級及輝達信用評等遭調降衝擊，連續兩個交易日重挫逾 2,200 點，24 日則在科技股反彈",
+     "backfill": false,
+     "metrics": null
+    },
+    {
      "title": "別只盯台積電！AI商機遍布各地 它掌握全球AI布局",
      "link": "https://tw.news.yahoo.com/%E5%88%A5%E5%8F%AA%E7%9B%AF%E5%8F%B0%E7%A9%8D%E9%9B%BB-ai%E5%95%86%E6%A9%9F%E9%81%8D%E5%B8%83%E5%90%84%E5%9C%B0-%E5%AE%83%E6%8E%8C%E6%8F%A1%E5%85%A8%E7%90%83ai%E5%B8%83%E5%B1%80-202500237.html",
      "published": "2026-12-27T04:25:00+08:00",
@@ -644,6 +668,18 @@
      "rss_category": "股市",
      "category": "股市",
      "description": "儘管今年全球投資市場歷經不小波動，不過表現相對強勢的台股仍有逾3成的漲幅，以台股為投資範圍的ETF自然成了台灣投資人掌握投資成長機會的首選。截至10月底，在所有台灣ETF受益人當中，台股ETF以1,9",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "陸反制打光通訊台廠 台股元月續低",
+     "link": "https://tw.news.yahoo.com/%E9%99%B8%E5%8F%8D%E5%88%B6%E6%89%93%E5%85%89%E9%80%9A%E8%A8%8A%E5%8F%B0%E5%BB%A0-%E5%8F%B0%E8%82%A1%E5%85%83%E6%9C%88%E7%BA%8C%E4%BD%8E-201000310.html",
+     "published": "2026-12-27T04:10:00+08:00",
+     "source": "Yahoo股市",
+     "language": "zh",
+     "rss_category": "股市",
+     "category": "股市",
+     "description": "美國總統川普表態簽署AI晶片管制法案，引發美股英特爾、美光等半導體族群賣壓，台指期夜盤急轉直下，跌299點、38K失守；專家示警，大陸如果以管制稀土、磷化銦出口反制，光通訊供應鏈就要緊張了，最後連美國",
      "backfill": false,
      "metrics": null
     },
@@ -944,54 +980,6 @@
      "rss_category": "股市",
      "category": "股市",
      "description": "2026年尾聲，台股動向受到投資人高度關注，但在外資放假的過程中，分析師認為，台股年尾行情仍可能偏觀望，想買台積電的投資人需要忍耐3個月或半年之後才會開始賺錢的感覺，且套牢的投資人不應該有3大迷思，包",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "2027台股》高點上看5萬4000點 投顧揭兩大情境、4大布局方向",
-     "link": "https://tw.news.yahoo.com/2027%E5%8F%B0%E8%82%A1-%E9%AB%98%E9%BB%9E%E4%B8%8A%E7%9C%8B5%E8%90%AC4000-%E7%B5%B1-%E6%8A%95%E9%A1%A7%E6%8F%AD%E5%85%A9%E5%A4%A7%E6%83%85%E5%A2%83-4%E5%A4%A7%E5%B8%83%E5%B1%80%E6%96%B9%E5%90%91-064615931.html",
-     "published": "2026-12-26T14:46:15+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "2027年台股還有機會再創新高嗎？統一投顧總經理廖婉婷指出，2026年AI產業快速發展，帶動供應鏈及股市同步衝刺，2027年則需適度放慢腳步，預期台股將呈現前低後高走勢，樂觀情境下高點上看5萬4000",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "杜金龍看台股仍有大行情！明年前5月保守看待 「這時候」挑戰8萬點",
-     "link": "https://tw.stock.yahoo.com/news/%E6%9D%9C%E9%87%91%E9%BE%8D%E7%9C%8B%E5%8F%B0%E8%82%A1%E4%BB%8D%E6%9C%89%E5%A4%A7%E8%A1%8C%E6%83%85-%E6%98%8E%E5%B9%B4%E5%89%8D5%E6%9C%88%E4%BF%9D%E5%AE%88%E7%9C%8B%E5%BE%85-%E9%80%99%E6%99%82%E5%80%99-%E6%8C%91%E6%88%B08%E8%90%AC%E9%BB%9E-053000837.html",
-     "published": "2026-12-26T13:30:00+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "[FTNN新聞網]記者陳宣穎／綜合報導台股近期波動劇烈，資深分析師、「股市老先覺」杜金龍對台股後市仍抱持樂觀看法，儘管面臨AI成長放緩、黃仁勳相關事件，以...",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "下周台股挫咧等？川普點頭簽晶片管制法夜盤急殺 分析師喊V轉上看42000點",
-     "link": "https://tw.stock.yahoo.com/news/%E4%B8%8B%E5%91%A8%E5%8F%B0%E8%82%A1%E6%8C%AB%E5%92%A7%E7%AD%89-%E5%B7%9D%E6%99%AE%E9%BB%9E%E9%A0%AD%E7%B0%BD%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E5%A4%9C%E7%9B%A4%E6%80%A5%E6%AE%BA-%E5%88%86%E6%9E%90%E5%B8%AB%E5%96%8Av%E8%BD%89%E4%B8%8A%E7%9C%8B42000%E9%BB%9E-045500827.html",
-     "published": "2026-12-26T12:55:00+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "[FTNN新聞網]實習記者藍彥欣／台北報導台股周四（24日）飆漲768.89點，重返3萬8000點大關，不過利多氣氛隨即遇上變數，美國國會通過晶片出口管制新法，美國總...",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "台股10萬點不夠看？吳嘉隆喊13萬點起跳：台積電EPS要站上300元",
-     "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A110%E8%90%AC%E9%BB%9E%E4%B8%8D%E5%A4%A0%E7%9C%8B-%E5%90%B3%E5%98%89%E9%9A%86%E5%96%8A13%E8%90%AC%E9%BB%9E%E8%B5%B7%E8%B7%B3-%E5%8F%B0%E7%A9%8D%E9%9B%BBeps%E8%A6%81%E7%AB%99%E4%B8%8A300%E5%85%83-040000297.html",
-     "published": "2026-12-26T12:00:00+08:00",
-     "source": "Yahoo股市",
-     "language": "zh",
-     "rss_category": "股市",
-     "category": "股市",
-     "description": "[FTNN新聞網]記者陳宣穎／綜合報導台股近期震盪劇烈，加權指數才在21日大漲1083點，隨後連續2個交易日下挫，24日又反彈768點，重新站回3萬8千點，短線多空拉...",
      "backfill": false,
      "metrics": null
     },
@@ -2634,7 +2622,7 @@
      "rss_category": "運動",
      "category": "運動",
      "description": "（中央社洛杉磯25日綜合外電報導）美國職籃NBA耶誕節上演上季總冠軍賽戲碼，聖安東尼奧馬刺靠著法國球星溫班亞馬（Victor Wembanyama）全場攻下41分，其中第4節就拿下18分，終場以93比91力退衛冕軍紐約尼克，成功報了一箭之仇。",
-     "backfill": false,
+     "backfill": true,
      "metrics": null
     },
     {
@@ -2944,7 +2932,31 @@
   "en_news": {
    "Startup": [
     {
-     "title": "UK Pirate Radio – the archive of British pirate radio stations",
+     "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+     "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+     "published": "2026-12-27T05:18:28+08:00",
+     "source": "Hacker News",
+     "language": "en",
+     "rss_category": "Startup",
+     "category": "Startup",
+     "description": "Comments",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "Embrace the suck",
+     "link": "https://arslan.io/2026/12/25/embrace-the-suck",
+     "published": "2026-12-27T05:16:53+08:00",
+     "source": "Hacker News",
+     "language": "en",
+     "rss_category": "Startup",
+     "category": "Startup",
+     "description": "Comments",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "UK Pirate Radio – Archive of British pirate radio stations",
      "link": "https://ukpirateradio.co.uk/",
      "published": "2026-12-27T04:44:20+08:00",
      "source": "Hacker News",
@@ -2959,18 +2971,6 @@
      "title": "C/C++: Faster Than Light Compiler",
      "link": "https://rysana.com/ftlc",
      "published": "2026-12-27T04:23:20+08:00",
-     "source": "Hacker News",
-     "language": "en",
-     "rss_category": "Startup",
-     "category": "Startup",
-     "description": "Comments",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser",
-     "link": "https://nycoverworld.volkopat.me/",
-     "published": "2026-12-27T02:58:43+08:00",
      "source": "Hacker News",
      "language": "en",
      "rss_category": "Startup",
@@ -3115,18 +3115,6 @@
      "title": "We are investigating a security incident affecting the Gem platform",
      "link": "https://status.gem.com/",
      "published": "2026-12-26T22:28:07+08:00",
-     "source": "Hacker News",
-     "language": "en",
-     "rss_category": "Startup",
-     "category": "Startup",
-     "description": "Comments",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "Ask HN: Why are phone networks not compromised yet?",
-     "link": "https://news.ycombinator.com/item?id=51061126",
-     "published": "2026-12-26T22:04:54+08:00",
      "source": "Hacker News",
      "language": "en",
      "rss_category": "Startup",
@@ -3326,6 +3314,18 @@
      "rss_category": "Tech News",
      "category": "Tech News",
      "description": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
+     "title": "3 Of The Best Neckband Headphones You Can Buy In 2026",
+     "link": "https://www.slashgear.com/2352287/best-neckband-headphones-buy-2026",
+     "published": "2026-12-27T05:30:00+08:00",
+     "source": "SlashGear",
+     "language": "en",
+     "rss_category": "Tech News",
+     "category": "Tech News",
+     "description": "If you're looking for a brand new pair of neckband headphones here at the tail end of 2026, you're in luck: We've got a list of the best!",
      "backfill": false,
      "metrics": null
     },
@@ -3606,18 +3606,6 @@
      "metrics": null
     },
     {
-     "title": "Why Does The US Navy Sink Its Retired Warships?",
-     "link": "https://www.slashgear.com/2352560/why-us-navy-sinks-retired-warships",
-     "published": "2026-12-26T19:45:00+08:00",
-     "source": "SlashGear",
-     "language": "en",
-     "rss_category": "Tech News",
-     "category": "Tech News",
-     "description": "When a warship is retired, the U.S. Navy sometimes chooses to sink it. Fortunately, this isn't done carelessly, and it instead serves multiple purposes.",
-     "backfill": false,
-     "metrics": null
-    },
-    {
      "title": "2026 was the year AI pace-quitting became a thing",
      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
      "published": "2026-12-26T07:25:29+08:00",
@@ -3812,6 +3800,18 @@
    ],
    "BBC Top Stories": [
     {
+     "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T05:38:10+08:00",
+     "source": "BBC News",
+     "language": "en",
+     "rss_category": "BBC Top Stories",
+     "category": "BBC Top Stories",
+     "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+     "backfill": false,
+     "metrics": null
+    },
+    {
      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-27T05:21:45+08:00",
@@ -3884,6 +3884,18 @@
      "metrics": null
     },
     {
+     "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T03:22:15+08:00",
+     "source": "BBC News",
+     "language": "en",
+     "rss_category": "BBC Top Stories",
+     "category": "BBC Top Stories",
+     "description": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
+     "backfill": false,
+     "metrics": null
+    },
+    {
      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
      "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-27T03:03:59+08:00",
@@ -3892,18 +3904,6 @@
      "rss_category": "BBC Top Stories",
      "category": "BBC Top Stories",
      "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-     "backfill": false,
-     "metrics": null
-    },
-    {
-     "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-     "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-27T02:27:47+08:00",
-     "source": "BBC News",
-     "language": "en",
-     "rss_category": "BBC Top Stories",
-     "category": "BBC Top Stories",
-     "description": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
      "backfill": false,
      "metrics": null
     },
@@ -4089,6 +4089,18 @@
     }
    ],
    "BBC World": [
+    {
+     "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+     "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T02:27:47+08:00",
+     "source": "BBC World",
+     "language": "en",
+     "rss_category": "BBC World",
+     "category": "BBC World",
+     "description": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+     "backfill": false,
+     "metrics": null
+    },
     {
      "title": "Why are tensions high between the US and Cuba right now?",
      "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
@@ -4342,18 +4354,6 @@
      "metrics": null
     },
     {
-     "title": "Sale of Meta smart glasses banned in Netherlands",
-     "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-25T00:40:54+08:00",
-     "source": "BBC World",
-     "language": "en",
-     "rss_category": "BBC World",
-     "category": "BBC World",
-     "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-     "backfill": true,
-     "metrics": null
-    },
-    {
      "title": "The doctor taking on India's healthcare giants to save children",
      "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-24T06:54:43+08:00",
@@ -4400,6 +4400,18 @@
      "rss_category": "BBC Business",
      "category": "BBC Business",
      "description": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+     "backfill": true,
+     "metrics": null
+    },
+    {
+     "title": "Sale of Meta smart glasses banned in Netherlands",
+     "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-25T00:40:54+08:00",
+     "source": "BBC Business",
+     "language": "en",
+     "rss_category": "BBC Business",
+     "category": "BBC Business",
+     "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
      "backfill": true,
      "metrics": null
     },
@@ -7071,6 +7083,25 @@
      }
     },
     {
+     "title": "Re: [問卦] 記者快來抄！渣打為何明年要收帳管費？",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1798320041.A.47E.html",
+     "published": "2026-12-27T20:00:00+08:00",
+     "source": "PTT 八卦板",
+     "language": "zh",
+     "rss_category": "八卦板",
+     "category": "頭條新聞",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 2,
+      "push_label": "2",
+      "author": "jobintan",
+      "board": "Gossiping",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
      "title": "Re: [新聞] 陶晶瑩請陳世軒估沈伯洋選舉花上億《新台",
      "link": "https://www.ptt.cc/bbs/Gossiping/M.1798319221.A.3B2.html",
      "published": "2026-12-27T20:00:00+08:00",
@@ -7100,8 +7131,8 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 0,
-      "push_label": "0",
+      "push": 1,
+      "push_label": "1",
       "author": "weli23119",
       "board": "Gossiping",
       "origin": "ptt_list",
@@ -7109,8 +7140,8 @@
      }
     },
     {
-     "title": "Re: [問卦] 記者快來抄！渣打為何明年要收帳管費？",
-     "link": "https://www.ptt.cc/bbs/Gossiping/M.1798320041.A.47E.html",
+     "title": "[問卦] 年底了繞台一圈又一圈 除了喊好可怕他有",
+     "link": "https://www.ptt.cc/bbs/Gossiping/M.1798321412.A.A31.html",
      "published": "2026-12-27T20:00:00+08:00",
      "source": "PTT 八卦板",
      "language": "zh",
@@ -7119,9 +7150,9 @@
      "description": "",
      "backfill": false,
      "metrics": {
-      "push": 0,
-      "push_label": "0",
-      "author": "jobintan",
+      "push": 1,
+      "push_label": "1",
+      "author": "zeumax",
       "board": "Gossiping",
       "origin": "ptt_list",
       "date_precision": "day"
@@ -7143,6 +7174,25 @@
       "push": 3,
       "push_label": "3",
       "author": "m4vu0",
+      "board": "Stock",
+      "origin": "ptt_list",
+      "date_precision": "day"
+     }
+    },
+    {
+     "title": "Re: [新聞]NVIDIA 宣告成為前沿 AI 模型公司 黃仁勳",
+     "link": "https://www.ptt.cc/bbs/Stock/M.1798321572.A.260.html",
+     "published": "2026-12-27T20:00:00+08:00",
+     "source": "PTT 股票板",
+     "language": "zh",
+     "rss_category": "股票板",
+     "category": "頭條新聞",
+     "description": "",
+     "backfill": false,
+     "metrics": {
+      "push": 0,
+      "push_label": "0",
+      "author": "ted1985",
       "board": "Stock",
       "origin": "ptt_list",
       "date_precision": "day"
